@@ -45,6 +45,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CTOOL](Unit-CTOOL) | r0 | FIX | `P 0acec55 Compile normalized tool map to stable v1 bytes` | [log](Run-2026-12-16-CTOOL-r0) |
 | 2026-12-16 | [HG2](Unit-HG2) | r1 | KEEP | `P 26404ef Fence Program inserts with conflicting settlement evidence` | [log](Run-2026-12-16-HG2-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r1 | FIX | `P b6ff231 Preserve transport replay and observation evidence` | [log](Run-2026-12-16-HG3-r1) |
+| 2026-12-16 | [HG3](Unit-HG3) | r2 | FIX | `P b2527bb Preserve HG3 observation and close replay` | [log](Run-2026-12-16-HG3-r2) |
 | 2026-12-16 | [ISS37](Unit-ISS37) | r0 | FIX | `P 3b8e439 Report native browser popup refusals before typing` | [log](Run-2026-12-16-ISS37-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
@@ -52,6 +53,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [LERR1](Unit-LERR1) | r1 | FIX | `P 060ff1b Preserve and redact application launch diagnostics` | [log](Run-2026-12-16-LERR1-r1) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r2 | FIX | `P 05ec60c Preserve launch diagnostics during stderr redaction` | [log](Run-2026-12-16-LERR1-r2) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r3 | KEEP | `P 6c96ad7 Restore launch stderr credential redaction` | [log](Run-2026-12-16-LERR1-r3) |
+| 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r1 | KEEP | `P f5448f2 Align namespace ancestry and redact resident logs` | [log](Run-2026-12-16-USERNS2-r1) |

@@ -21,6 +21,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CDC](Unit-CDC) | r0 | KEEP | `P 0a3fdba Share bounded CDP projection builders` | [log](Run-2026-12-16-CDC-r0) |
 | 2026-12-16 | [FLK2](Unit-FLK2) | r0 | FIX | `P 80180fb Test CDP lifecycle wake ordering without a latency bound` | [log](Run-2026-12-16-FLK2-r0) |
 | 2026-12-16 | [FLK2](Unit-FLK2) | r1 | KEEP | `P ccd06ea Verify CDP lifecycle wake before a load-tolerant timer probe` | [log](Run-2026-12-16-FLK2-r1) |
+| 2026-12-16 | [GTC1](Unit-GTC1) | r0 | IN-FLIGHT | `P 17b3e19 Finish acknowledged dialogs on matching retirement` | [log](Run-2026-12-16-GTC1-r0) |
 | 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
 | 2026-12-16 | [R07](Unit-R07) | r0 | FIX | `P b3d5f83 Fuse owned CDP reads and verify visible run edits` | [log](Run-2026-12-16-R07-r0) |
 | 2026-12-16 | [R07](Unit-R07) | r1 | KEEP | `P bbaecd6 Fix scoped CDP reads, focus outlines and hover lifetimes` | [log](Run-2026-12-16-R07-r1) |
@@ -33,3 +34,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86E](Unit-X86E) | r0 | FIX | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |
 | 2026-12-16 | [X86E](Unit-X86E) | r1 | FIX | `P 5422be3 Restore custody-checked cold browser hover` | [log](Run-2026-12-16-X86E-r1) |
 | 2026-12-16 | [X86E](Unit-X86E) | r2 | KEEP | `P a583b39 Recover silent cold browser hover with custody checks` | [log](Run-2026-12-16-X86E-r2) |
+| 2026-12-16 | [X86F](Unit-X86F) | r0 | FIX | `P 65588de Restore the silent browser hover retry` | [log](Run-2026-12-16-X86F-r0) |
+| 2026-12-16 | [X86F](Unit-X86F) | r1 | FIX | `P ba82a5e Restore the acknowledged CDP hover retry` | [log](Run-2026-12-16-X86F-r1) |

@@ -64,8 +64,9 @@
 | [GAME1](Unit-GAME1) | GAME1 — SDL/OpenGL games cannot be opened (WINDOW_UNPROVED) and /usr/games wrapper scripts are refused (unaudited_wrappe | integrated |
 | [GAMES1](Unit-GAMES1) | GAMES1 — authorize /usr/games as a program root (games such as GNOME Mines) | integrated |
 | [GATE3](Unit-GATE3) | GATE3 — tool-map drift after MW1: declare `select_window` in the canonical contract | integrated |
+| [GTC1](Unit-GTC1) | GTC1 — CDP lifecycle: modals, detach, copy faults, editable projection, focus emulation, frame pins, dialogs | in flight |
 | [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
-| [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | in flight |
+| [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | integrated |
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
 | [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | integrated |
 | [HG3](Unit-HG3) | HG3 — release per-connection journals and closed sessions | in flight |
