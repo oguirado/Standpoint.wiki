@@ -43,8 +43,10 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CDA](Unit-CDA) | r1 | KEEP | `P 84547c2 Restore inline authority dispatch and settlement writes` | [log](Run-2026-12-16-CDA-r1) |
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [log](Run-2026-12-16-CL5RS-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
+| 2026-12-16 | [GTCX](Unit-GTCX) | r0 | IN-FLIGHT | `P 4965c8e Align public control error contracts` | [log](Run-2026-12-16-GTCX-r0) |
 | 2026-12-16 | [ISS56](Unit-ISS56) | r0 | FIX | `P 57f8522 Require action-bound evidence for Browser raster clicks` | [log](Run-2026-12-16-ISS56-r0) |
 | 2026-12-16 | [ISS58](Unit-ISS58) | r1 | FIX | `P 7b7d804 Carry Browser raster cancellation through native input` | [log](Run-2026-12-16-ISS58-r1) |
+| 2026-12-16 | [ISS58](Unit-ISS58) | r2 | KEEP | `P 2a53883 Restore Browser raster admission and cancellation recovery` | [log](Run-2026-12-16-ISS58-r2) |
 | 2026-12-16 | [M10](Unit-M10) | r0 | KEEP | `P 42f11b6 Settle browser field clicks across caret blinks` | [log](Run-2026-12-16-M10-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r0 | FIX | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r1 | FIX | `P 7581d5b Qualify raster click proof after hover capture` | [log](Run-2026-12-16-M56-r1) |

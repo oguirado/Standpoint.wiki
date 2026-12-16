@@ -43,6 +43,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r1 | KEEP | `L 6bd2b2d Fix Lab coverage after native planner retirement` | [log](Run-2026-12-16-CL5RS-r1) |
 | 2026-12-16 | [CL5USE](Unit-CL5USE) | r0 | FIX | `P e8e8b06 Retire configured task perception and goal loops` | [log](Run-2026-12-16-CL5USE-r0) |
 | 2026-12-16 | [CTOOL](Unit-CTOOL) | r0 | FIX | `P 0acec55 Compile normalized tool map to stable v1 bytes` | [log](Run-2026-12-16-CTOOL-r0) |
+| 2026-12-16 | [GTCX](Unit-GTCX) | r0 | IN-FLIGHT | `P 4965c8e Align public control error contracts` | [log](Run-2026-12-16-GTCX-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r0 | FIX | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r1 | FIX | `P ad1c1b0 Preserve custody and teardown ordering during recovery` | [log](Run-2026-12-16-GTP-r1) |
 | 2026-12-16 | [GTP](Unit-GTP) | r2 | FIX | `P 81fc532 Preserve browser custody and drain queued closes` | [log](Run-2026-12-16-GTP-r2) |
@@ -63,6 +64,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [M29](Unit-M29) | r0 | KEEP | `P b72e4cb Report forced browser close and TERM survivors` | [log](Run-2026-12-16-M29-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r1 | FIX | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
+| 2026-12-16 | [R14](Unit-R14) | r0 | KEEP | `P 93f4476 Bind dynamic MCP runs to negotiated capabilities and live cu` | [log](Run-2026-12-16-R14-r0) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r1 | KEEP | `P f5448f2 Align namespace ancestry and redact resident logs` | [log](Run-2026-12-16-USERNS2-r1) |

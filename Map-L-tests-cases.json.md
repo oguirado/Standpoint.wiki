@@ -12,16 +12,17 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [log](Run-2026-12-16-AUDGX86C-r1) |
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [log](Run-2026-12-16-AUDP9R-r2) |
 | 2026-12-16 | [AUDSH0](Unit-AUDSH0) | r0 | FIX | `L c339955 Verify shadow canary rejoin and oracle evidence` | [log](Run-2026-12-16-AUDSH0-r0) |
-| 2026-12-16 | [AUDSH0](Unit-AUDSH0) | r1 | IN-FLIGHT | `L 74563b8 Fail closed on unfinished or contradictory canary rejoins` | [log](Run-2026-12-16-AUDSH0-r1) |
+| 2026-12-16 | [AUDSH0](Unit-AUDSH0) | r1 | KEEP | `L 74563b8 Fail closed on unfinished or contradictory canary rejoins` | [log](Run-2026-12-16-AUDSH0-r1) |
 | 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r1 | KEEP | `P 93be48f Preserve healthy close on shared program displays` | [log](Run-2026-12-16-GTA-r1) |
 | 2026-12-16 | [GTC1](Unit-GTC1) | r0 | FIX | `P 17b3e19 Finish acknowledged dialogs on matching retirement` | [log](Run-2026-12-16-GTC1-r0) |
 | 2026-12-16 | [GTC1](Unit-GTC1) | r1 | KEEP | `L 3d98a30 Register the GTC1 modal regression in the Rust census` | [log](Run-2026-12-16-GTC1-r1) |
 | 2026-12-16 | [GTC2](Unit-GTC2) | r0 | FIX | `P 9bfa0c7 Check Run pre-hover custody and retire expired hover objects` | [log](Run-2026-12-16-GTC2-r0) |
+| 2026-12-16 | [GTCX](Unit-GTCX) | r0 | IN-FLIGHT | `P 4965c8e Align public control error contracts` | [log](Run-2026-12-16-GTCX-r0) |
 | 2026-12-16 | [GTE](Unit-GTE) | r0 | FIX | `P 2766159 Preserve environment custody through startup and teardown` | [log](Run-2026-12-16-GTE-r0) |
 | 2026-12-16 | [GTK](Unit-GTK) | r0 | FIX | `P 0f8a821 Preserve VM settlement authority and serial delivery evidenc` | [log](Run-2026-12-16-GTK-r0) |
 | 2026-12-16 | [GTK](Unit-GTK) | r1 | KEEP | `P e6ee3de Preserve pre-dispatch cancellation for serial VMs` | [log](Run-2026-12-16-GTK-r1) |
-| 2026-12-16 | [GTM](Unit-GTM) | r0 | IN-FLIGHT | `P 23c9f59 Bind live MCP input control and release endpoint credit` | [log](Run-2026-12-16-GTM-r0) |
+| 2026-12-16 | [GTM](Unit-GTM) | r0 | KEEP | `P 23c9f59 Bind live MCP input control and release endpoint credit` | [log](Run-2026-12-16-GTM-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r0 | FIX | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r1 | FIX | `P ad1c1b0 Preserve custody and teardown ordering during recovery` | [log](Run-2026-12-16-GTP-r1) |
 | 2026-12-16 | [GTP](Unit-GTP) | r2 | FIX | `P 81fc532 Preserve browser custody and drain queued closes` | [log](Run-2026-12-16-GTP-r2) |
@@ -56,11 +57,12 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [PF2](Unit-PF2) | r0 | FIX | `P 7a7eca1 Wake Chrome open on owned X11 window events` | [log](Run-2026-12-16-PF2-r0) |
 | 2026-12-16 | [PG1](Unit-PG1) | r0 | FIX | `P 54e7845 Record passive G1 raster verdicts after verified run termina` | [log](Run-2026-12-16-PG1-r0) |
 | 2026-12-16 | [PG1](Unit-PG1) | r1 | FIX | `P 8f1c06c Discard untracked hover damage and latch interrupted G1 reve` | [log](Run-2026-12-16-PG1-r1) |
-| 2026-12-16 | [PH1](Unit-PH1) | r0 | IN-FLIGHT | `P 0faa399 Add a passive CDP witness for inert raster hover` | [log](Run-2026-12-16-PH1-r0) |
+| 2026-12-16 | [PH1](Unit-PH1) | r0 | FIX | `P 0faa399 Add a passive CDP witness for inert raster hover` | [log](Run-2026-12-16-PH1-r0) |
 | 2026-12-16 | [R12](Unit-R12) | r0 | FIX | `P bc4305a Execute native GUI runs through a durable serial scheduler` | [log](Run-2026-12-16-R12-r0) |
 | 2026-12-16 | [R12](Unit-R12) | r1 | FIX | `P 38f009e Preserve read cancellations and CDP hover motion in run rece` | [log](Run-2026-12-16-R12-r1) |
 | 2026-12-16 | [R13](Unit-R13) | r0 | FIX | `P 9006e92 Bind run IPC and priority cancellation to the pinned session` | [log](Run-2026-12-16-R13-r0) |
 | 2026-12-16 | [R13](Unit-R13) | r1 | KEEP | `P 2b353cc Give queued runs a connect interval within the original dead` | [log](Run-2026-12-16-R13-r1) |
+| 2026-12-16 | [R14](Unit-R14) | r0 | KEEP | `P 93f4476 Bind dynamic MCP runs to negotiated capabilities and live cu` | [log](Run-2026-12-16-R14-r0) |
 | 2026-12-16 | [RUN3](Unit-RUN3) | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [log](Run-2026-12-16-RUN3-r0) |
 | 2026-12-16 | [SH0](Unit-SH0) | r0 | FIX | `L f8a5dd4 Add Lab shadow comparison and private canary fixtures` | [log](Run-2026-12-16-SH0-r0) |
 | 2026-12-16 | [SH0](Unit-SH0) | r1 | KEEP | `L 21bdf90 Require independent evidence for Lab shadow settlements` | [log](Run-2026-12-16-SH0-r1) |

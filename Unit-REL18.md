@@ -2,7 +2,7 @@
 
 **REL18 — version 0.0.18 and CHANGELOG (units integrated since 0.0.17)**
 
-Integrated: not yet
+Integrated: round 2 · product e682cf4 · lab 7bb3faa
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|

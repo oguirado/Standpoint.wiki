@@ -21,3 +21,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CMEAS](Unit-CMEAS) | r1 | KEEP | `P a254b8b Fix measurement outcome map and remove unused import` | [log](Run-2026-12-16-CMEAS-r1) |
 | 2026-12-16 | [MAP2](Unit-MAP2) | r0 | FIX | `P 533f507 Refresh Standpoint truth map and agent docs` | [log](Run-2026-12-16-MAP2-r0) |
 | 2026-12-16 | [MAP2](Unit-MAP2) | r1 | KEEP | `P 230904c Refresh run map anchors after integration` | [log](Run-2026-12-16-MAP2-r1) |
+| 2026-12-16 | [R14](Unit-R14) | r0 | KEEP | `P 93f4476 Bind dynamic MCP runs to negotiated capabilities and live cu` | [log](Run-2026-12-16-R14-r0) |

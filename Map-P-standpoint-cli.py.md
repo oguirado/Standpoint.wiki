@@ -17,7 +17,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CL5RUN](Unit-CL5RUN) | r1 | FIX | `P 2a43fe7 Reject unsupported viewers before attached task intake` | [log](Run-2026-12-16-CL5RUN-r1) |
 | 2026-12-16 | [CL5USE](Unit-CL5USE) | r0 | FIX | `P e8e8b06 Retire configured task perception and goal loops` | [log](Run-2026-12-16-CL5USE-r0) |
 | 2026-12-16 | [GTK](Unit-GTK) | r0 | FIX | `P 0f8a821 Preserve VM settlement authority and serial delivery evidenc` | [log](Run-2026-12-16-GTK-r0) |
-| 2026-12-16 | [GTM](Unit-GTM) | r0 | IN-FLIGHT | `P 23c9f59 Bind live MCP input control and release endpoint credit` | [log](Run-2026-12-16-GTM-r0) |
+| 2026-12-16 | [GTM](Unit-GTM) | r0 | KEEP | `P 23c9f59 Bind live MCP input control and release endpoint credit` | [log](Run-2026-12-16-GTM-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r0 | FIX | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [HG1](Unit-HG1) | r0 | FIX | `P 9a1fc6b Reap serial VM launchers when the control owner exits` | [log](Run-2026-12-16-HG1-r0) |
 | 2026-12-16 | [HG1](Unit-HG1) | r1 | KEEP | `P 0f0c2f3 Reap stalled serial VM owner watchers` | [log](Run-2026-12-16-HG1-r1) |

@@ -14,6 +14,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [ISS56](Unit-ISS56) | r1 | KEEP | `L 1b2b67d Stabilize Browser raster timing and fixture cleanup` | [log](Run-2026-12-16-ISS56-r1) |
 | 2026-12-16 | [ISS58](Unit-ISS58) | r0 | FIX | `P 8e2f84a Bind Browser raster cancellation to the original MCP owner` | [log](Run-2026-12-16-ISS58-r0) |
 | 2026-12-16 | [ISS58](Unit-ISS58) | r1 | FIX | `P 7b7d804 Carry Browser raster cancellation through native input` | [log](Run-2026-12-16-ISS58-r1) |
+| 2026-12-16 | [ISS58](Unit-ISS58) | r2 | KEEP | `P 2a53883 Restore Browser raster admission and cancellation recovery` | [log](Run-2026-12-16-ISS58-r2) |
 | 2026-12-16 | [M10](Unit-M10) | r0 | KEEP | `P 42f11b6 Settle browser field clicks across caret blinks` | [log](Run-2026-12-16-M10-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r0 | FIX | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |

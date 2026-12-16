@@ -17,7 +17,7 @@
 | [AUDR07](Unit-AUDR07) | AUDR07 — fix the confirmed findings of the independent audits of R07 | integrated |
 | [AUDR08](Unit-AUDR08) | AUDR08 — fix the confirmed findings of the independent audits of R08 | integrated |
 | [AUDR09](Unit-AUDR09) | AUDR09 — fix the confirmed findings of the independent audits of R09 | integrated |
-| [AUDSH0](Unit-AUDSH0) | AUDSH0 — fix the confirmed findings of the independent audits of SH0 | in flight |
+| [AUDSH0](Unit-AUDSH0) | AUDSH0 — fix the confirmed findings of the independent audits of SH0 | integrated |
 | [AUDTMP2](Unit-AUDTMP2) | AUDTMP2 — fix the confirmed findings of the independent audits of TMP2 | integrated |
 | [AXF](Unit-AXF) | AXF — Expose actionable AX and preserve visual fallbacks | integrated |
 | [AXN](Unit-AXN) | AXN — Expose witnessed Program accessibility readiness | integrated |
@@ -60,6 +60,7 @@
 | [DMOA](Unit-DMOA) | DMOA — LibreOffice Calc cell input refused with ax_deadline; multiline type rejected (demo findings) | integrated |
 | [DMOB](Unit-DMOB) | DMOB — browser typing refused by its own autocomplete popup (demo finding) | integrated |
 | [DMOK](Unit-DMOK) | DMOK — keyboard vocabulary gaps seen live: × in Calculator, Enter in terminal, rotation keys in Blender (demo findings) | integrated |
+| [DOCOPEN](Unit-DOCOPEN) | DOCOPEN — Remove closed issues from the README open-issues table | in flight |
 | [FLK2](Unit-FLK2) | FLK2 — load-robust timing assertion in the PERF11 CDP lifecycle wake test (flake blocks the critical path) | integrated |
 | [FREEZE](Unit-FREEZE) | FREEZE — Pin the tested product and lab revisions | integrated |
 | [GAME1](Unit-GAME1) | GAME1 — SDL/OpenGL games cannot be opened (WINDOW_UNPROVED) and /usr/games wrapper scripts are refused (unaudited_wrappe | integrated |
@@ -68,9 +69,10 @@
 | [GTA](Unit-GTA) | GTA — Authority and custody: bounded display acquisition, retired reasons, receiver faults, watch lifetime, display cust | integrated |
 | [GTC1](Unit-GTC1) | GTC1 — CDP lifecycle: modals, detach, copy faults, editable projection, focus emulation, frame pins, dialogs | integrated |
 | [GTC2](Unit-GTC2) | GTC2 — CDP fault propagation, tab births, batch replies, wake hints, dispatch admission, hover cleanup | integrated |
+| [GTCX](Unit-GTCX) | GTCX — public error contract alignment (bake-off A confirmed findings, Discussion #55) | in flight |
 | [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
 | [GTK](Unit-GTK) | GTK — Serial delivery truth (blocker) and serial settlement routing | integrated |
-| [GTM](Unit-GTM) | GTM — MCP: cancellation scope, live interruption, deadline journaling, session-key admission, ingress deadlines, endpoin | in flight |
+| [GTM](Unit-GTM) | GTM — MCP: cancellation scope, live interruption, deadline journaling, session-key admission, ingress deadlines, endpoin | integrated |
 | [GTP](Unit-GTP) | GTP — Coordinator: proved refusal recovery, executor shutdown, bounded teardown, resolver guard, prior-lease close, curs | integrated |
 | [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | integrated |
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
@@ -108,7 +110,7 @@
 | [KEYX](Unit-KEYX) | KEYX — Preserve focus ownership and add calculator and edit keys | integrated |
 | [LERR1](Unit-LERR1) | LERR1 — LAUNCH_FAILED must surface the child's last stderr line(s) in error_detail | integrated |
 | [LOAD](Unit-LOAD) | LOAD — Measure cold and warm X11 acceptance under load | integrated |
-| [M10](Unit-M10) | M10 — prove the first visual action of a session (#10) | in flight |
+| [M10](Unit-M10) | M10 — prove the first visual action of a session (#10) | integrated |
 | [M29](Unit-M29) | M29 — close receipt must say forced when the TERM grace expired, and explain the surviving member (#29) | integrated |
 | [M56](Unit-M56) | M56 — causal raster proof for long hover fades (#56) | integrated |
 | [MAP](Unit-MAP) | MAP — Prove the residual map after MAP1 and REL5 | integrated |
@@ -167,7 +169,7 @@
 | [REL15](Unit-REL15) | REL15 — version 0.0.15 and CHANGELOG (X86C, P9R, TMP1/TMP2 and standpoint_run groundwork) | integrated |
 | [REL16](Unit-REL16) | REL16 — version 0.0.16 and CHANGELOG (units integrated since 0.0.15) | integrated |
 | [REL17](Unit-REL17) | REL17 — version 0.0.17 and CHANGELOG (units integrated since 0.0.16) | integrated |
-| [REL18](Unit-REL18) | REL18 — version 0.0.18 and CHANGELOG (units integrated since 0.0.17) | in flight |
+| [REL18](Unit-REL18) | REL18 — version 0.0.18 and CHANGELOG (units integrated since 0.0.17) | integrated |
 | [REL5](Unit-REL5) | REL5 — version 0.0.5, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL6](Unit-REL6) | REL6 — version 0.0.6, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL7](Unit-REL7) | REL7 — version 0.0.7, CHANGELOG with the audit fixes, and an honest support matrix | integrated |

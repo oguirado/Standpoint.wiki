@@ -20,4 +20,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [TMP1](Unit-TMP1) | r1 | KEEP | `P 1be535b Align temporary directory trust with private endpoint checks` | [log](Run-2026-12-15-TMP1-r1) |
 | 2026-12-15 | [TMP2](Unit-TMP2) | r0 | FIX | `P e588e03 Keep Chrome singleton sockets within Unix path limits` | [log](Run-2026-12-15-TMP2-r0) |
 | 2026-12-16 | [MAP2](Unit-MAP2) | r0 | FIX | `P 533f507 Refresh Standpoint truth map and agent docs` | [log](Run-2026-12-16-MAP2-r0) |
+| 2026-12-16 | [R14](Unit-R14) | r0 | KEEP | `P 93f4476 Bind dynamic MCP runs to negotiated capabilities and live cu` | [log](Run-2026-12-16-R14-r0) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
