@@ -68,7 +68,7 @@
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | in flight |
 | [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | in flight |
 | [HG3](Unit-HG3) | HG3 — release per-connection journals and closed sessions | in flight |
-| [HG4](Unit-HG4) | HG4 — graphical Lab smoke must pass its own SEC1 secret gate | in flight |
+| [HG4](Unit-HG4) | HG4 — graphical Lab smoke must pass its own SEC1 secret gate | integrated |
 | [HG5](Unit-HG5) | HG5 — prepared-VM `_observe` override must accept the retained frame | integrated |
 | [HYG](Unit-HYG) | HYG — Bound closed run retention and filter program names | integrated |
 | [I1](Unit-I1) | I1 — prior_close_lease is kept across every control_epoch advance and cleared on resume | integrated |

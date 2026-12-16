@@ -22,6 +22,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDTMP2](Unit-AUDTMP2) | r3 | KEEP | `P 3826b1c Drain owned resources before reporting external cleanup fail` | [log](Run-2026-12-16-AUDTMP2-r3) |
 | 2026-12-16 | [CDE](Unit-CDE) | r0 | KEEP | `P d63f590 Consolidate environment failures and group cleanup` | [log](Run-2026-12-16-CDE-r0) |
 | 2026-12-16 | [CPEER](Unit-CPEER) | r0 | KEEP | `P 87069cc Document why Linux peer credentials require nix` | [log](Run-2026-12-16-CPEER-r0) |
+| 2026-12-16 | [GTE](Unit-GTE) | r0 | FIX | `P 2766159 Preserve environment custody through startup and teardown` | [log](Run-2026-12-16-GTE-r0) |
+| 2026-12-16 | [GTE](Unit-GTE) | r1 | IN-FLIGHT | `P 3755d00 Prove private clone cleanup and preserve launch refusals` | [log](Run-2026-12-16-GTE-r1) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r0 | FIX | `P 5bcd53d Report redacted stderr on application launch failures` | [log](Run-2026-12-16-LERR1-r0) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r1 | FIX | `P 060ff1b Preserve and redact application launch diagnostics` | [log](Run-2026-12-16-LERR1-r1) |
@@ -32,3 +34,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r1 | FIX | `P 652086c Validate overflow UID mapping for trusted directory ancestry` | [log](Run-2026-12-16-USERNS1-r1) |
+| 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |

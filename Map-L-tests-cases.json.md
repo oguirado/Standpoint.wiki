@@ -11,9 +11,11 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r0 | FIX | `P b17945a Keep repeat owned browser clicks on checked X11 motion` | [log](Run-2026-12-16-AUDGX86C-r0) |
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [log](Run-2026-12-16-AUDGX86C-r1) |
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [log](Run-2026-12-16-AUDP9R-r2) |
-| 2026-12-16 | [HG2](Unit-HG2) | r0 | IN-FLIGHT | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
-| 2026-12-16 | [HG3](Unit-HG3) | r0 | IN-FLIGHT | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
-| 2026-12-16 | [HG4](Unit-HG4) | r0 | IN-FLIGHT | `L 3057433 Scope SEC1 exclusions to endpoint creation keys` | [log](Run-2026-12-16-HG4-r0) |
+| 2026-12-16 | [GTE](Unit-GTE) | r0 | FIX | `P 2766159 Preserve environment custody through startup and teardown` | [log](Run-2026-12-16-GTE-r0) |
+| 2026-12-16 | [HG1](Unit-HG1) | r0 | FIX | `P 9a1fc6b Reap serial VM launchers when the control owner exits` | [log](Run-2026-12-16-HG1-r0) |
+| 2026-12-16 | [HG2](Unit-HG2) | r0 | FIX | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
+| 2026-12-16 | [HG3](Unit-HG3) | r0 | FIX | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
+| 2026-12-16 | [HG4](Unit-HG4) | r0 | KEEP | `L 3057433 Scope SEC1 exclusions to endpoint creation keys` | [log](Run-2026-12-16-HG4-r0) |
 | 2026-12-16 | [HG5](Unit-HG5) | r0 | KEEP | `P 5bf5ea0 Accept retained frames in prepared VM observation` | [log](Run-2026-12-16-HG5-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r1 | KEEP | `L 15ff337 Sort the ISS29 Rust case in the Lab roster` | [log](Run-2026-12-16-ISS29-r1) |
@@ -23,6 +25,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [RUN3](Unit-RUN3) | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [log](Run-2026-12-16-RUN3-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r1 | FIX | `P 652086c Validate overflow UID mapping for trusted directory ancestry` | [log](Run-2026-12-16-USERNS1-r1) |
+| 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
+| 2026-12-16 | [USERNS2](Unit-USERNS2) | r1 | IN-FLIGHT | `P f5448f2 Align namespace ancestry and redact resident logs` | [log](Run-2026-12-16-USERNS2-r1) |
 | 2026-12-16 | [VMSIG1](Unit-VMSIG1) | r0 | KEEP | `P 6d04e76 Accept retained frames in the serial VM observe override` | [log](Run-2026-12-16-VMSIG1-r0) |
 | 2026-12-16 | [WHL1](Unit-WHL1) | r0 | KEEP | `P a7dc95f Sync wheel source inventory with tracked files` | [log](Run-2026-12-16-WHL1-r0) |
 | 2026-12-16 | [X86C](Unit-X86C) | r0 | FIX | `P 70d95c6 Verify the browser smoke click before typing` | [log](Run-2026-12-16-X86C-r0) |
@@ -33,3 +37,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86C](Unit-X86C) | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [log](Run-2026-12-16-X86C-r5) |
 | 2026-12-16 | [X86D](Unit-X86D) | r0 | FIX | `P 5a7d80c Wait for the checked browser pointer landing` | [log](Run-2026-12-16-X86D-r0) |
 | 2026-12-16 | [X86E](Unit-X86E) | r0 | FIX | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |
+| 2026-12-16 | [X86E](Unit-X86E) | r1 | FIX | `P 5422be3 Restore custody-checked cold browser hover` | [log](Run-2026-12-16-X86E-r1) |

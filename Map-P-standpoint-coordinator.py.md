@@ -28,8 +28,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [WAIT](Unit-WAIT) | r0 | FIX | `P 4f9c654 Keep Standpoint waits and uncertain outcomes recoverable` | [log](Run-2026-12-15-WAIT-r0) |
 | 2026-12-15 | [WAIT](Unit-WAIT) | r1 | KEEP | `P 7946915 Fix wait recovery and close lease checks` | [log](Run-2026-12-15-WAIT-r1) |
 | 2026-12-16 | [AUDTMP2](Unit-AUDTMP2) | r1 | FIX | `P 1463e4c Prove Chrome temporary directory rollback` | [log](Run-2026-12-16-AUDTMP2-r1) |
-| 2026-12-16 | [HG2](Unit-HG2) | r0 | IN-FLIGHT | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
-| 2026-12-16 | [HG3](Unit-HG3) | r0 | IN-FLIGHT | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
+| 2026-12-16 | [HG2](Unit-HG2) | r0 | FIX | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
+| 2026-12-16 | [HG3](Unit-HG3) | r0 | FIX | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [ISS37](Unit-ISS37) | r0 | FIX | `P 3b8e439 Report native browser popup refusals before typing` | [log](Run-2026-12-16-ISS37-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |
@@ -40,6 +40,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [LERR1](Unit-LERR1) | r3 | KEEP | `P 6c96ad7 Restore launch stderr credential redaction` | [log](Run-2026-12-16-LERR1-r3) |
 | 2026-12-16 | [PERF10](Unit-PERF10) | r1 | KEEP | `P b370d7c Scope AT-SPI control wakeups to verified settlements` | [log](Run-2026-12-16-PERF10-r1) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
+| 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
+| 2026-12-16 | [USERNS2](Unit-USERNS2) | r1 | IN-FLIGHT | `P f5448f2 Align namespace ancestry and redact resident logs` | [log](Run-2026-12-16-USERNS2-r1) |
 | 2026-12-16 | [VMSIG1](Unit-VMSIG1) | r0 | KEEP | `P 6d04e76 Accept retained frames in the serial VM observe override` | [log](Run-2026-12-16-VMSIG1-r0) |
 | 2026-12-16 | [X86C](Unit-X86C) | r2 | FIX | `P 039a42f Preserve native faults in browser click diagnostics` | [log](Run-2026-12-16-X86C-r2) |
 | 2026-12-16 | [X86C](Unit-X86C) | r3 | FIX | `P 89ebec5 Include the run journal in the release source inventory` | [log](Run-2026-12-16-X86C-r3) |
