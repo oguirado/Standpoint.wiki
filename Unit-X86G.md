@@ -2,7 +2,7 @@
 
 **X86G — hosted x86_64 browser click: CDP `mouseMoved` ACK timeout on the pre-hover fallback (intermittent)**
 
-Integrated: not yet
+Integrated: round 4 · product 42b31b0 · lab 0cf6b15
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Integrated: not yet
 | 2026-12-16 | r1 | FIX | sol-read | [r1](Run-2026-12-16-X86G-r1) |
 | 2026-12-16 | r2 | FIX | sol-read | [r2](Run-2026-12-16-X86G-r2) |
 | 2026-12-16 | r3 | FIX | sol-read | [r3](Run-2026-12-16-X86G-r3) |
-| 2026-12-16 | r4 | IN-FLIGHT | sol-read | [r4](Run-2026-12-16-X86G-r4) |
+| 2026-12-16 | r4 | KEEP | sol-read | [r4](Run-2026-12-16-X86G-r4) |
 
 ## Handoff report (excerpt)
 

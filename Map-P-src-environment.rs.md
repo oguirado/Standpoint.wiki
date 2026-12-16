@@ -32,7 +32,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [LERR1](Unit-LERR1) | r2 | FIX | `P 05ec60c Preserve launch diagnostics during stderr redaction` | [log](Run-2026-12-16-LERR1-r2) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r3 | KEEP | `P 6c96ad7 Restore launch stderr credential redaction` | [log](Run-2026-12-16-LERR1-r3) |
 | 2026-12-16 | [M29](Unit-M29) | r0 | KEEP | `P b72e4cb Report forced browser close and TERM survivors` | [log](Run-2026-12-16-M29-r0) |
-| 2026-12-16 | [PF2](Unit-PF2) | r0 | IN-FLIGHT | `P 7a7eca1 Wake Chrome open on owned X11 window events` | [log](Run-2026-12-16-PF2-r0) |
+| 2026-12-16 | [PF2](Unit-PF2) | r0 | FIX | `P 7a7eca1 Wake Chrome open on owned X11 window events` | [log](Run-2026-12-16-PF2-r0) |
 | 2026-12-16 | [R15](Unit-R15) | r2 | FIX | `P 3a64dc4 Own serial guest input and exit proof on the run clock` | [log](Run-2026-12-16-R15-r2) |
 | 2026-12-16 | [R15](Unit-R15) | r3 | KEEP | `P 22a1be8 Fix serial refusal journaling and forced group cleanup` | [log](Run-2026-12-16-R15-r3) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |

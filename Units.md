@@ -68,7 +68,8 @@
 | [GTC1](Unit-GTC1) | GTC1 — CDP lifecycle: modals, detach, copy faults, editable projection, focus emulation, frame pins, dialogs | integrated |
 | [GTC2](Unit-GTC2) | GTC2 — CDP fault propagation, tab births, batch replies, wake hints, dispatch admission, hover cleanup | integrated |
 | [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
-| [GTK](Unit-GTK) | GTK — Serial delivery truth (blocker) and serial settlement routing | in flight |
+| [GTK](Unit-GTK) | GTK — Serial delivery truth (blocker) and serial settlement routing | integrated |
+| [GTP](Unit-GTP) | GTP — Coordinator: proved refusal recovery, executor shutdown, bounded teardown, resolver guard, prior-lease close, curs | in flight |
 | [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | integrated |
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
 | [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | integrated |
@@ -135,6 +136,7 @@
 | [PF1](Unit-PF1) | PF1 — native Program readback instead of Python busctl (Mines 1.5 s per readback) | integrated |
 | [PF2](Unit-PF2) | PF2 — Chrome open waits 2.4 s in poll_wait | in flight |
 | [PG1](Unit-PG1) | PG1 — animated raster mask and passive shadow verdict | in flight |
+| [PH1](Unit-PH1) | PH1 — Chrome hover-inert witness in passive shadow | in flight |
 | [R01](Unit-R01) | R01 — standpoint_run closed plan and receipt contract (schema + Rust types, no execution) | integrated |
 | [R02](Unit-R02) | R02 — timing lineage and attribution for standpoint_run (Lab) | integrated |
 | [R03](Unit-R03) | R03 — offered trials and independent scoreboard (Lab) | integrated |
@@ -187,5 +189,5 @@
 | [X86D](Unit-X86D) | X86D — make the cold-hover pointer sample robust on slow hosted x86 runners (intermittent STALE_FRAME) | integrated |
 | [X86E](Unit-X86E) | X86E — cold-hover pointer probe never observes motion on hosted x86_64 (deterministic after X86D) | integrated |
 | [X86F](Unit-X86F) | X86F — restore the hosted-proven silent-hover recovery (X86E r2 regressed it on hosted x86_64) | in flight |
-| [X86G](Unit-X86G) | X86G — hosted x86_64 browser click: CDP `mouseMoved` ACK timeout on the pre-hover fallback (intermittent) | in flight |
+| [X86G](Unit-X86G) | X86G — hosted x86_64 browser click: CDP `mouseMoved` ACK timeout on the pre-hover fallback (intermittent) | integrated |
 | [XPY1](Unit-XPY1) | XPY1 — the x86_64 prebuilt route accepts a verified distro-patched CPython 3.12 instead of falling back to a source buil | integrated |

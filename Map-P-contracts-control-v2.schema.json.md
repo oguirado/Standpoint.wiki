@@ -9,4 +9,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [PERF3](Unit-PERF3) | r0 | FIX | `P 8a9f03e Report per-stage timings in MCP tool replies` | [log](Run-2026-12-15-PERF3-r0) |
 | 2026-12-15 | [PERF3](Unit-PERF3) | r1 | KEEP | `P 6c52874 Preserve exclusive MCP timing across long native calls` | [log](Run-2026-12-15-PERF3-r1) |
 | 2026-12-15 | [TIM1](Unit-TIM1) | r0 | FIX | `P e526b10 Pin the Standpoint MCP timing contract` | [log](Run-2026-12-15-TIM1-r0) |
+| 2026-12-16 | [GTP](Unit-GTP) | r0 | IN-FLIGHT | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |

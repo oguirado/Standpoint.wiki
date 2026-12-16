@@ -43,6 +43,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r1 | KEEP | `L 6bd2b2d Fix Lab coverage after native planner retirement` | [log](Run-2026-12-16-CL5RS-r1) |
 | 2026-12-16 | [CL5USE](Unit-CL5USE) | r0 | FIX | `P e8e8b06 Retire configured task perception and goal loops` | [log](Run-2026-12-16-CL5USE-r0) |
 | 2026-12-16 | [CTOOL](Unit-CTOOL) | r0 | FIX | `P 0acec55 Compile normalized tool map to stable v1 bytes` | [log](Run-2026-12-16-CTOOL-r0) |
+| 2026-12-16 | [GTP](Unit-GTP) | r0 | IN-FLIGHT | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [HG2](Unit-HG2) | r1 | KEEP | `P 26404ef Fence Program inserts with conflicting settlement evidence` | [log](Run-2026-12-16-HG2-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r1 | FIX | `P b6ff231 Preserve transport replay and observation evidence` | [log](Run-2026-12-16-HG3-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r2 | FIX | `P b2527bb Preserve HG3 observation and close replay` | [log](Run-2026-12-16-HG3-r2) |

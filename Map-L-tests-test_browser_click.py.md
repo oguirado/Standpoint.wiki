@@ -19,3 +19,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86G](Unit-X86G) | r1 | FIX | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
 | 2026-12-16 | [X86G](Unit-X86G) | r2 | FIX | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |
 | 2026-12-16 | [X86G](Unit-X86G) | r3 | FIX | `P 97906a8 Trace fresh browser hover and stabilize smoke replay` | [log](Run-2026-12-16-X86G-r3) |
+| 2026-12-16 | [X86G](Unit-X86G) | r4 | KEEP | `P f78cf6e Select software rendering for GPU-less owned Chrome` | [log](Run-2026-12-16-X86G-r4) |

@@ -12,3 +12,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [NATP](Unit-NATP) | r1 | KEEP | `P 33495b0 Clamp private startup stages and preserve clone error causes` | [log](Run-2026-12-15-NATP-r1) |
 | 2026-12-16 | [X86G](Unit-X86G) | r2 | FIX | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |
 | 2026-12-16 | [X86G](Unit-X86G) | r3 | FIX | `P 97906a8 Trace fresh browser hover and stabilize smoke replay` | [log](Run-2026-12-16-X86G-r3) |
+| 2026-12-16 | [X86G](Unit-X86G) | r4 | KEEP | `P f78cf6e Select software rendering for GPU-less owned Chrome` | [log](Run-2026-12-16-X86G-r4) |
