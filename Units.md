@@ -64,9 +64,10 @@
 | [GAME1](Unit-GAME1) | GAME1 — SDL/OpenGL games cannot be opened (WINDOW_UNPROVED) and /usr/games wrapper scripts are refused (unaudited_wrappe | integrated |
 | [GAMES1](Unit-GAMES1) | GAMES1 — authorize /usr/games as a program root (games such as GNOME Mines) | integrated |
 | [GATE3](Unit-GATE3) | GATE3 — tool-map drift after MW1: declare `select_window` in the canonical contract | integrated |
-| [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | in flight |
-| [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | in flight |
-| [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | in flight |
+| [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
+| [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | in flight |
+| [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
+| [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | integrated |
 | [HG3](Unit-HG3) | HG3 — release per-connection journals and closed sessions | in flight |
 | [HG4](Unit-HG4) | HG4 — graphical Lab smoke must pass its own SEC1 secret gate | integrated |
 | [HG5](Unit-HG5) | HG5 — prepared-VM `_observe` override must accept the retained frame | integrated |
@@ -124,6 +125,7 @@
 | [PERF7](Unit-PERF7) | PERF7 — Wake IPC on readiness and verify RGB during transfer | integrated |
 | [PERF8](Unit-PERF8) | PERF8 — visual-mark OCR: label only the retained marks, in ONE Tesseract process per observation (#41; ~5 s per call mea | integrated |
 | [PERF9](Unit-PERF9) | > Path legend: `P/` = your product worktree (the repository you are working in). `L/` = your lab worktree, the sibling ` | integrated |
+| [PF1](Unit-PF1) | PF1 — native Program readback instead of Python busctl (Mines 1.5 s per readback) | in flight |
 | [R01](Unit-R01) | R01 — standpoint_run closed plan and receipt contract (schema + Rust types, no execution) | integrated |
 | [R02](Unit-R02) | R02 — timing lineage and attribution for standpoint_run (Lab) | integrated |
 | [R03](Unit-R03) | R03 — offered trials and independent scoreboard (Lab) | integrated |
@@ -162,7 +164,7 @@
 | [TMP2](Unit-TMP2) | TMP2 — Chrome launch fails (`socket_path_too_long`) when TMPDIR is a long private path, as clean harnesses use | integrated |
 | [TTL](Unit-TTL) | TTL — Freeze observation expiry and accept nested close context | integrated |
 | [USERNS1](Unit-USERNS1) | USERNS1 — accept a trusted TMPDIR inside an unprivileged user namespace | integrated |
-| [USERNS2](Unit-USERNS2) | USERNS2 — IPC endpoint ancestry in a user namespace, and surface the resident host's failure | in flight |
+| [USERNS2](Unit-USERNS2) | USERNS2 — IPC endpoint ancestry in a user namespace, and surface the resident host's failure | integrated |
 | [VIS1](Unit-VIS1) | VIS1 — receiver-free raster clicks skip the repeated settlement AT-SPI reads (1.42 s of a 2.1 s Mines click) | integrated |
 | [VIS2](Unit-VIS2) | VIS2 — pure-vision click on a canvas app returns UNPROVED although the effect happened (GNOME Mines 10/10) | integrated |
 | [VMSIG1](Unit-VMSIG1) | VMSIG1 — regression tests for override signature drift (prepared VM `_settlement`, serial VM `_observe`) | integrated |
@@ -171,5 +173,6 @@
 | [WHL1](Unit-WHL1) | WHL1 — wheel build source inventory out of sync with the tree (release build broken at integration HEAD) | integrated |
 | [X86C](Unit-X86C) | X86C — x86_64 hosted smoke: browser click returns INPUT_UNCERTAIN with page_clicks 0 (regression 0.0.13 → 0.0.14) | integrated |
 | [X86D](Unit-X86D) | X86D — make the cold-hover pointer sample robust on slow hosted x86 runners (intermittent STALE_FRAME) | integrated |
-| [X86E](Unit-X86E) | X86E — cold-hover pointer probe never observes motion on hosted x86_64 (deterministic after X86D) | in flight |
+| [X86E](Unit-X86E) | X86E — cold-hover pointer probe never observes motion on hosted x86_64 (deterministic after X86D) | integrated |
+| [X86F](Unit-X86F) | X86F — restore the hosted-proven silent-hover recovery (X86E r2 regressed it on hosted x86_64) | in flight |
 | [XPY1](Unit-XPY1) | XPY1 — the x86_64 prebuilt route accepts a verified distro-patched CPython 3.12 instead of falling back to a source buil | integrated |

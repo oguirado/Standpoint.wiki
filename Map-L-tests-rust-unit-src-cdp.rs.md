@@ -17,3 +17,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86D](Unit-X86D) | r0 | FIX | `P 5a7d80c Wait for the checked browser pointer landing` | [log](Run-2026-12-16-X86D-r0) |
 | 2026-12-16 | [X86E](Unit-X86E) | r0 | FIX | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |
 | 2026-12-16 | [X86E](Unit-X86E) | r1 | FIX | `P 5422be3 Restore custody-checked cold browser hover` | [log](Run-2026-12-16-X86E-r1) |
+| 2026-12-16 | [X86E](Unit-X86E) | r2 | KEEP | `P a583b39 Recover silent cold browser hover with custody checks` | [log](Run-2026-12-16-X86E-r2) |
