@@ -16,6 +16,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [PERF7](Unit-PERF7) | r0 | KEEP | `P 285104f Wake IPC on readiness and verify frames during receive` | [log](Run-2026-12-15-PERF7-r0) |
 | 2026-12-16 | [CDI](Unit-CDI) | r0 | KEEP | `P ed5bc11 Share canonical IPC reply encoding` | [log](Run-2026-12-16-CDI-r0) |
 | 2026-12-16 | [CPEER](Unit-CPEER) | r0 | KEEP | `P 87069cc Document why Linux peer credentials require nix` | [log](Run-2026-12-16-CPEER-r0) |
+| 2026-12-16 | [ISS58](Unit-ISS58) | r1 | FIX | `P 7b7d804 Carry Browser raster cancellation through native input` | [log](Run-2026-12-16-ISS58-r1) |
 | 2026-12-16 | [R13](Unit-R13) | r0 | FIX | `P 9006e92 Bind run IPC and priority cancellation to the pinned session` | [log](Run-2026-12-16-R13-r0) |
 | 2026-12-16 | [R13](Unit-R13) | r1 | KEEP | `P 2b353cc Give queued runs a connect interval within the original dead` | [log](Run-2026-12-16-R13-r1) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |

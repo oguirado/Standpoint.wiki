@@ -70,7 +70,8 @@
 | [GTC2](Unit-GTC2) | GTC2 — CDP fault propagation, tab births, batch replies, wake hints, dispatch admission, hover cleanup | integrated |
 | [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
 | [GTK](Unit-GTK) | GTK — Serial delivery truth (blocker) and serial settlement routing | integrated |
-| [GTP](Unit-GTP) | GTP — Coordinator: proved refusal recovery, executor shutdown, bounded teardown, resolver guard, prior-lease close, curs | in flight |
+| [GTM](Unit-GTM) | GTM — MCP: cancellation scope, live interruption, deadline journaling, session-key admission, ingress deadlines, endpoin | in flight |
+| [GTP](Unit-GTP) | GTP — Coordinator: proved refusal recovery, executor shutdown, bounded teardown, resolver guard, prior-lease close, curs | integrated |
 | [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | integrated |
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
 | [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | integrated |
@@ -101,7 +102,7 @@
 | [ISS46](Unit-ISS46) | ISS46 — Attribute Program dispatch time | integrated |
 | [ISS47](Unit-ISS47) | ISS47 — Admit attached runs under deep private directories | integrated |
 | [ISS48](Unit-ISS48) | ISS48 — Name prohibited artifact mode bits | integrated |
-| [ISS56](Unit-ISS56) | ISS56 — Require input-bound evidence for Browser raster click settlement | in flight |
+| [ISS56](Unit-ISS56) | ISS56 — Require input-bound evidence for Browser raster click settlement | integrated |
 | [ISS57](Unit-ISS57) | ISS57 — Describe bounded LERR1 launch diagnostics in the closed Reply schema | integrated |
 | [ISS58](Unit-ISS58) | ISS58 — Carry MCP cancellation to the owner before Browser input | in flight |
 | [KEYX](Unit-KEYX) | KEYX — Preserve focus ownership and add calculator and edit keys | integrated |
@@ -140,8 +141,9 @@
 | [PERF9](Unit-PERF9) | > Path legend: `P/` = your product worktree (the repository you are working in). `L/` = your lab worktree, the sibling ` | integrated |
 | [PF1](Unit-PF1) | PF1 — native Program readback instead of Python busctl (Mines 1.5 s per readback) | integrated |
 | [PF2](Unit-PF2) | PF2 — Chrome open waits 2.4 s in poll_wait | integrated |
-| [PG1](Unit-PG1) | PG1 — animated raster mask and passive shadow verdict | in flight |
+| [PG1](Unit-PG1) | PG1 — animated raster mask and passive shadow verdict | integrated |
 | [PH1](Unit-PH1) | PH1 — Chrome hover-inert witness in passive shadow | in flight |
+| [PH3](Unit-PH3) | PH3 — generation-bound X11 canvas hover canary | in flight |
 | [R01](Unit-R01) | R01 — standpoint_run closed plan and receipt contract (schema + Rust types, no execution) | integrated |
 | [R02](Unit-R02) | R02 — timing lineage and attribution for standpoint_run (Lab) | integrated |
 | [R03](Unit-R03) | R03 — offered trials and independent scoreboard (Lab) | integrated |

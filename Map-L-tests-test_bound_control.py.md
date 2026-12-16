@@ -46,6 +46,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [GTP](Unit-GTP) | r0 | FIX | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r1 | FIX | `P ad1c1b0 Preserve custody and teardown ordering during recovery` | [log](Run-2026-12-16-GTP-r1) |
 | 2026-12-16 | [GTP](Unit-GTP) | r2 | FIX | `P 81fc532 Preserve browser custody and drain queued closes` | [log](Run-2026-12-16-GTP-r2) |
+| 2026-12-16 | [GTP](Unit-GTP) | r3 | KEEP | `P 4f81493 Fix reply diagnostics and superseded close recovery` | [log](Run-2026-12-16-GTP-r3) |
 | 2026-12-16 | [HG2](Unit-HG2) | r1 | KEEP | `P 26404ef Fence Program inserts with conflicting settlement evidence` | [log](Run-2026-12-16-HG2-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r1 | FIX | `P b6ff231 Preserve transport replay and observation evidence` | [log](Run-2026-12-16-HG3-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r2 | FIX | `P b2527bb Preserve HG3 observation and close replay` | [log](Run-2026-12-16-HG3-r2) |

@@ -24,4 +24,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [REL17](Unit-REL17) | r0 | FIX | `P 1d535dd Prepare Standpoint 0.0.17 release notes and versions` | [log](Run-2026-12-16-REL17-r0) |
 | 2026-12-16 | [REL17](Unit-REL17) | r1 | KEEP | `P 289eb9b Ground Standpoint 0.0.17 release notes in verification evide` | [log](Run-2026-12-16-REL17-r1) |
 | 2026-12-16 | [REL18](Unit-REL18) | r0 | FIX | `P 5747787 Prepare Standpoint 0.0.18 release` | [log](Run-2026-12-16-REL18-r0) |
-| 2026-12-16 | [REL18](Unit-REL18) | r1 | IN-FLIGHT | `P 5ab5003 Correct Standpoint 0.0.18 release evidence` | [log](Run-2026-12-16-REL18-r1) |
+| 2026-12-16 | [REL18](Unit-REL18) | r1 | FIX | `P 5ab5003 Correct Standpoint 0.0.18 release evidence` | [log](Run-2026-12-16-REL18-r1) |

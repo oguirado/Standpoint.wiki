@@ -30,9 +30,11 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDTMP2](Unit-AUDTMP2) | r1 | FIX | `P 1463e4c Prove Chrome temporary directory rollback` | [log](Run-2026-12-16-AUDTMP2-r1) |
 | 2026-12-16 | [GTK](Unit-GTK) | r0 | FIX | `P 0f8a821 Preserve VM settlement authority and serial delivery evidenc` | [log](Run-2026-12-16-GTK-r0) |
 | 2026-12-16 | [GTK](Unit-GTK) | r1 | KEEP | `P e6ee3de Preserve pre-dispatch cancellation for serial VMs` | [log](Run-2026-12-16-GTK-r1) |
+| 2026-12-16 | [GTM](Unit-GTM) | r0 | IN-FLIGHT | `P 23c9f59 Bind live MCP input control and release endpoint credit` | [log](Run-2026-12-16-GTM-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r0 | FIX | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r1 | FIX | `P ad1c1b0 Preserve custody and teardown ordering during recovery` | [log](Run-2026-12-16-GTP-r1) |
 | 2026-12-16 | [GTP](Unit-GTP) | r2 | FIX | `P 81fc532 Preserve browser custody and drain queued closes` | [log](Run-2026-12-16-GTP-r2) |
+| 2026-12-16 | [GTP](Unit-GTP) | r3 | KEEP | `P 4f81493 Fix reply diagnostics and superseded close recovery` | [log](Run-2026-12-16-GTP-r3) |
 | 2026-12-16 | [HG2](Unit-HG2) | r0 | FIX | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
 | 2026-12-16 | [HG2](Unit-HG2) | r1 | KEEP | `P 26404ef Fence Program inserts with conflicting settlement evidence` | [log](Run-2026-12-16-HG2-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r0 | FIX | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
@@ -44,12 +46,13 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [ISS37](Unit-ISS37) | r0 | FIX | `P 3b8e439 Report native browser popup refusals before typing` | [log](Run-2026-12-16-ISS37-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
-| 2026-12-16 | [ISS58](Unit-ISS58) | r0 | IN-FLIGHT | `P 8e2f84a Bind Browser raster cancellation to the original MCP owner` | [log](Run-2026-12-16-ISS58-r0) |
+| 2026-12-16 | [ISS58](Unit-ISS58) | r0 | FIX | `P 8e2f84a Bind Browser raster cancellation to the original MCP owner` | [log](Run-2026-12-16-ISS58-r0) |
+| 2026-12-16 | [ISS58](Unit-ISS58) | r1 | FIX | `P 7b7d804 Carry Browser raster cancellation through native input` | [log](Run-2026-12-16-ISS58-r1) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r0 | FIX | `P 5bcd53d Report redacted stderr on application launch failures` | [log](Run-2026-12-16-LERR1-r0) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r1 | FIX | `P 060ff1b Preserve and redact application launch diagnostics` | [log](Run-2026-12-16-LERR1-r1) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r2 | FIX | `P 05ec60c Preserve launch diagnostics during stderr redaction` | [log](Run-2026-12-16-LERR1-r2) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r3 | KEEP | `P 6c96ad7 Restore launch stderr credential redaction` | [log](Run-2026-12-16-LERR1-r3) |
-| 2026-12-16 | [M10](Unit-M10) | r0 | IN-FLIGHT | `P 42f11b6 Settle browser field clicks across caret blinks` | [log](Run-2026-12-16-M10-r0) |
+| 2026-12-16 | [M10](Unit-M10) | r0 | KEEP | `P 42f11b6 Settle browser field clicks across caret blinks` | [log](Run-2026-12-16-M10-r0) |
 | 2026-12-16 | [PERF10](Unit-PERF10) | r1 | KEEP | `P b370d7c Scope AT-SPI control wakeups to verified settlements` | [log](Run-2026-12-16-PERF10-r1) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
