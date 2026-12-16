@@ -64,6 +64,12 @@
 | [GAME1](Unit-GAME1) | GAME1 — SDL/OpenGL games cannot be opened (WINDOW_UNPROVED) and /usr/games wrapper scripts are refused (unaudited_wrappe | integrated |
 | [GAMES1](Unit-GAMES1) | GAMES1 — authorize /usr/games as a program root (games such as GNOME Mines) | integrated |
 | [GATE3](Unit-GATE3) | GATE3 — tool-map drift after MW1: declare `select_window` in the canonical contract | integrated |
+| [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | in flight |
+| [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | in flight |
+| [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | in flight |
+| [HG3](Unit-HG3) | HG3 — release per-connection journals and closed sessions | in flight |
+| [HG4](Unit-HG4) | HG4 — graphical Lab smoke must pass its own SEC1 secret gate | in flight |
+| [HG5](Unit-HG5) | HG5 — prepared-VM `_observe` override must accept the retained frame | integrated |
 | [HYG](Unit-HYG) | HYG — Bound closed run retention and filter program names | integrated |
 | [I1](Unit-I1) | I1 — prior_close_lease is kept across every control_epoch advance and cleared on resume | integrated |
 | [I12](Unit-I12) | I12 — Rust tests that need /usr/bin/xmessage skip only that part, unless STANDPOINT_REQUIRE_ENV_TESTS is set | integrated |
@@ -128,7 +134,8 @@
 | [R08](Unit-R08) | R08 — independent live AX reader (zbus) and scoped wake (+ AT-SPI liveness hook) | integrated |
 | [R09](Unit-R09) | R09 — MCP ingress and cancellation | integrated |
 | [R10](Unit-R10) | R10 — passive raster scheduling, hover integration and the raster comparator seam | integrated |
-| [R11](Unit-R11) | R11 — private fresh grounding, successor credit and the native `match` locator | in flight |
+| [R11](Unit-R11) | R11 — private fresh grounding, successor credit and the native `match` locator | integrated |
+| [R12](Unit-R12) | R12 — native step executor, receipts, overlapped-scheduler seam and Product shadow hooks | in flight |
 | [R15](Unit-R15) | R15 — resident serial adapter and exit custody (against the R05 StepExecutor trait) | integrated |
 | [REL10](Unit-REL10) | REL10 — version 0.0.10 and CHANGELOG (perf wave and audit-issue wave) | integrated |
 | [REL11](Unit-REL11) | REL11 — version 0.0.11 and CHANGELOG (the second perf wave, PERF4–PERF7) | integrated |
@@ -154,7 +161,8 @@
 | [TMP1](Unit-TMP1) | TMP1 — session_open fails with LAUNCH_FAILED whenever TMPDIR is not <tmp-path> | integrated |
 | [TMP2](Unit-TMP2) | TMP2 — Chrome launch fails (`socket_path_too_long`) when TMPDIR is a long private path, as clean harnesses use | integrated |
 | [TTL](Unit-TTL) | TTL — Freeze observation expiry and accept nested close context | integrated |
-| [USERNS1](Unit-USERNS1) | USERNS1 — accept a trusted TMPDIR inside an unprivileged user namespace | in flight |
+| [USERNS1](Unit-USERNS1) | USERNS1 — accept a trusted TMPDIR inside an unprivileged user namespace | integrated |
+| [USERNS2](Unit-USERNS2) | USERNS2 — IPC endpoint ancestry in a user namespace, and surface the resident host's failure | in flight |
 | [VIS1](Unit-VIS1) | VIS1 — receiver-free raster clicks skip the repeated settlement AT-SPI reads (1.42 s of a 2.1 s Mines click) | integrated |
 | [VIS2](Unit-VIS2) | VIS2 — pure-vision click on a canvas app returns UNPROVED although the effect happened (GNOME Mines 10/10) | integrated |
 | [VMSIG1](Unit-VMSIG1) | VMSIG1 — regression tests for override signature drift (prepared VM `_settlement`, serial VM `_observe`) | integrated |

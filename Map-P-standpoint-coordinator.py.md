@@ -28,6 +28,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [WAIT](Unit-WAIT) | r0 | FIX | `P 4f9c654 Keep Standpoint waits and uncertain outcomes recoverable` | [log](Run-2026-12-15-WAIT-r0) |
 | 2026-12-15 | [WAIT](Unit-WAIT) | r1 | KEEP | `P 7946915 Fix wait recovery and close lease checks` | [log](Run-2026-12-15-WAIT-r1) |
 | 2026-12-16 | [AUDTMP2](Unit-AUDTMP2) | r1 | FIX | `P 1463e4c Prove Chrome temporary directory rollback` | [log](Run-2026-12-16-AUDTMP2-r1) |
+| 2026-12-16 | [HG2](Unit-HG2) | r0 | IN-FLIGHT | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
+| 2026-12-16 | [HG3](Unit-HG3) | r0 | IN-FLIGHT | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [ISS37](Unit-ISS37) | r0 | FIX | `P 3b8e439 Report native browser popup refusals before typing` | [log](Run-2026-12-16-ISS37-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |

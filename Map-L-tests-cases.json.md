@@ -11,6 +11,10 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r0 | FIX | `P b17945a Keep repeat owned browser clicks on checked X11 motion` | [log](Run-2026-12-16-AUDGX86C-r0) |
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [log](Run-2026-12-16-AUDGX86C-r1) |
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [log](Run-2026-12-16-AUDP9R-r2) |
+| 2026-12-16 | [HG2](Unit-HG2) | r0 | IN-FLIGHT | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
+| 2026-12-16 | [HG3](Unit-HG3) | r0 | IN-FLIGHT | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
+| 2026-12-16 | [HG4](Unit-HG4) | r0 | IN-FLIGHT | `L 3057433 Scope SEC1 exclusions to endpoint creation keys` | [log](Run-2026-12-16-HG4-r0) |
+| 2026-12-16 | [HG5](Unit-HG5) | r0 | KEEP | `P 5bf5ea0 Accept retained frames in prepared VM observation` | [log](Run-2026-12-16-HG5-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r1 | KEEP | `L 15ff337 Sort the ISS29 Rust case in the Lab roster` | [log](Run-2026-12-16-ISS29-r1) |
 | 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
@@ -28,4 +32,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86C](Unit-X86C) | r4 | FIX | `P 56008ee Preserve browser click fault provenance` | [log](Run-2026-12-16-X86C-r4) |
 | 2026-12-16 | [X86C](Unit-X86C) | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [log](Run-2026-12-16-X86C-r5) |
 | 2026-12-16 | [X86D](Unit-X86D) | r0 | FIX | `P 5a7d80c Wait for the checked browser pointer landing` | [log](Run-2026-12-16-X86D-r0) |
-| 2026-12-16 | [X86E](Unit-X86E) | r0 | IN-FLIGHT | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |
+| 2026-12-16 | [X86E](Unit-X86E) | r0 | FIX | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |

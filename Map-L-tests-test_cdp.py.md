@@ -13,4 +13,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [X86D](Unit-X86D) | r0 | FIX | `P 5a7d80c Wait for the checked browser pointer landing` | [log](Run-2026-12-16-X86D-r0) |
-| 2026-12-16 | [X86E](Unit-X86E) | r0 | IN-FLIGHT | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |
+| 2026-12-16 | [X86E](Unit-X86E) | r0 | FIX | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |

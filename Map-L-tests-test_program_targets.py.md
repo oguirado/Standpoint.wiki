@@ -21,5 +21,6 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [SA1](Unit-SA1) | r0 | FIX | `P 51232d5 Verify gedit document saves in private sessions` | [log](Run-2026-12-15-SA1-r0) |
 | 2026-12-15 | [SA1](Unit-SA1) | r1 | KEEP | `P b2684ee Prove Save As and follow-up writes before settlement` | [log](Run-2026-12-15-SA1-r1) |
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r0 | KEEP | `P d1c5d77 Require full hover dwell before staged raster clicks` | [log](Run-2026-12-16-AUDP9R-r0) |
+| 2026-12-16 | [HG2](Unit-HG2) | r0 | IN-FLIGHT | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |
 | 2026-12-16 | [PERF10](Unit-PERF10) | r1 | KEEP | `P b370d7c Scope AT-SPI control wakeups to verified settlements` | [log](Run-2026-12-16-PERF10-r1) |
