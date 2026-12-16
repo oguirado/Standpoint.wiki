@@ -163,4 +163,5 @@
 | [WHL1](Unit-WHL1) | WHL1 — wheel build source inventory out of sync with the tree (release build broken at integration HEAD) | integrated |
 | [X86C](Unit-X86C) | X86C — x86_64 hosted smoke: browser click returns INPUT_UNCERTAIN with page_clicks 0 (regression 0.0.13 → 0.0.14) | integrated |
 | [X86D](Unit-X86D) | X86D — make the cold-hover pointer sample robust on slow hosted x86 runners (intermittent STALE_FRAME) | integrated |
+| [X86E](Unit-X86E) | X86E — cold-hover pointer probe never observes motion on hosted x86_64 (deterministic after X86D) | in flight |
 | [XPY1](Unit-XPY1) | XPY1 — the x86_64 prebuilt route accepts a verified distro-patched CPython 3.12 instead of falling back to a source buil | integrated |

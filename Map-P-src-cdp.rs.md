@@ -30,3 +30,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86C](Unit-X86C) | r7 | KEEP | `P 4c0d664 Restore hover cancellation precedence` | [log](Run-2026-12-16-X86C-r7) |
 | 2026-12-16 | [X86D](Unit-X86D) | r0 | FIX | `P 5a7d80c Wait for the checked browser pointer landing` | [log](Run-2026-12-16-X86D-r0) |
 | 2026-12-16 | [X86D](Unit-X86D) | r1 | KEEP | `P b3dccbc Preserve browser hover arguments and timeout headroom` | [log](Run-2026-12-16-X86D-r1) |
+| 2026-12-16 | [X86E](Unit-X86E) | r0 | IN-FLIGHT | `P 27ab23b Recover silent cold browser hover through CDP` | [log](Run-2026-12-16-X86E-r0) |
