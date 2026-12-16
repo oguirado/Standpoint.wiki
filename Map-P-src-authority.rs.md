@@ -43,6 +43,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CDA](Unit-CDA) | r1 | KEEP | `P 84547c2 Restore inline authority dispatch and settlement writes` | [log](Run-2026-12-16-CDA-r1) |
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [log](Run-2026-12-16-CL5RS-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
+| 2026-12-16 | [ISS56](Unit-ISS56) | r0 | IN-FLIGHT | `P 57f8522 Require action-bound evidence for Browser raster clicks` | [log](Run-2026-12-16-ISS56-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r0 | FIX | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r1 | FIX | `P 7581d5b Qualify raster click proof after hover capture` | [log](Run-2026-12-16-M56-r1) |
 | 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |
@@ -50,7 +51,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [PERF14](Unit-PERF14) | r0 | KEEP | `P eba8ad2 Wake contended authority locks on release` | [log](Run-2026-12-16-PERF14-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r1 | FIX | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
-| 2026-12-16 | [PG1](Unit-PG1) | r0 | IN-FLIGHT | `P 54e7845 Record passive G1 raster verdicts after verified run termina` | [log](Run-2026-12-16-PG1-r0) |
+| 2026-12-16 | [PG1](Unit-PG1) | r0 | FIX | `P 54e7845 Record passive G1 raster verdicts after verified run termina` | [log](Run-2026-12-16-PG1-r0) |
 | 2026-12-16 | [R10](Unit-R10) | r0 | FIX | `P 86b938b Wake raster settlement on paint and maturity with guarded ho` | [log](Run-2026-12-16-R10-r0) |
 | 2026-12-16 | [R10](Unit-R10) | r1 | KEEP | `P 5db2dd6 Start hover dwell after ungrab and check room before motion` | [log](Run-2026-12-16-R10-r1) |
 | 2026-12-16 | [R11](Unit-R11) | r0 | FIX | `P b1f74f7 Ground private run targets and reuse committed captures` | [log](Run-2026-12-16-R11-r0) |

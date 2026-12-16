@@ -13,3 +13,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [PERF8](Unit-PERF8) | r0 | KEEP | `P d40562d Batch OCR for retained visual marks` | [log](Run-2026-12-15-PERF8-r0) |
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [log](Run-2026-12-16-CL5RS-r0) |
 | 2026-12-16 | [R13](Unit-R13) | r0 | FIX | `P 9006e92 Bind run IPC and priority cancellation to the pinned session` | [log](Run-2026-12-16-R13-r0) |
+| 2026-12-16 | [R13](Unit-R13) | r1 | KEEP | `P 2b353cc Give queued runs a connect interval within the original dead` | [log](Run-2026-12-16-R13-r1) |

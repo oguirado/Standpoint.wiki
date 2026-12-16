@@ -30,7 +30,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDTMP2](Unit-AUDTMP2) | r1 | FIX | `P 1463e4c Prove Chrome temporary directory rollback` | [log](Run-2026-12-16-AUDTMP2-r1) |
 | 2026-12-16 | [GTK](Unit-GTK) | r0 | FIX | `P 0f8a821 Preserve VM settlement authority and serial delivery evidenc` | [log](Run-2026-12-16-GTK-r0) |
 | 2026-12-16 | [GTK](Unit-GTK) | r1 | KEEP | `P e6ee3de Preserve pre-dispatch cancellation for serial VMs` | [log](Run-2026-12-16-GTK-r1) |
-| 2026-12-16 | [GTP](Unit-GTP) | r0 | IN-FLIGHT | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
+| 2026-12-16 | [GTP](Unit-GTP) | r0 | FIX | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
+| 2026-12-16 | [GTP](Unit-GTP) | r1 | FIX | `P ad1c1b0 Preserve custody and teardown ordering during recovery` | [log](Run-2026-12-16-GTP-r1) |
 | 2026-12-16 | [HG2](Unit-HG2) | r0 | FIX | `P e84ed7b Settle Program inserts across scrollbar changes` | [log](Run-2026-12-16-HG2-r0) |
 | 2026-12-16 | [HG2](Unit-HG2) | r1 | KEEP | `P 26404ef Fence Program inserts with conflicting settlement evidence` | [log](Run-2026-12-16-HG2-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r0 | FIX | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |

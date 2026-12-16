@@ -10,6 +10,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CL5DATA](Unit-CL5DATA) | r0 | FIX | `P 79ef543 Retire archived task fixtures from Product releases` | [log](Run-2026-12-16-CL5DATA-r0) |
 | 2026-12-16 | [CL5DATA](Unit-CL5DATA) | r1 | KEEP | `P b540d69 Require exact inventory for current releases` | [log](Run-2026-12-16-CL5DATA-r1) |
 | 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
+| 2026-12-16 | [ISS56](Unit-ISS56) | r0 | IN-FLIGHT | `P 57f8522 Require action-bound evidence for Browser raster clicks` | [log](Run-2026-12-16-ISS56-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r0 | FIX | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |

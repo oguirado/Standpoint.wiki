@@ -100,6 +100,8 @@
 | [ISS46](Unit-ISS46) | ISS46 — Attribute Program dispatch time | integrated |
 | [ISS47](Unit-ISS47) | ISS47 — Admit attached runs under deep private directories | integrated |
 | [ISS48](Unit-ISS48) | ISS48 — Name prohibited artifact mode bits | integrated |
+| [ISS56](Unit-ISS56) | ISS56 — Require input-bound evidence for Browser raster click settlement | in flight |
+| [ISS57](Unit-ISS57) | ISS57 — Describe bounded LERR1 launch diagnostics in the closed Reply schema | integrated |
 | [KEYX](Unit-KEYX) | KEYX — Preserve focus ownership and add calculator and edit keys | integrated |
 | [LERR1](Unit-LERR1) | LERR1 — LAUNCH_FAILED must surface the child's last stderr line(s) in error_detail | integrated |
 | [LOAD](Unit-LOAD) | LOAD — Measure cold and warm X11 acceptance under load | integrated |
@@ -134,7 +136,7 @@
 | [PERF8](Unit-PERF8) | PERF8 — visual-mark OCR: label only the retained marks, in ONE Tesseract process per observation (#41; ~5 s per call mea | integrated |
 | [PERF9](Unit-PERF9) | > Path legend: `P/` = your product worktree (the repository you are working in). `L/` = your lab worktree, the sibling ` | integrated |
 | [PF1](Unit-PF1) | PF1 — native Program readback instead of Python busctl (Mines 1.5 s per readback) | integrated |
-| [PF2](Unit-PF2) | PF2 — Chrome open waits 2.4 s in poll_wait | in flight |
+| [PF2](Unit-PF2) | PF2 — Chrome open waits 2.4 s in poll_wait | integrated |
 | [PG1](Unit-PG1) | PG1 — animated raster mask and passive shadow verdict | in flight |
 | [PH1](Unit-PH1) | PH1 — Chrome hover-inert witness in passive shadow | in flight |
 | [R01](Unit-R01) | R01 — standpoint_run closed plan and receipt contract (schema + Rust types, no execution) | integrated |
@@ -149,7 +151,8 @@
 | [R10](Unit-R10) | R10 — passive raster scheduling, hover integration and the raster comparator seam | integrated |
 | [R11](Unit-R11) | R11 — private fresh grounding, successor credit and the native `match` locator | integrated |
 | [R12](Unit-R12) | R12 — native step executor, receipts, overlapped-scheduler seam and Product shadow hooks | integrated |
-| [R13](Unit-R13) | R13 — authenticated run IPC and digest-bound receipt body | in flight |
+| [R13](Unit-R13) | R13 — authenticated run IPC and digest-bound receipt body | integrated |
+| [R14](Unit-R14) | R14 — dynamic MCP registration of `standpoint_run` and generated maps | in flight |
 | [R15](Unit-R15) | R15 — resident serial adapter and exit custody (against the R05 StepExecutor trait) | integrated |
 | [REL10](Unit-REL10) | REL10 — version 0.0.10 and CHANGELOG (perf wave and audit-issue wave) | integrated |
 | [REL11](Unit-REL11) | REL11 — version 0.0.11 and CHANGELOG (the second perf wave, PERF4–PERF7) | integrated |
@@ -159,6 +162,7 @@
 | [REL15](Unit-REL15) | REL15 — version 0.0.15 and CHANGELOG (X86C, P9R, TMP1/TMP2 and standpoint_run groundwork) | integrated |
 | [REL16](Unit-REL16) | REL16 — version 0.0.16 and CHANGELOG (units integrated since 0.0.15) | integrated |
 | [REL17](Unit-REL17) | REL17 — version 0.0.17 and CHANGELOG (units integrated since 0.0.16) | integrated |
+| [REL18](Unit-REL18) | REL18 — version 0.0.18 and CHANGELOG (units integrated since 0.0.17) | in flight |
 | [REL5](Unit-REL5) | REL5 — version 0.0.5, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL6](Unit-REL6) | REL6 — version 0.0.6, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL7](Unit-REL7) | REL7 — version 0.0.7, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
