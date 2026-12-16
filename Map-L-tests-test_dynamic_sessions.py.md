@@ -11,6 +11,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [HG3](Unit-HG3) | r0 | FIX | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
 | 2026-12-16 | [HG3](Unit-HG3) | r1 | FIX | `P b6ff231 Preserve transport replay and observation evidence` | [log](Run-2026-12-16-HG3-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r4 | KEEP | `L 0d54689 Cover HG3 journal cleanup on MCP EOF` | [log](Run-2026-12-16-HG3-r4) |
+| 2026-12-16 | [HG6](Unit-HG6) | r0 | FIX | `P a16134e Report MCP lease causes and recover from queue overflow` | [log](Run-2026-12-16-HG6-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [R09](Unit-R09) | r0 | FIX | `P 1ed2122 Bound MCP ingress and route request cancellation` | [log](Run-2026-12-16-R09-r0) |
 | 2026-12-16 | [R09](Unit-R09) | r1 | FIX | `P de4b79a Guard MCP admission and reserve reply IDs through flush` | [log](Run-2026-12-16-R09-r1) |

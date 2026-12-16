@@ -11,6 +11,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [SA1](Unit-SA1) | r0 | FIX | `P 51232d5 Verify gedit document saves in private sessions` | [log](Run-2026-12-15-SA1-r0) |
 | 2026-12-15 | [SA1](Unit-SA1) | r1 | KEEP | `P b2684ee Prove Save As and follow-up writes before settlement` | [log](Run-2026-12-15-SA1-r1) |
 | 2026-12-15 | [TMP1](Unit-TMP1) | r0 | FIX | `P e4437e9 Honor TMPDIR across private session launches` | [log](Run-2026-12-15-TMP1-r0) |
+| 2026-12-16 | [HG6](Unit-HG6) | r0 | FIX | `P a16134e Report MCP lease causes and recover from queue overflow` | [log](Run-2026-12-16-HG6-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |

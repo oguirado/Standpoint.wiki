@@ -11,6 +11,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r0 | FIX | `P b17945a Keep repeat owned browser clicks on checked X11 motion` | [log](Run-2026-12-16-AUDGX86C-r0) |
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [log](Run-2026-12-16-AUDGX86C-r1) |
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [log](Run-2026-12-16-AUDP9R-r2) |
+| 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
 | 2026-12-16 | [GTC1](Unit-GTC1) | r0 | FIX | `P 17b3e19 Finish acknowledged dialogs on matching retirement` | [log](Run-2026-12-16-GTC1-r0) |
 | 2026-12-16 | [GTC1](Unit-GTC1) | r1 | KEEP | `L 3d98a30 Register the GTC1 modal regression in the Rust census` | [log](Run-2026-12-16-GTC1-r1) |
 | 2026-12-16 | [GTC2](Unit-GTC2) | r0 | FIX | `P 9bfa0c7 Check Run pre-hover custody and retire expired hover objects` | [log](Run-2026-12-16-GTC2-r0) |
@@ -26,6 +27,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [HG3](Unit-HG3) | r4 | KEEP | `L 0d54689 Cover HG3 journal cleanup on MCP EOF` | [log](Run-2026-12-16-HG3-r4) |
 | 2026-12-16 | [HG4](Unit-HG4) | r0 | KEEP | `L 3057433 Scope SEC1 exclusions to endpoint creation keys` | [log](Run-2026-12-16-HG4-r0) |
 | 2026-12-16 | [HG5](Unit-HG5) | r0 | KEEP | `P 5bf5ea0 Accept retained frames in prepared VM observation` | [log](Run-2026-12-16-HG5-r0) |
+| 2026-12-16 | [HG6](Unit-HG6) | r0 | FIX | `P a16134e Report MCP lease causes and recover from queue overflow` | [log](Run-2026-12-16-HG6-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r1 | KEEP | `L 15ff337 Sort the ISS29 Rust case in the Lab roster` | [log](Run-2026-12-16-ISS29-r1) |
 | 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
@@ -36,6 +38,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [R12](Unit-R12) | r0 | FIX | `P bc4305a Execute native GUI runs through a durable serial scheduler` | [log](Run-2026-12-16-R12-r0) |
 | 2026-12-16 | [R12](Unit-R12) | r1 | FIX | `P 38f009e Preserve read cancellations and CDP hover motion in run rece` | [log](Run-2026-12-16-R12-r1) |
 | 2026-12-16 | [RUN3](Unit-RUN3) | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [log](Run-2026-12-16-RUN3-r0) |
+| 2026-12-16 | [SH0](Unit-SH0) | r0 | IN-FLIGHT | `L f8a5dd4 Add Lab shadow comparison and private canary fixtures` | [log](Run-2026-12-16-SH0-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r1 | FIX | `P 652086c Validate overflow UID mapping for trusted directory ancestry` | [log](Run-2026-12-16-USERNS1-r1) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
@@ -55,4 +58,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86F](Unit-X86F) | r0 | FIX | `P 65588de Restore the silent browser hover retry` | [log](Run-2026-12-16-X86F-r0) |
 | 2026-12-16 | [X86F](Unit-X86F) | r1 | FIX | `P ba82a5e Restore the acknowledged CDP hover retry` | [log](Run-2026-12-16-X86F-r1) |
 | 2026-12-16 | [X86G](Unit-X86G) | r0 | FIX | `P 2052c13 Prove cold browser hover without waiting for motion ACK` | [log](Run-2026-12-16-X86G-r0) |
-| 2026-12-16 | [X86G](Unit-X86G) | r1 | IN-FLIGHT | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
+| 2026-12-16 | [X86G](Unit-X86G) | r1 | FIX | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
+| 2026-12-16 | [X86G](Unit-X86G) | r2 | IN-FLIGHT | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |

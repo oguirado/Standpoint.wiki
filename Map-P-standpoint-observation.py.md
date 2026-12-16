@@ -15,4 +15,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [PERF4](Unit-PERF4) | r1 | KEEP | `P 7cf7209 Restore visual target projection compatibility` | [log](Run-2026-12-15-PERF4-r1) |
 | 2026-12-15 | [PERF8](Unit-PERF8) | r0 | KEEP | `P d40562d Batch OCR for retained visual marks` | [log](Run-2026-12-15-PERF8-r0) |
 | 2026-12-15 | [TTL](Unit-TTL) | r0 | FIX | `P f5671db Freeze observation expiry and accept nested MCP close contex` | [log](Run-2026-12-15-TTL-r0) |
+| 2026-12-16 | [HG6](Unit-HG6) | r0 | FIX | `P a16134e Report MCP lease causes and recover from queue overflow` | [log](Run-2026-12-16-HG6-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |

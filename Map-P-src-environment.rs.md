@@ -22,6 +22,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDTMP2](Unit-AUDTMP2) | r3 | KEEP | `P 3826b1c Drain owned resources before reporting external cleanup fail` | [log](Run-2026-12-16-AUDTMP2-r3) |
 | 2026-12-16 | [CDE](Unit-CDE) | r0 | KEEP | `P d63f590 Consolidate environment failures and group cleanup` | [log](Run-2026-12-16-CDE-r0) |
 | 2026-12-16 | [CPEER](Unit-CPEER) | r0 | KEEP | `P 87069cc Document why Linux peer credentials require nix` | [log](Run-2026-12-16-CPEER-r0) |
+| 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
 | 2026-12-16 | [GTE](Unit-GTE) | r0 | FIX | `P 2766159 Preserve environment custody through startup and teardown` | [log](Run-2026-12-16-GTE-r0) |
 | 2026-12-16 | [GTE](Unit-GTE) | r1 | KEEP | `P 3755d00 Prove private clone cleanup and preserve launch refusals` | [log](Run-2026-12-16-GTE-r1) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |

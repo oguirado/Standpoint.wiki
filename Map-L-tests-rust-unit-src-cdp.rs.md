@@ -22,4 +22,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86E](Unit-X86E) | r2 | KEEP | `P a583b39 Recover silent cold browser hover with custody checks` | [log](Run-2026-12-16-X86E-r2) |
 | 2026-12-16 | [X86F](Unit-X86F) | r0 | FIX | `P 65588de Restore the silent browser hover retry` | [log](Run-2026-12-16-X86F-r0) |
 | 2026-12-16 | [X86F](Unit-X86F) | r1 | FIX | `P ba82a5e Restore the acknowledged CDP hover retry` | [log](Run-2026-12-16-X86F-r1) |
-| 2026-12-16 | [X86G](Unit-X86G) | r1 | IN-FLIGHT | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
+| 2026-12-16 | [X86G](Unit-X86G) | r1 | FIX | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
+| 2026-12-16 | [X86G](Unit-X86G) | r2 | IN-FLIGHT | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |

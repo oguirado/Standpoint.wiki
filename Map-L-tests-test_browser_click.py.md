@@ -16,4 +16,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86C](Unit-X86C) | r4 | FIX | `P 56008ee Preserve browser click fault provenance` | [log](Run-2026-12-16-X86C-r4) |
 | 2026-12-16 | [X86C](Unit-X86C) | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [log](Run-2026-12-16-X86C-r5) |
 | 2026-12-16 | [X86G](Unit-X86G) | r0 | FIX | `P 2052c13 Prove cold browser hover without waiting for motion ACK` | [log](Run-2026-12-16-X86G-r0) |
-| 2026-12-16 | [X86G](Unit-X86G) | r1 | IN-FLIGHT | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
+| 2026-12-16 | [X86G](Unit-X86G) | r1 | FIX | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
+| 2026-12-16 | [X86G](Unit-X86G) | r2 | IN-FLIGHT | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |

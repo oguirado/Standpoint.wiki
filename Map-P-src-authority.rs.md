@@ -42,6 +42,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CDA](Unit-CDA) | r0 | FIX | `P b12351c Share authority reply construction` | [log](Run-2026-12-16-CDA-r0) |
 | 2026-12-16 | [CDA](Unit-CDA) | r1 | KEEP | `P 84547c2 Restore inline authority dispatch and settlement writes` | [log](Run-2026-12-16-CDA-r1) |
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [log](Run-2026-12-16-CL5RS-r0) |
+| 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [PERF14](Unit-PERF14) | r0 | KEEP | `P eba8ad2 Wake contended authority locks on release` | [log](Run-2026-12-16-PERF14-r0) |

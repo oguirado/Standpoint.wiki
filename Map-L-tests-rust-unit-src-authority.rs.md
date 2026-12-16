@@ -12,6 +12,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r0 | KEEP | `P d1c5d77 Require full hover dwell before staged raster clicks` | [log](Run-2026-12-16-AUDP9R-r0) |
 | 2026-12-16 | [CDA](Unit-CDA) | r0 | FIX | `P b12351c Share authority reply construction` | [log](Run-2026-12-16-CDA-r0) |
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [log](Run-2026-12-16-CL5RS-r0) |
+| 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [R10](Unit-R10) | r0 | FIX | `P 86b938b Wake raster settlement on paint and maturity with guarded ho` | [log](Run-2026-12-16-R10-r0) |
 | 2026-12-16 | [R10](Unit-R10) | r1 | KEEP | `P 5db2dd6 Start hover dwell after ungrab and check room before motion` | [log](Run-2026-12-16-R10-r1) |
