@@ -43,6 +43,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CDA](Unit-CDA) | r1 | KEEP | `P 84547c2 Restore inline authority dispatch and settlement writes` | [log](Run-2026-12-16-CDA-r1) |
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [log](Run-2026-12-16-CL5RS-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
+| 2026-12-16 | [M56](Unit-M56) | r0 | IN-FLIGHT | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [PERF14](Unit-PERF14) | r0 | KEEP | `P eba8ad2 Wake contended authority locks on release` | [log](Run-2026-12-16-PERF14-r0) |
@@ -57,3 +58,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86C](Unit-X86C) | r3 | FIX | `P 89ebec5 Include the run journal in the release source inventory` | [log](Run-2026-12-16-X86C-r3) |
 | 2026-12-16 | [X86C](Unit-X86C) | r4 | FIX | `P 56008ee Preserve browser click fault provenance` | [log](Run-2026-12-16-X86C-r4) |
 | 2026-12-16 | [X86C](Unit-X86C) | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [log](Run-2026-12-16-X86C-r5) |
+| 2026-12-16 | [X86G](Unit-X86G) | r3 | IN-FLIGHT | `P 97906a8 Trace fresh browser hover and stabilize smoke replay` | [log](Run-2026-12-16-X86G-r3) |

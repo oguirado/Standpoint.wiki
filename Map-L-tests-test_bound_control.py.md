@@ -47,6 +47,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [HG3](Unit-HG3) | r1 | FIX | `P b6ff231 Preserve transport replay and observation evidence` | [log](Run-2026-12-16-HG3-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r2 | FIX | `P b2527bb Preserve HG3 observation and close replay` | [log](Run-2026-12-16-HG3-r2) |
 | 2026-12-16 | [HG6](Unit-HG6) | r0 | FIX | `P a16134e Report MCP lease causes and recover from queue overflow` | [log](Run-2026-12-16-HG6-r0) |
+| 2026-12-16 | [HG6](Unit-HG6) | r1 | KEEP | `P 00e5504 Preserve lease refusal causes across transport races` | [log](Run-2026-12-16-HG6-r1) |
 | 2026-12-16 | [ISS37](Unit-ISS37) | r0 | FIX | `P 3b8e439 Report native browser popup refusals before typing` | [log](Run-2026-12-16-ISS37-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |

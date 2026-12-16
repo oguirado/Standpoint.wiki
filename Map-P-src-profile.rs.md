@@ -10,4 +10,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [I18](Unit-I18) | r1 | KEEP | `P 4fde2dd Cover profile copy permission fallbacks` | [log](Run-2026-12-15-I18-r1) |
 | 2026-12-15 | [NATP](Unit-NATP) | r0 | FIX | `P 5bc8b40 Bound private startup and retain launch diagnostics` | [log](Run-2026-12-15-NATP-r0) |
 | 2026-12-15 | [NATP](Unit-NATP) | r1 | KEEP | `P 33495b0 Clamp private startup stages and preserve clone error causes` | [log](Run-2026-12-15-NATP-r1) |
-| 2026-12-16 | [X86G](Unit-X86G) | r2 | IN-FLIGHT | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |
+| 2026-12-16 | [X86G](Unit-X86G) | r2 | FIX | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |
+| 2026-12-16 | [X86G](Unit-X86G) | r3 | IN-FLIGHT | `P 97906a8 Trace fresh browser hover and stabilize smoke replay` | [log](Run-2026-12-16-X86G-r3) |

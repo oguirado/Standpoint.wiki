@@ -64,17 +64,18 @@
 | [GAME1](Unit-GAME1) | GAME1 — SDL/OpenGL games cannot be opened (WINDOW_UNPROVED) and /usr/games wrapper scripts are refused (unaudited_wrappe | integrated |
 | [GAMES1](Unit-GAMES1) | GAMES1 — authorize /usr/games as a program root (games such as GNOME Mines) | integrated |
 | [GATE3](Unit-GATE3) | GATE3 — tool-map drift after MW1: declare `select_window` in the canonical contract | integrated |
-| [GTA](Unit-GTA) | GTA — Authority and custody: bounded display acquisition, retired reasons, receiver faults, watch lifetime, display cust | in flight |
+| [GTA](Unit-GTA) | GTA — Authority and custody: bounded display acquisition, retired reasons, receiver faults, watch lifetime, display cust | integrated |
 | [GTC1](Unit-GTC1) | GTC1 — CDP lifecycle: modals, detach, copy faults, editable projection, focus emulation, frame pins, dialogs | integrated |
 | [GTC2](Unit-GTC2) | GTC2 — CDP fault propagation, tab births, batch replies, wake hints, dispatch admission, hover cleanup | integrated |
 | [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
+| [GTK](Unit-GTK) | GTK — Serial delivery truth (blocker) and serial settlement routing | in flight |
 | [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | integrated |
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
 | [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | integrated |
 | [HG3](Unit-HG3) | HG3 — release per-connection journals and closed sessions | integrated |
 | [HG4](Unit-HG4) | HG4 — graphical Lab smoke must pass its own SEC1 secret gate | integrated |
 | [HG5](Unit-HG5) | HG5 — prepared-VM `_observe` override must accept the retained frame | integrated |
-| [HG6](Unit-HG6) | HG6 — distinct reasons and honest capabilities (low findings) | in flight |
+| [HG6](Unit-HG6) | HG6 — distinct reasons and honest capabilities (low findings) | integrated |
 | [HYG](Unit-HYG) | HYG — Bound closed run retention and filter program names | integrated |
 | [I1](Unit-I1) | I1 — prior_close_lease is kept across every control_epoch advance and cleared on resume | integrated |
 | [I12](Unit-I12) | I12 — Rust tests that need /usr/bin/xmessage skip only that part, unless STANDPOINT_REQUIRE_ENV_TESTS is set | integrated |
@@ -101,6 +102,8 @@
 | [KEYX](Unit-KEYX) | KEYX — Preserve focus ownership and add calculator and edit keys | integrated |
 | [LERR1](Unit-LERR1) | LERR1 — LAUNCH_FAILED must surface the child's last stderr line(s) in error_detail | integrated |
 | [LOAD](Unit-LOAD) | LOAD — Measure cold and warm X11 acceptance under load | integrated |
+| [M29](Unit-M29) | M29 — close receipt must say forced when the TERM grace expired, and explain the surviving member (#29) | in flight |
+| [M56](Unit-M56) | M56 — causal raster proof for long hover fades (#56) | in flight |
 | [MAP](Unit-MAP) | MAP — Prove the residual map after MAP1 and REL5 | integrated |
 | [MAP1](Unit-MAP1) | MAP1 — repair MAP.md and make the maps a drift-checked contract (Astra 6.3 architecture, "Maps are part of the interface | integrated |
 | [MAP2](Unit-MAP2) | MAP2 — refresh the truth maps and agent docs after the compaction and the standpoint_run groundwork (right after 0.0.15) | integrated |
