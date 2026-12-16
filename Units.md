@@ -17,6 +17,7 @@
 | [AUDR07](Unit-AUDR07) | AUDR07 — fix the confirmed findings of the independent audits of R07 | integrated |
 | [AUDR08](Unit-AUDR08) | AUDR08 — fix the confirmed findings of the independent audits of R08 | integrated |
 | [AUDR09](Unit-AUDR09) | AUDR09 — fix the confirmed findings of the independent audits of R09 | integrated |
+| [AUDSH0](Unit-AUDSH0) | AUDSH0 — fix the confirmed findings of the independent audits of SH0 | in flight |
 | [AUDTMP2](Unit-AUDTMP2) | AUDTMP2 — fix the confirmed findings of the independent audits of TMP2 | integrated |
 | [AXF](Unit-AXF) | AXF — Expose actionable AX and preserve visual fallbacks | integrated |
 | [AXN](Unit-AXN) | AXN — Expose witnessed Program accessibility readiness | integrated |
@@ -102,11 +103,13 @@
 | [ISS48](Unit-ISS48) | ISS48 — Name prohibited artifact mode bits | integrated |
 | [ISS56](Unit-ISS56) | ISS56 — Require input-bound evidence for Browser raster click settlement | in flight |
 | [ISS57](Unit-ISS57) | ISS57 — Describe bounded LERR1 launch diagnostics in the closed Reply schema | integrated |
+| [ISS58](Unit-ISS58) | ISS58 — Carry MCP cancellation to the owner before Browser input | in flight |
 | [KEYX](Unit-KEYX) | KEYX — Preserve focus ownership and add calculator and edit keys | integrated |
 | [LERR1](Unit-LERR1) | LERR1 — LAUNCH_FAILED must surface the child's last stderr line(s) in error_detail | integrated |
 | [LOAD](Unit-LOAD) | LOAD — Measure cold and warm X11 acceptance under load | integrated |
+| [M10](Unit-M10) | M10 — prove the first visual action of a session (#10) | in flight |
 | [M29](Unit-M29) | M29 — close receipt must say forced when the TERM grace expired, and explain the surviving member (#29) | integrated |
-| [M56](Unit-M56) | M56 — causal raster proof for long hover fades (#56) | in flight |
+| [M56](Unit-M56) | M56 — causal raster proof for long hover fades (#56) | integrated |
 | [MAP](Unit-MAP) | MAP — Prove the residual map after MAP1 and REL5 | integrated |
 | [MAP1](Unit-MAP1) | MAP1 — repair MAP.md and make the maps a drift-checked contract (Astra 6.3 architecture, "Maps are part of the interface | integrated |
 | [MAP2](Unit-MAP2) | MAP2 — refresh the truth maps and agent docs after the compaction and the standpoint_run groundwork (right after 0.0.15) | integrated |

@@ -14,6 +14,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [HG6](Unit-HG6) | r1 | KEEP | `P 00e5504 Preserve lease refusal causes across transport races` | [log](Run-2026-12-16-HG6-r1) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r0 | FIX | `P 37fef63 Attribute Program dispatch time in MCP replies` | [log](Run-2026-12-16-ISS46-r0) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
+| 2026-12-16 | [ISS58](Unit-ISS58) | r0 | IN-FLIGHT | `P 8e2f84a Bind Browser raster cancellation to the original MCP owner` | [log](Run-2026-12-16-ISS58-r0) |
 | 2026-12-16 | [R09](Unit-R09) | r0 | FIX | `P 1ed2122 Bound MCP ingress and route request cancellation` | [log](Run-2026-12-16-R09-r0) |
 | 2026-12-16 | [R09](Unit-R09) | r1 | FIX | `P de4b79a Guard MCP admission and reserve reply IDs through flush` | [log](Run-2026-12-16-R09-r1) |
 | 2026-12-16 | [R09](Unit-R09) | r2 | FIX | `P 944e15e Carry MCP call control to the proposal executor` | [log](Run-2026-12-16-R09-r2) |

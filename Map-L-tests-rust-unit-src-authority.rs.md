@@ -14,11 +14,12 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CL5RS](Unit-CL5RS) | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [log](Run-2026-12-16-CL5RS-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r1 | KEEP | `P 93be48f Preserve healthy close on shared program displays` | [log](Run-2026-12-16-GTA-r1) |
-| 2026-12-16 | [ISS56](Unit-ISS56) | r0 | IN-FLIGHT | `P 57f8522 Require action-bound evidence for Browser raster clicks` | [log](Run-2026-12-16-ISS56-r0) |
+| 2026-12-16 | [ISS56](Unit-ISS56) | r0 | FIX | `P 57f8522 Require action-bound evidence for Browser raster clicks` | [log](Run-2026-12-16-ISS56-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r1 | FIX | `P 7581d5b Qualify raster click proof after hover capture` | [log](Run-2026-12-16-M56-r1) |
-| 2026-12-16 | [M56](Unit-M56) | r3 | IN-FLIGHT | `L 8a1d6a2 Cover missing pre-press crop in raster hover proof` | [log](Run-2026-12-16-M56-r3) |
+| 2026-12-16 | [M56](Unit-M56) | r3 | KEEP | `L 8a1d6a2 Cover missing pre-press crop in raster hover proof` | [log](Run-2026-12-16-M56-r3) |
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [PG1](Unit-PG1) | r0 | FIX | `P 54e7845 Record passive G1 raster verdicts after verified run termina` | [log](Run-2026-12-16-PG1-r0) |
+| 2026-12-16 | [PG1](Unit-PG1) | r1 | IN-FLIGHT | `P 8f1c06c Discard untracked hover damage and latch interrupted G1 reve` | [log](Run-2026-12-16-PG1-r1) |
 | 2026-12-16 | [R10](Unit-R10) | r0 | FIX | `P 86b938b Wake raster settlement on paint and maturity with guarded ho` | [log](Run-2026-12-16-R10-r0) |
 | 2026-12-16 | [R10](Unit-R10) | r1 | KEEP | `P 5db2dd6 Start hover dwell after ungrab and check room before motion` | [log](Run-2026-12-16-R10-r1) |
 | 2026-12-16 | [R11](Unit-R11) | r0 | FIX | `P b1f74f7 Ground private run targets and reuse committed captures` | [log](Run-2026-12-16-R11-r0) |

@@ -11,6 +11,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r0 | FIX | `P b17945a Keep repeat owned browser clicks on checked X11 motion` | [log](Run-2026-12-16-AUDGX86C-r0) |
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [log](Run-2026-12-16-AUDGX86C-r1) |
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [log](Run-2026-12-16-AUDP9R-r2) |
+| 2026-12-16 | [AUDSH0](Unit-AUDSH0) | r0 | IN-FLIGHT | `L c339955 Verify shadow canary rejoin and oracle evidence` | [log](Run-2026-12-16-AUDSH0-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r0 | FIX | `P e5f4545 Bound authority waits and preserve session custody` | [log](Run-2026-12-16-GTA-r0) |
 | 2026-12-16 | [GTA](Unit-GTA) | r1 | KEEP | `P 93be48f Preserve healthy close on shared program displays` | [log](Run-2026-12-16-GTA-r1) |
 | 2026-12-16 | [GTC1](Unit-GTC1) | r0 | FIX | `P 17b3e19 Finish acknowledged dialogs on matching retirement` | [log](Run-2026-12-16-GTC1-r0) |
@@ -21,6 +22,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [GTK](Unit-GTK) | r1 | KEEP | `P e6ee3de Preserve pre-dispatch cancellation for serial VMs` | [log](Run-2026-12-16-GTK-r1) |
 | 2026-12-16 | [GTP](Unit-GTP) | r0 | FIX | `P e5aa957 Harden coordinator recovery, replay, and teardown` | [log](Run-2026-12-16-GTP-r0) |
 | 2026-12-16 | [GTP](Unit-GTP) | r1 | FIX | `P ad1c1b0 Preserve custody and teardown ordering during recovery` | [log](Run-2026-12-16-GTP-r1) |
+| 2026-12-16 | [GTP](Unit-GTP) | r2 | FIX | `P 81fc532 Preserve browser custody and drain queued closes` | [log](Run-2026-12-16-GTP-r2) |
 | 2026-12-16 | [GTX](Unit-GTX) | r0 | KEEP | `P 05020c5 Require live transient links for modal selection` | [log](Run-2026-12-16-GTX-r0) |
 | 2026-12-16 | [HG1](Unit-HG1) | r0 | FIX | `P 9a1fc6b Reap serial VM launchers when the control owner exits` | [log](Run-2026-12-16-HG1-r0) |
 | 2026-12-16 | [HG1](Unit-HG1) | r1 | KEEP | `P 0f0c2f3 Reap stalled serial VM owner watchers` | [log](Run-2026-12-16-HG1-r1) |
@@ -39,8 +41,10 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
 | 2026-12-16 | [ISS45](Unit-ISS45) | r1 | KEEP | `L 3642452 Sort the ISS45 Rust cases into the roster` | [log](Run-2026-12-16-ISS45-r1) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
-| 2026-12-16 | [ISS56](Unit-ISS56) | r0 | IN-FLIGHT | `P 57f8522 Require action-bound evidence for Browser raster clicks` | [log](Run-2026-12-16-ISS56-r0) |
+| 2026-12-16 | [ISS56](Unit-ISS56) | r0 | FIX | `P 57f8522 Require action-bound evidence for Browser raster clicks` | [log](Run-2026-12-16-ISS56-r0) |
 | 2026-12-16 | [ISS57](Unit-ISS57) | r0 | KEEP | `P 25cade2 Describe bounded launch diagnostics in the control reply sch` | [log](Run-2026-12-16-ISS57-r0) |
+| 2026-12-16 | [ISS58](Unit-ISS58) | r0 | IN-FLIGHT | `P 8e2f84a Bind Browser raster cancellation to the original MCP owner` | [log](Run-2026-12-16-ISS58-r0) |
+| 2026-12-16 | [M10](Unit-M10) | r0 | IN-FLIGHT | `P 42f11b6 Settle browser field clicks across caret blinks` | [log](Run-2026-12-16-M10-r0) |
 | 2026-12-16 | [M29](Unit-M29) | r0 | KEEP | `P b72e4cb Report forced browser close and TERM survivors` | [log](Run-2026-12-16-M29-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r0 | FIX | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
 | 2026-12-16 | [M56](Unit-M56) | r1 | FIX | `P 7581d5b Qualify raster click proof after hover capture` | [log](Run-2026-12-16-M56-r1) |
@@ -48,6 +52,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [PF1](Unit-PF1) | r1 | FIX | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
 | 2026-12-16 | [PF2](Unit-PF2) | r0 | FIX | `P 7a7eca1 Wake Chrome open on owned X11 window events` | [log](Run-2026-12-16-PF2-r0) |
 | 2026-12-16 | [PG1](Unit-PG1) | r0 | FIX | `P 54e7845 Record passive G1 raster verdicts after verified run termina` | [log](Run-2026-12-16-PG1-r0) |
+| 2026-12-16 | [PG1](Unit-PG1) | r1 | IN-FLIGHT | `P 8f1c06c Discard untracked hover damage and latch interrupted G1 reve` | [log](Run-2026-12-16-PG1-r1) |
 | 2026-12-16 | [R12](Unit-R12) | r0 | FIX | `P bc4305a Execute native GUI runs through a durable serial scheduler` | [log](Run-2026-12-16-R12-r0) |
 | 2026-12-16 | [R12](Unit-R12) | r1 | FIX | `P 38f009e Preserve read cancellations and CDP hover motion in run rece` | [log](Run-2026-12-16-R12-r1) |
 | 2026-12-16 | [R13](Unit-R13) | r0 | FIX | `P 9006e92 Bind run IPC and priority cancellation to the pinned session` | [log](Run-2026-12-16-R13-r0) |
