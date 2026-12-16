@@ -1,0 +1,19 @@
+# Map node `L/tests/rust-unit/src/authority.rs`
+
+Every recorded AI run that changed this file, oldest first.
+
+| Day | Unit | Round | Verdict | First commit | Run |
+|---|---|---|---|---|---|
+| 2026-12-15 | [[CGROUND|Unit-CGROUND]] | r0 | KEEP | `P 526c6d4 Move fixture target projection into resident authority` | [[log|Run-2026-12-15-CGROUND-r0]] |
+| 2026-12-15 | [[CTAUB|Unit-CTAUB]] | r0 | KEEP | `P 5285893 Move Browser authority scenarios out of Product tests` | [[log|Run-2026-12-15-CTAUB-r0]] |
+| 2026-12-15 | [[CTAUP|Unit-CTAUP]] | r0 | FIX | `P 5c19ba9 Relocate Program authority fixtures to Lab` | [[log|Run-2026-12-15-CTAUP-r0]] |
+| 2026-12-15 | [[CTAUP|Unit-CTAUP]] | r1 | KEEP | `L 1581753 Isolate same-XID ABA in modal authority test` | [[log|Run-2026-12-15-CTAUP-r1]] |
+| 2026-12-15 | [[PERF9|Unit-PERF9]] | r3 | KEEP | `L 4abd6ac Relocate PERF9 Browser hover tests to the Lab` | [[log|Run-2026-12-15-PERF9-r3]] |
+| 2026-12-16 | [[AUDP9R|Unit-AUDP9R]] | r0 | KEEP | `P d1c5d77 Require full hover dwell before staged raster clicks` | [[log|Run-2026-12-16-AUDP9R-r0]] |
+| 2026-12-16 | [[CDA|Unit-CDA]] | r0 | FIX | `P b12351c Share authority reply construction` | [[log|Run-2026-12-16-CDA-r0]] |
+| 2026-12-16 | [[CL5RS|Unit-CL5RS]] | r0 | FIX | `P 2b7d5b3 Retire the task planner from the native workspace` | [[log|Run-2026-12-16-CL5RS-r0]] |
+| 2026-12-16 | [[P9R|Unit-P9R]] | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [[log|Run-2026-12-16-P9R-r1]] |
+| 2026-12-16 | [[R10|Unit-R10]] | r0 | FIX | `P 86b938b Wake raster settlement on paint and maturity with guarded ho` | [[log|Run-2026-12-16-R10-r0]] |
+| 2026-12-16 | [[R10|Unit-R10]] | r1 | KEEP | `P 5db2dd6 Start hover dwell after ungrab and check room before motion` | [[log|Run-2026-12-16-R10-r1]] |
+| 2026-12-16 | [[R11|Unit-R11]] | r0 | IN-FLIGHT | `P b1f74f7 Ground private run targets and reuse committed captures` | [[log|Run-2026-12-16-R11-r0]] |
+| 2026-12-16 | [[X86C|Unit-X86C]] | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [[log|Run-2026-12-16-X86C-r5]] |

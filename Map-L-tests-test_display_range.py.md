@@ -1,0 +1,7 @@
+# Map node `L/tests/test_display_range.py`
+
+Every recorded AI run that changed this file, oldest first.
+
+| Day | Unit | Round | Verdict | First commit | Run |
+|---|---|---|---|---|---|
+| 2026-12-15 | [[CWIRE|Unit-CWIRE]] | r0 | FIX | `P fd3198f Separate live wire contracts from the archived L1 reader` | [[log|Run-2026-12-15-CWIRE-r0]] |
