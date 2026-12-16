@@ -46,11 +46,12 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [PERF14](Unit-PERF14) | r0 | KEEP | `P eba8ad2 Wake contended authority locks on release` | [log](Run-2026-12-16-PERF14-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
+| 2026-12-16 | [PF1](Unit-PF1) | r1 | IN-FLIGHT | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
 | 2026-12-16 | [R10](Unit-R10) | r0 | FIX | `P 86b938b Wake raster settlement on paint and maturity with guarded ho` | [log](Run-2026-12-16-R10-r0) |
 | 2026-12-16 | [R10](Unit-R10) | r1 | KEEP | `P 5db2dd6 Start hover dwell after ungrab and check room before motion` | [log](Run-2026-12-16-R10-r1) |
 | 2026-12-16 | [R11](Unit-R11) | r0 | FIX | `P b1f74f7 Ground private run targets and reuse committed captures` | [log](Run-2026-12-16-R11-r0) |
 | 2026-12-16 | [R11](Unit-R11) | r1 | KEEP | `P e8e478f Handle hover and caret paint and preserve committed semantic` | [log](Run-2026-12-16-R11-r1) |
-| 2026-12-16 | [R12](Unit-R12) | r0 | IN-FLIGHT | `P bc4305a Execute native GUI runs through a durable serial scheduler` | [log](Run-2026-12-16-R12-r0) |
+| 2026-12-16 | [R12](Unit-R12) | r0 | FIX | `P bc4305a Execute native GUI runs through a durable serial scheduler` | [log](Run-2026-12-16-R12-r0) |
 | 2026-12-16 | [X86C](Unit-X86C) | r2 | FIX | `P 039a42f Preserve native faults in browser click diagnostics` | [log](Run-2026-12-16-X86C-r2) |
 | 2026-12-16 | [X86C](Unit-X86C) | r3 | FIX | `P 89ebec5 Include the run journal in the release source inventory` | [log](Run-2026-12-16-X86C-r3) |
 | 2026-12-16 | [X86C](Unit-X86C) | r4 | FIX | `P 56008ee Preserve browser click fault provenance` | [log](Run-2026-12-16-X86C-r4) |

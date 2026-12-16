@@ -147,6 +147,7 @@
 | [REL14](Unit-REL14) | REL14 — version 0.0.14 and CHANGELOG (TIM3 x86 release fix, INST2 and the units integrated since 0.0.13) | integrated |
 | [REL15](Unit-REL15) | REL15 — version 0.0.15 and CHANGELOG (X86C, P9R, TMP1/TMP2 and standpoint_run groundwork) | integrated |
 | [REL16](Unit-REL16) | REL16 — version 0.0.16 and CHANGELOG (units integrated since 0.0.15) | integrated |
+| [REL17](Unit-REL17) | REL17 — version 0.0.17 and CHANGELOG (units integrated since 0.0.16) | in flight |
 | [REL5](Unit-REL5) | REL5 — version 0.0.5, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL6](Unit-REL6) | REL6 — version 0.0.6, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL7](Unit-REL7) | REL7 — version 0.0.7, CHANGELOG with the audit fixes, and an honest support matrix | integrated |

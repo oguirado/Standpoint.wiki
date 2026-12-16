@@ -21,7 +21,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CDC](Unit-CDC) | r0 | KEEP | `P 0a3fdba Share bounded CDP projection builders` | [log](Run-2026-12-16-CDC-r0) |
 | 2026-12-16 | [FLK2](Unit-FLK2) | r0 | FIX | `P 80180fb Test CDP lifecycle wake ordering without a latency bound` | [log](Run-2026-12-16-FLK2-r0) |
 | 2026-12-16 | [FLK2](Unit-FLK2) | r1 | KEEP | `P ccd06ea Verify CDP lifecycle wake before a load-tolerant timer probe` | [log](Run-2026-12-16-FLK2-r1) |
-| 2026-12-16 | [GTC1](Unit-GTC1) | r0 | IN-FLIGHT | `P 17b3e19 Finish acknowledged dialogs on matching retirement` | [log](Run-2026-12-16-GTC1-r0) |
+| 2026-12-16 | [GTC1](Unit-GTC1) | r0 | FIX | `P 17b3e19 Finish acknowledged dialogs on matching retirement` | [log](Run-2026-12-16-GTC1-r0) |
 | 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
 | 2026-12-16 | [R07](Unit-R07) | r0 | FIX | `P b3d5f83 Fuse owned CDP reads and verify visible run edits` | [log](Run-2026-12-16-R07-r0) |
 | 2026-12-16 | [R07](Unit-R07) | r1 | KEEP | `P bbaecd6 Fix scoped CDP reads, focus outlines and hover lifetimes` | [log](Run-2026-12-16-R07-r1) |
