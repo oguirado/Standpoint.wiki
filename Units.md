@@ -79,7 +79,7 @@
 | [I9](Unit-I9) | I9 — full-page OCR with bounded line blocks (--psm 11 TSV) and ocr_languages on session_open | integrated |
 | [INST1](Unit-INST1) | INST1 — the bootstrap smoke rejects VISUAL_ONLY, and the release-tag fallback without pins is unreachable (#13) | integrated |
 | [INST2](Unit-INST2) | INST2 — installer and runtime robustness: exact file-mode pins break copies; socket paths break on deep prefixes | integrated |
-| [ISS29](Unit-ISS29) | ISS29 — Report verified browser close phases | in flight |
+| [ISS29](Unit-ISS29) | ISS29 — Report verified browser close phases | integrated |
 | [ISS31](Unit-ISS31) | ISS31 — Expose the probe inputs behind the reported scale | integrated |
 | [ISS37](Unit-ISS37) | ISS37 — Report the native popup refusal before typing | integrated |
 | [ISS41](Unit-ISS41) | ISS41 — Reuse mark labels for identical OCR input | integrated |
@@ -92,7 +92,7 @@
 | [LOAD](Unit-LOAD) | LOAD — Measure cold and warm X11 acceptance under load | integrated |
 | [MAP](Unit-MAP) | MAP — Prove the residual map after MAP1 and REL5 | integrated |
 | [MAP1](Unit-MAP1) | MAP1 — repair MAP.md and make the maps a drift-checked contract (Astra 6.3 architecture, "Maps are part of the interface | integrated |
-| [MAP2](Unit-MAP2) | MAP2 — refresh the truth maps and agent docs after the compaction and the standpoint_run groundwork (right after 0.0.15) | in flight |
+| [MAP2](Unit-MAP2) | MAP2 — refresh the truth maps and agent docs after the compaction and the standpoint_run groundwork (right after 0.0.15) | integrated |
 | [ML](Unit-ML) | ML — measure-on-land runner (Lab tool) | integrated |
 | [MW1](Unit-MW1) | MW1 — multi-window programs: act on a second top-level window of the same owned program | integrated |
 | [NATA](Unit-NATA) | NATA — Charge authority queue and retries to one deadline | integrated |

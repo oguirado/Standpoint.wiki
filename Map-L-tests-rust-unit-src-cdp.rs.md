@@ -14,3 +14,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [R07](Unit-R07) | r0 | FIX | `P b3d5f83 Fuse owned CDP reads and verify visible run edits` | [log](Run-2026-12-16-R07-r0) |
 | 2026-12-16 | [R07](Unit-R07) | r1 | KEEP | `P bbaecd6 Fix scoped CDP reads, focus outlines and hover lifetimes` | [log](Run-2026-12-16-R07-r1) |
 | 2026-12-16 | [X86C](Unit-X86C) | r7 | KEEP | `P 4c0d664 Restore hover cancellation precedence` | [log](Run-2026-12-16-X86C-r7) |
+| 2026-12-16 | [X86D](Unit-X86D) | r0 | FIX | `P 5a7d80c Wait for the checked browser pointer landing` | [log](Run-2026-12-16-X86D-r0) |

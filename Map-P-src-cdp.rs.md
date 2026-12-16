@@ -28,3 +28,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86C](Unit-X86C) | r4 | FIX | `P 56008ee Preserve browser click fault provenance` | [log](Run-2026-12-16-X86C-r4) |
 | 2026-12-16 | [X86C](Unit-X86C) | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [log](Run-2026-12-16-X86C-r5) |
 | 2026-12-16 | [X86C](Unit-X86C) | r7 | KEEP | `P 4c0d664 Restore hover cancellation precedence` | [log](Run-2026-12-16-X86C-r7) |
+| 2026-12-16 | [X86D](Unit-X86D) | r0 | FIX | `P 5a7d80c Wait for the checked browser pointer landing` | [log](Run-2026-12-16-X86D-r0) |

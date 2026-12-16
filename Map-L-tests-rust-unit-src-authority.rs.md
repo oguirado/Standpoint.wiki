@@ -15,5 +15,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [R10](Unit-R10) | r0 | FIX | `P 86b938b Wake raster settlement on paint and maturity with guarded ho` | [log](Run-2026-12-16-R10-r0) |
 | 2026-12-16 | [R10](Unit-R10) | r1 | KEEP | `P 5db2dd6 Start hover dwell after ungrab and check room before motion` | [log](Run-2026-12-16-R10-r1) |
-| 2026-12-16 | [R11](Unit-R11) | r0 | IN-FLIGHT | `P b1f74f7 Ground private run targets and reuse committed captures` | [log](Run-2026-12-16-R11-r0) |
+| 2026-12-16 | [R11](Unit-R11) | r0 | FIX | `P b1f74f7 Ground private run targets and reuse committed captures` | [log](Run-2026-12-16-R11-r0) |
 | 2026-12-16 | [X86C](Unit-X86C) | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [log](Run-2026-12-16-X86C-r5) |
