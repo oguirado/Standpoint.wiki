@@ -17,6 +17,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [GTC1](Unit-GTC1) | r1 | KEEP | `L 3d98a30 Register the GTC1 modal regression in the Rust census` | [log](Run-2026-12-16-GTC1-r1) |
 | 2026-12-16 | [GTC2](Unit-GTC2) | r0 | FIX | `P 9bfa0c7 Check Run pre-hover custody and retire expired hover objects` | [log](Run-2026-12-16-GTC2-r0) |
 | 2026-12-16 | [GTE](Unit-GTE) | r0 | FIX | `P 2766159 Preserve environment custody through startup and teardown` | [log](Run-2026-12-16-GTE-r0) |
+| 2026-12-16 | [GTK](Unit-GTK) | r0 | FIX | `P 0f8a821 Preserve VM settlement authority and serial delivery evidenc` | [log](Run-2026-12-16-GTK-r0) |
+| 2026-12-16 | [GTK](Unit-GTK) | r1 | IN-FLIGHT | `P e6ee3de Preserve pre-dispatch cancellation for serial VMs` | [log](Run-2026-12-16-GTK-r1) |
 | 2026-12-16 | [GTX](Unit-GTX) | r0 | KEEP | `P 05020c5 Require live transient links for modal selection` | [log](Run-2026-12-16-GTX-r0) |
 | 2026-12-16 | [HG1](Unit-HG1) | r0 | FIX | `P 9a1fc6b Reap serial VM launchers when the control owner exits` | [log](Run-2026-12-16-HG1-r0) |
 | 2026-12-16 | [HG1](Unit-HG1) | r1 | KEEP | `P 0f0c2f3 Reap stalled serial VM owner watchers` | [log](Run-2026-12-16-HG1-r1) |
@@ -35,14 +37,16 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
 | 2026-12-16 | [ISS45](Unit-ISS45) | r1 | KEEP | `L 3642452 Sort the ISS45 Rust cases into the roster` | [log](Run-2026-12-16-ISS45-r1) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
-| 2026-12-16 | [M56](Unit-M56) | r0 | IN-FLIGHT | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
+| 2026-12-16 | [M29](Unit-M29) | r0 | KEEP | `P b72e4cb Report forced browser close and TERM survivors` | [log](Run-2026-12-16-M29-r0) |
+| 2026-12-16 | [M56](Unit-M56) | r0 | FIX | `P f7b6759 Require a stable hover baseline for raster click proof` | [log](Run-2026-12-16-M56-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r1 | FIX | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
+| 2026-12-16 | [PF2](Unit-PF2) | r0 | IN-FLIGHT | `P 7a7eca1 Wake Chrome open on owned X11 window events` | [log](Run-2026-12-16-PF2-r0) |
 | 2026-12-16 | [R12](Unit-R12) | r0 | FIX | `P bc4305a Execute native GUI runs through a durable serial scheduler` | [log](Run-2026-12-16-R12-r0) |
 | 2026-12-16 | [R12](Unit-R12) | r1 | FIX | `P 38f009e Preserve read cancellations and CDP hover motion in run rece` | [log](Run-2026-12-16-R12-r1) |
 | 2026-12-16 | [RUN3](Unit-RUN3) | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [log](Run-2026-12-16-RUN3-r0) |
 | 2026-12-16 | [SH0](Unit-SH0) | r0 | FIX | `L f8a5dd4 Add Lab shadow comparison and private canary fixtures` | [log](Run-2026-12-16-SH0-r0) |
-| 2026-12-16 | [SH0](Unit-SH0) | r1 | IN-FLIGHT | `L 21bdf90 Require independent evidence for Lab shadow settlements` | [log](Run-2026-12-16-SH0-r1) |
+| 2026-12-16 | [SH0](Unit-SH0) | r1 | KEEP | `L 21bdf90 Require independent evidence for Lab shadow settlements` | [log](Run-2026-12-16-SH0-r1) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r1 | FIX | `P 652086c Validate overflow UID mapping for trusted directory ancestry` | [log](Run-2026-12-16-USERNS1-r1) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
@@ -64,4 +68,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86G](Unit-X86G) | r0 | FIX | `P 2052c13 Prove cold browser hover without waiting for motion ACK` | [log](Run-2026-12-16-X86G-r0) |
 | 2026-12-16 | [X86G](Unit-X86G) | r1 | FIX | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |
 | 2026-12-16 | [X86G](Unit-X86G) | r2 | FIX | `P fa56f9b Keep fresh Chromium renderers active during owned clicks` | [log](Run-2026-12-16-X86G-r2) |
-| 2026-12-16 | [X86G](Unit-X86G) | r3 | IN-FLIGHT | `P 97906a8 Trace fresh browser hover and stabilize smoke replay` | [log](Run-2026-12-16-X86G-r3) |
+| 2026-12-16 | [X86G](Unit-X86G) | r3 | FIX | `P 97906a8 Trace fresh browser hover and stabilize smoke replay` | [log](Run-2026-12-16-X86G-r3) |

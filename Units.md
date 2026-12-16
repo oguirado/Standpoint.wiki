@@ -102,7 +102,7 @@
 | [KEYX](Unit-KEYX) | KEYX — Preserve focus ownership and add calculator and edit keys | integrated |
 | [LERR1](Unit-LERR1) | LERR1 — LAUNCH_FAILED must surface the child's last stderr line(s) in error_detail | integrated |
 | [LOAD](Unit-LOAD) | LOAD — Measure cold and warm X11 acceptance under load | integrated |
-| [M29](Unit-M29) | M29 — close receipt must say forced when the TERM grace expired, and explain the surviving member (#29) | in flight |
+| [M29](Unit-M29) | M29 — close receipt must say forced when the TERM grace expired, and explain the surviving member (#29) | integrated |
 | [M56](Unit-M56) | M56 — causal raster proof for long hover fades (#56) | in flight |
 | [MAP](Unit-MAP) | MAP — Prove the residual map after MAP1 and REL5 | integrated |
 | [MAP1](Unit-MAP1) | MAP1 — repair MAP.md and make the maps a drift-checked contract (Astra 6.3 architecture, "Maps are part of the interface | integrated |
@@ -133,6 +133,7 @@
 | [PERF8](Unit-PERF8) | PERF8 — visual-mark OCR: label only the retained marks, in ONE Tesseract process per observation (#41; ~5 s per call mea | integrated |
 | [PERF9](Unit-PERF9) | > Path legend: `P/` = your product worktree (the repository you are working in). `L/` = your lab worktree, the sibling ` | integrated |
 | [PF1](Unit-PF1) | PF1 — native Program readback instead of Python busctl (Mines 1.5 s per readback) | integrated |
+| [PF2](Unit-PF2) | PF2 — Chrome open waits 2.4 s in poll_wait | in flight |
 | [PG1](Unit-PG1) | PG1 — animated raster mask and passive shadow verdict | in flight |
 | [R01](Unit-R01) | R01 — standpoint_run closed plan and receipt contract (schema + Rust types, no execution) | integrated |
 | [R02](Unit-R02) | R02 — timing lineage and attribution for standpoint_run (Lab) | integrated |
@@ -167,7 +168,7 @@
 | [RUN2](Unit-RUN2) | RUN2 — silent-green Rust skips fail under the strict environment | integrated |
 | [RUN3](Unit-RUN3) | RUN3 — roster the 282 live Lab Python tests that are missing from cases.json | integrated |
 | [SA1](Unit-SA1) | SA1 — Save As and document handles: save to a new path chosen through the program's own dialog, with proof | integrated |
-| [SH0](Unit-SH0) | SH0 — Lab shadow comparator, active canary harness and mutant suite | in flight |
+| [SH0](Unit-SH0) | SH0 — Lab shadow comparator, active canary harness and mutant suite | integrated |
 | [TIM1](Unit-TIM1) | TIM1 — pin the `standpoint.timing/v1` contract and ship a canonical deterministic timing driver for the Toro/Eter endpoi | integrated |
 | [TIM2](Unit-TIM2) | TIM2 — Ifter attribution inputs: a stage→root-symbol table and split debug symbols per release build | integrated |
 | [TIM3](Unit-TIM3) | TIM3 — `--release-symbols` strip reproduction fails on x86_64; the aarch64 proof strips nothing | integrated |
