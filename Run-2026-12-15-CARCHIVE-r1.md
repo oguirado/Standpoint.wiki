@@ -1,6 +1,6 @@
 # CARCHIVE · r1 · KEEP
 
-Unit: [[CARCHIVE|Unit-CARCHIVE]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [CARCHIVE](Unit-CARCHIVE) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -14,8 +14,8 @@ Unit: [[CARCHIVE|Unit-CARCHIVE]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L 268db19 Fix L5 archive replay verification`
 
 ## Files touched (map nodes)
-- [[L/compat/l5/manifest.json|Map-L-compat-l5-manifest.json]]
-- [[L/compat/l5/replay.py|Map-L-compat-l5-replay.py]]
+- [L/compat/l5/manifest.json](Map-L-compat-l5-manifest.json)
+- [L/compat/l5/replay.py](Map-L-compat-l5-replay.py)
 
 ## What the agent reported (final summary)
 

@@ -6,7 +6,7 @@ Integrated: round 0 · product 62e4a2e · lab 27b7743
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | KEEP | sol-read | [[r0|Run-2026-12-16-CPEER-r0]] |
+| 2026-12-16 | r0 | KEEP | sol-read | [r0](Run-2026-12-16-CPEER-r0) |
 
 ## Handoff report (excerpt)
 

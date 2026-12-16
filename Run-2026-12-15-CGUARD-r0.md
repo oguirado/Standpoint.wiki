@@ -1,6 +1,6 @@
 # CGUARD · r0 · FIX
 
-Unit: [[CGUARD|Unit-CGUARD]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [CGUARD](Unit-CGUARD) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -14,8 +14,8 @@ Unit: [[CGUARD|Unit-CGUARD]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L 4486ae8 Add installed Gate 0 issue regression guards`
 
 ## Files touched (map nodes)
-- [[L/tests/test_issue_guards.py|Map-L-tests-test_issue_guards.py]]
-- [[L/tools/lab.py|Map-L-tools-lab.py]]
+- [L/tests/test_issue_guards.py](Map-L-tests-test_issue_guards.py)
+- [L/tools/lab.py](Map-L-tools-lab.py)
 
 ## What the agent reported (final summary)
 

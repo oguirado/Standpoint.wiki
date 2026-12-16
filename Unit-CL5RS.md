@@ -6,8 +6,8 @@ Integrated: round 1 · product eed86e2 · lab 77f0b44
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | sol-read | [[r0|Run-2026-12-16-CL5RS-r0]] |
-| 2026-12-16 | r1 | KEEP | sol-read | [[r1|Run-2026-12-16-CL5RS-r1]] |
+| 2026-12-16 | r0 | FIX | sol-read | [r0](Run-2026-12-16-CL5RS-r0) |
+| 2026-12-16 | r1 | KEEP | sol-read | [r1](Run-2026-12-16-CL5RS-r1) |
 
 ## Handoff report (excerpt)
 

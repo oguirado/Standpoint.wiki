@@ -6,7 +6,7 @@ Integrated: round 0 · product 921a8f8 · lab 2a6dfd8
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-CTGUI-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-CTGUI-r0) |
 
 ## Handoff report (excerpt)
 

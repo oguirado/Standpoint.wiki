@@ -6,7 +6,7 @@ Integrated: round 0 · product dba4530 · lab 40a93d6
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-CTAUB-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-CTAUB-r0) |
 
 ## Handoff report (excerpt)
 

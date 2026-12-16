@@ -6,7 +6,7 @@ Integrated: round 0 · product 7134339 · lab c5744d5
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | KEEP | astra-read | [[r0|Run-2026-12-16-R01-r0]] |
+| 2026-12-16 | r0 | KEEP | astra-read | [r0](Run-2026-12-16-R01-r0) |
 
 ## Handoff report (excerpt)
 

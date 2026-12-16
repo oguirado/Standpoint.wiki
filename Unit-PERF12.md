@@ -6,7 +6,7 @@ Integrated: round 0 · product 3af06ab · lab 0db1f83
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-PERF12-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-PERF12-r0) |
 
 ## Handoff report (excerpt)
 

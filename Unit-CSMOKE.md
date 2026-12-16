@@ -6,7 +6,7 @@ Integrated: round 0 · product 197e6da · lab 1f731fd
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-CSMOKE-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-CSMOKE-r0) |
 
 ## Handoff report (excerpt)
 

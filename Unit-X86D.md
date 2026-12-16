@@ -6,7 +6,7 @@ Integrated: not yet
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | IN-FLIGHT | sol-read | [[r0|Run-2026-12-16-X86D-r0]] |
+| 2026-12-16 | r0 | IN-FLIGHT | sol-read | [r0](Run-2026-12-16-X86D-r0) |
 
 ## Handoff report (excerpt)
 

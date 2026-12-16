@@ -1,6 +1,6 @@
 # CARCHIVE · r0 · FIX
 
-Unit: [[CARCHIVE|Unit-CARCHIVE]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [CARCHIVE](Unit-CARCHIVE) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -14,56 +14,56 @@ Unit: [[CARCHIVE|Unit-CARCHIVE]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L e81df03 Freeze runnable L5 compatibility sources`
 
 ## Files touched (map nodes)
-- [[L/compat/l5/manifest.json|Map-L-compat-l5-manifest.json]]
-- [[L/compat/l5/product/bindings/src/grounding.rs|Map-L-compat-l5-product-bindings-src-grounding.rs]]
-- [[L/compat/l5/product/bindings/src/planner_runtime/attest.rs|Map-L-compat-l5-product-bindings-src-planner_runtime-attest.rs]]
-- [[L/compat/l5/product/bindings/src/planner_runtime/image.rs|Map-L-compat-l5-product-bindings-src-planner_runtime-image.rs]]
-- [[L/compat/l5/product/bindings/src/planner_runtime/io.rs|Map-L-compat-l5-product-bindings-src-planner_runtime-io.rs]]
-- [[L/compat/l5/product/bindings/src/planner_runtime/linux.rs|Map-L-compat-l5-product-bindings-src-planner_runtime-linux.rs]]
-- [[L/compat/l5/product/bindings/src/planner_runtime/mod.rs|Map-L-compat-l5-product-bindings-src-planner_runtime-mod.rs]]
-- [[L/compat/l5/product/contracts/planner-adapter-v1.schema.json|Map-L-compat-l5-product-contracts-planner-adapter-v1.schema.json]]
-- [[L/compat/l5/product/contracts/standpoint_l1.py|Map-L-compat-l5-product-contracts-standpoint_l1.py]]
-- [[L/compat/l5/product/contracts/task-profiles-l5.json|Map-L-compat-l5-product-contracts-task-profiles-l5.json]]
-- [[L/compat/l5/product/profiles/linux.json|Map-L-compat-l5-product-profiles-linux.json]]
-- [[L/compat/l5/product/profiles/public/fixtures/browser/B1.html|Map-L-compat-l5-product-profiles-public-fixtures-browser-B1.html]]
-- [[L/compat/l5/product/profiles/public/fixtures/browser/B2.html|Map-L-compat-l5-product-profiles-public-fixtures-browser-B2.html]]
-- [[L/compat/l5/product/profiles/public/fixtures/browser/B3.html|Map-L-compat-l5-product-profiles-public-fixtures-browser-B3.html]]
-- [[L/compat/l5/product/profiles/public/fixtures/browser/B4.html|Map-L-compat-l5-product-profiles-public-fixtures-browser-B4.html]]
-- [[L/compat/l5/product/profiles/public/fixtures/browser/B5.html|Map-L-compat-l5-product-profiles-public-fixtures-browser-B5.html]]
-- [[L/compat/l5/product/profiles/public/fixtures/browser/fixture.css|Map-L-compat-l5-product-profiles-public-fixtures-browser-fixture.css]]
-- [[L/compat/l5/product/profiles/public/fixtures/browser/storage.js|Map-L-compat-l5-product-profiles-public-fixtures-browser-storage.js]]
-- [[L/compat/l5/product/profiles/public/fixtures/program/P1/note.txt|Map-L-compat-l5-product-profiles-public-fixtures-program-P1-note.txt]]
-- [[L/compat/l5/product/profiles/public/fixtures/program/P2/packing.txt|Map-L-compat-l5-product-profiles-public-fixtures-program-P2-packing.txt]]
-- [[L/compat/l5/product/profiles/public/fixtures/program/P3/itinerary.txt|Map-L-compat-l5-product-profiles-public-fixtures-program-P3-itinerary.txt]]
-- [[L/compat/l5/product/profiles/public/fixtures/program/P4/memo.txt|Map-L-compat-l5-product-profiles-public-fixtures-program-P4-memo.txt]]
-- [[L/compat/l5/product/profiles/public/fixtures/program/P5/review-a.txt|Map-L-compat-l5-product-profiles-public-fixtures-program-P5-review-a.txt]]
-- [[L/compat/l5/product/profiles/public/fixtures/program/P5/review-b.txt|Map-L-compat-l5-product-profiles-public-fixtures-program-P5-review-b.txt]]
-- [[L/compat/l5/product/profiles/public/tasks.json|Map-L-compat-l5-product-profiles-public-tasks.json]]
-- [[L/compat/l5/product/src/planner/buffer.rs|Map-L-compat-l5-product-src-planner-buffer.rs]]
-- [[L/compat/l5/product/src/planner/c3.rs|Map-L-compat-l5-product-src-planner-c3.rs]]
-- [[L/compat/l5/product/src/planner/ground.rs|Map-L-compat-l5-product-src-planner-ground.rs]]
-- [[L/compat/l5/product/src/planner/inventory.rs|Map-L-compat-l5-product-src-planner-inventory.rs]]
-- [[L/compat/l5/product/src/planner/json.rs|Map-L-compat-l5-product-src-planner-json.rs]]
-- [[L/compat/l5/product/src/planner/mod.rs|Map-L-compat-l5-product-src-planner-mod.rs]]
-- [[L/compat/l5/product/src/planner/privacy.rs|Map-L-compat-l5-product-src-planner-privacy.rs]]
-- [[L/compat/l5/product/src/planner/prompt.rs|Map-L-compat-l5-product-src-planner-prompt.rs]]
-- [[L/compat/l5/product/src/planner/replay.rs|Map-L-compat-l5-product-src-planner-replay.rs]]
-- [[L/compat/l5/product/src/planner/unicode.b64|Map-L-compat-l5-product-src-planner-unicode.b64]]
-- [[L/compat/l5/product/src/planner/unicode.rs|Map-L-compat-l5-product-src-planner-unicode.rs]]
-- [[L/compat/l5/product/standpoint/cli.py|Map-L-compat-l5-product-standpoint-cli.py]]
-- [[L/compat/l5/product/standpoint/computer_use.py|Map-L-compat-l5-product-standpoint-computer_use.py]]
-- [[L/compat/l5/product/standpoint/decision_source.py|Map-L-compat-l5-product-standpoint-decision_source.py]]
-- [[L/compat/l5/product/standpoint/goal_readback.py|Map-L-compat-l5-product-standpoint-goal_readback.py]]
-- [[L/compat/l5/product/standpoint/measurement.py|Map-L-compat-l5-product-standpoint-measurement.py]]
-- [[L/compat/l5/product/standpoint/outcome.py|Map-L-compat-l5-product-standpoint-outcome.py]]
-- [[L/compat/l5/product/standpoint/planner_adapter.py|Map-L-compat-l5-product-standpoint-planner_adapter.py]]
-- [[L/compat/l5/product/standpoint/session.py|Map-L-compat-l5-product-standpoint-session.py]]
-- [[L/compat/l5/product/standpoint/task_profiles.py|Map-L-compat-l5-product-standpoint-task_profiles.py]]
-- [[L/compat/l5/replay.py|Map-L-compat-l5-replay.py]]
-- [[L/compat/l5/tests/test_browser_fixture_units.py|Map-L-compat-l5-tests-test_browser_fixture_units.py]]
-- [[L/compat/l5/tests/test_install_acceptance.py|Map-L-compat-l5-tests-test_install_acceptance.py]]
-- [[L/compat/l5/tests/test_owned_program_units.py|Map-L-compat-l5-tests-test_owned_program_units.py]]
-- [[L/tools/lab.py|Map-L-tools-lab.py]]
+- [L/compat/l5/manifest.json](Map-L-compat-l5-manifest.json)
+- [L/compat/l5/product/bindings/src/grounding.rs](Map-L-compat-l5-product-bindings-src-grounding.rs)
+- [L/compat/l5/product/bindings/src/planner_runtime/attest.rs](Map-L-compat-l5-product-bindings-src-planner_runtime-attest.rs)
+- [L/compat/l5/product/bindings/src/planner_runtime/image.rs](Map-L-compat-l5-product-bindings-src-planner_runtime-image.rs)
+- [L/compat/l5/product/bindings/src/planner_runtime/io.rs](Map-L-compat-l5-product-bindings-src-planner_runtime-io.rs)
+- [L/compat/l5/product/bindings/src/planner_runtime/linux.rs](Map-L-compat-l5-product-bindings-src-planner_runtime-linux.rs)
+- [L/compat/l5/product/bindings/src/planner_runtime/mod.rs](Map-L-compat-l5-product-bindings-src-planner_runtime-mod.rs)
+- [L/compat/l5/product/contracts/planner-adapter-v1.schema.json](Map-L-compat-l5-product-contracts-planner-adapter-v1.schema.json)
+- [L/compat/l5/product/contracts/standpoint_l1.py](Map-L-compat-l5-product-contracts-standpoint_l1.py)
+- [L/compat/l5/product/contracts/task-profiles-l5.json](Map-L-compat-l5-product-contracts-task-profiles-l5.json)
+- [L/compat/l5/product/profiles/linux.json](Map-L-compat-l5-product-profiles-linux.json)
+- [L/compat/l5/product/profiles/public/fixtures/browser/B1.html](Map-L-compat-l5-product-profiles-public-fixtures-browser-B1.html)
+- [L/compat/l5/product/profiles/public/fixtures/browser/B2.html](Map-L-compat-l5-product-profiles-public-fixtures-browser-B2.html)
+- [L/compat/l5/product/profiles/public/fixtures/browser/B3.html](Map-L-compat-l5-product-profiles-public-fixtures-browser-B3.html)
+- [L/compat/l5/product/profiles/public/fixtures/browser/B4.html](Map-L-compat-l5-product-profiles-public-fixtures-browser-B4.html)
+- [L/compat/l5/product/profiles/public/fixtures/browser/B5.html](Map-L-compat-l5-product-profiles-public-fixtures-browser-B5.html)
+- [L/compat/l5/product/profiles/public/fixtures/browser/fixture.css](Map-L-compat-l5-product-profiles-public-fixtures-browser-fixture.css)
+- [L/compat/l5/product/profiles/public/fixtures/browser/storage.js](Map-L-compat-l5-product-profiles-public-fixtures-browser-storage.js)
+- [L/compat/l5/product/profiles/public/fixtures/program/P1/note.txt](Map-L-compat-l5-product-profiles-public-fixtures-program-P1-note.txt)
+- [L/compat/l5/product/profiles/public/fixtures/program/P2/packing.txt](Map-L-compat-l5-product-profiles-public-fixtures-program-P2-packing.txt)
+- [L/compat/l5/product/profiles/public/fixtures/program/P3/itinerary.txt](Map-L-compat-l5-product-profiles-public-fixtures-program-P3-itinerary.txt)
+- [L/compat/l5/product/profiles/public/fixtures/program/P4/memo.txt](Map-L-compat-l5-product-profiles-public-fixtures-program-P4-memo.txt)
+- [L/compat/l5/product/profiles/public/fixtures/program/P5/review-a.txt](Map-L-compat-l5-product-profiles-public-fixtures-program-P5-review-a.txt)
+- [L/compat/l5/product/profiles/public/fixtures/program/P5/review-b.txt](Map-L-compat-l5-product-profiles-public-fixtures-program-P5-review-b.txt)
+- [L/compat/l5/product/profiles/public/tasks.json](Map-L-compat-l5-product-profiles-public-tasks.json)
+- [L/compat/l5/product/src/planner/buffer.rs](Map-L-compat-l5-product-src-planner-buffer.rs)
+- [L/compat/l5/product/src/planner/c3.rs](Map-L-compat-l5-product-src-planner-c3.rs)
+- [L/compat/l5/product/src/planner/ground.rs](Map-L-compat-l5-product-src-planner-ground.rs)
+- [L/compat/l5/product/src/planner/inventory.rs](Map-L-compat-l5-product-src-planner-inventory.rs)
+- [L/compat/l5/product/src/planner/json.rs](Map-L-compat-l5-product-src-planner-json.rs)
+- [L/compat/l5/product/src/planner/mod.rs](Map-L-compat-l5-product-src-planner-mod.rs)
+- [L/compat/l5/product/src/planner/privacy.rs](Map-L-compat-l5-product-src-planner-privacy.rs)
+- [L/compat/l5/product/src/planner/prompt.rs](Map-L-compat-l5-product-src-planner-prompt.rs)
+- [L/compat/l5/product/src/planner/replay.rs](Map-L-compat-l5-product-src-planner-replay.rs)
+- [L/compat/l5/product/src/planner/unicode.b64](Map-L-compat-l5-product-src-planner-unicode.b64)
+- [L/compat/l5/product/src/planner/unicode.rs](Map-L-compat-l5-product-src-planner-unicode.rs)
+- [L/compat/l5/product/standpoint/cli.py](Map-L-compat-l5-product-standpoint-cli.py)
+- [L/compat/l5/product/standpoint/computer_use.py](Map-L-compat-l5-product-standpoint-computer_use.py)
+- [L/compat/l5/product/standpoint/decision_source.py](Map-L-compat-l5-product-standpoint-decision_source.py)
+- [L/compat/l5/product/standpoint/goal_readback.py](Map-L-compat-l5-product-standpoint-goal_readback.py)
+- [L/compat/l5/product/standpoint/measurement.py](Map-L-compat-l5-product-standpoint-measurement.py)
+- [L/compat/l5/product/standpoint/outcome.py](Map-L-compat-l5-product-standpoint-outcome.py)
+- [L/compat/l5/product/standpoint/planner_adapter.py](Map-L-compat-l5-product-standpoint-planner_adapter.py)
+- [L/compat/l5/product/standpoint/session.py](Map-L-compat-l5-product-standpoint-session.py)
+- [L/compat/l5/product/standpoint/task_profiles.py](Map-L-compat-l5-product-standpoint-task_profiles.py)
+- [L/compat/l5/replay.py](Map-L-compat-l5-replay.py)
+- [L/compat/l5/tests/test_browser_fixture_units.py](Map-L-compat-l5-tests-test_browser_fixture_units.py)
+- [L/compat/l5/tests/test_install_acceptance.py](Map-L-compat-l5-tests-test_install_acceptance.py)
+- [L/compat/l5/tests/test_owned_program_units.py](Map-L-compat-l5-tests-test_owned_program_units.py)
+- [L/tools/lab.py](Map-L-tools-lab.py)
 
 ## What the agent reported (final summary)
 

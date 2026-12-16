@@ -6,10 +6,10 @@ Integrated: round 3 · product 176fc17 · lab dcdf019
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | sol-read | [[r0|Run-2026-12-16-R09-r0]] |
-| 2026-12-16 | r1 | FIX | sol-read | [[r1|Run-2026-12-16-R09-r1]] |
-| 2026-12-16 | r2 | FIX | sol-read | [[r2|Run-2026-12-16-R09-r2]] |
-| 2026-12-16 | r3 | KEEP | sol-read | [[r3|Run-2026-12-16-R09-r3]] |
+| 2026-12-16 | r0 | FIX | sol-read | [r0](Run-2026-12-16-R09-r0) |
+| 2026-12-16 | r1 | FIX | sol-read | [r1](Run-2026-12-16-R09-r1) |
+| 2026-12-16 | r2 | FIX | sol-read | [r2](Run-2026-12-16-R09-r2) |
+| 2026-12-16 | r3 | KEEP | sol-read | [r3](Run-2026-12-16-R09-r3) |
 
 ## Handoff report (excerpt)
 

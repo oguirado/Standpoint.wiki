@@ -6,9 +6,9 @@ Integrated: round 2 · product 60b9dee · lab 8b0ef6f
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | astra-persistent | [[r0|Run-2026-12-16-R04-r0]] |
-| 2026-12-16 | r1 | NOCOMMIT | astra-persistent | [[r1|Run-2026-12-16-R04-r1]] |
-| 2026-12-16 | r2 | KEEP | astra-persistent | [[r2|Run-2026-12-16-R04-r2]] |
+| 2026-12-16 | r0 | FIX | astra-persistent | [r0](Run-2026-12-16-R04-r0) |
+| 2026-12-16 | r1 | NOCOMMIT | astra-persistent | [r1](Run-2026-12-16-R04-r1) |
+| 2026-12-16 | r2 | KEEP | astra-persistent | [r2](Run-2026-12-16-R04-r2) |
 
 ## Handoff report (excerpt)
 

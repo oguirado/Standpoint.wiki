@@ -6,10 +6,10 @@ Integrated: round 3 · product da25200 · lab b1df518
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | NOCOMMIT | astra-persistent | [[r0|Run-2026-12-16-R15-r0]] |
-| 2026-12-16 | r1 | NOCOMMIT | astra-persistent | [[r1|Run-2026-12-16-R15-r1]] |
-| 2026-12-16 | r2 | FIX | astra-persistent | [[r2|Run-2026-12-16-R15-r2]] |
-| 2026-12-16 | r3 | KEEP | sol-read | [[r3|Run-2026-12-16-R15-r3]] |
+| 2026-12-16 | r0 | NOCOMMIT | astra-persistent | [r0](Run-2026-12-16-R15-r0) |
+| 2026-12-16 | r1 | NOCOMMIT | astra-persistent | [r1](Run-2026-12-16-R15-r1) |
+| 2026-12-16 | r2 | FIX | astra-persistent | [r2](Run-2026-12-16-R15-r2) |
+| 2026-12-16 | r3 | KEEP | sol-read | [r3](Run-2026-12-16-R15-r3) |
 
 ## Handoff report (excerpt)
 

@@ -6,8 +6,8 @@ Integrated: round 1 · product b93292b · lab 9f673ec
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | astra-persistent | [[r0|Run-2026-12-16-AUDR07-r0]] |
-| 2026-12-16 | r1 | KEEP | astra-persistent | [[r1|Run-2026-12-16-AUDR07-r1]] |
+| 2026-12-16 | r0 | FIX | astra-persistent | [r0](Run-2026-12-16-AUDR07-r0) |
+| 2026-12-16 | r1 | KEEP | astra-persistent | [r1](Run-2026-12-16-AUDR07-r1) |
 
 ## Handoff report (excerpt)
 

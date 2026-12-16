@@ -6,7 +6,7 @@ Integrated: round 0 · product c163a56 · lab e31f2da
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-CTCD-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-CTCD-r0) |
 
 ## Handoff report (excerpt)
 

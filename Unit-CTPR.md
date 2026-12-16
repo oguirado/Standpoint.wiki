@@ -6,7 +6,7 @@ Integrated: round 0 · product 43ca777 · lab b7af469
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-CTPR-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-CTPR-r0) |
 
 ## Handoff report (excerpt)
 

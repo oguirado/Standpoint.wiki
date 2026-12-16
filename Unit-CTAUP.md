@@ -6,8 +6,8 @@ Integrated: round 1 · product e50af6d · lab a759060
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | FIX | sol-read | [[r0|Run-2026-12-15-CTAUP-r0]] |
-| 2026-12-15 | r1 | KEEP | sol-read | [[r1|Run-2026-12-15-CTAUP-r1]] |
+| 2026-12-15 | r0 | FIX | sol-read | [r0](Run-2026-12-15-CTAUP-r0) |
+| 2026-12-15 | r1 | KEEP | sol-read | [r1](Run-2026-12-15-CTAUP-r1) |
 
 ## Handoff report (excerpt)
 

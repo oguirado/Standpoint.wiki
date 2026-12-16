@@ -1,6 +1,6 @@
 # FREEZE · r0 · KEEP
 
-Unit: [[FREEZE|Unit-FREEZE]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [FREEZE](Unit-FREEZE) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -15,10 +15,10 @@ Unit: [[FREEZE|Unit-FREEZE]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L 312726c Record the DV-9 freeze handoff`
 
 ## Files touched (map nodes)
-- [[P/MAP.md|Map-P-MAP.md]]
-- [[P/docs/RUNBOOK.md|Map-P-docs-RUNBOOK.md]]
-- [[P/lab.lock|Map-P-lab.lock]]
-- [[L/docs/LOG.md|Map-L-docs-LOG.md]]
+- [P/MAP.md](Map-P-MAP.md)
+- [P/docs/RUNBOOK.md](Map-P-docs-RUNBOOK.md)
+- [P/lab.lock](Map-P-lab.lock)
+- [L/docs/LOG.md](Map-L-docs-LOG.md)
 
 ## What the agent reported (final summary)
 

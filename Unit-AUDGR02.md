@@ -6,7 +6,7 @@ Integrated: round 0 · product e5414ba · lab d476e59
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | KEEP | sol-read | [[r0|Run-2026-12-16-AUDGR02-r0]] |
+| 2026-12-16 | r0 | KEEP | sol-read | [r0](Run-2026-12-16-AUDGR02-r0) |
 
 ## Handoff report (excerpt)
 

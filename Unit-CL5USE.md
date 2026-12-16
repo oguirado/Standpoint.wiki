@@ -6,8 +6,8 @@ Integrated: round 1 · product f01b992 · lab 59c11a0
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | sol-read | [[r0|Run-2026-12-16-CL5USE-r0]] |
-| 2026-12-16 | r1 | KEEP | sol-read | [[r1|Run-2026-12-16-CL5USE-r1]] |
+| 2026-12-16 | r0 | FIX | sol-read | [r0](Run-2026-12-16-CL5USE-r0) |
+| 2026-12-16 | r1 | KEEP | sol-read | [r1](Run-2026-12-16-CL5USE-r1) |
 
 ## Handoff report (excerpt)
 

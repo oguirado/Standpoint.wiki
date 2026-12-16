@@ -6,8 +6,8 @@ Integrated: round 1 · product 42c827c · lab 7336aba
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | sol-read | [[r0|Run-2026-12-16-ML-r0]] |
-| 2026-12-16 | r1 | KEEP | sol-read | [[r1|Run-2026-12-16-ML-r1]] |
+| 2026-12-16 | r0 | FIX | sol-read | [r0](Run-2026-12-16-ML-r0) |
+| 2026-12-16 | r1 | KEEP | sol-read | [r1](Run-2026-12-16-ML-r1) |
 
 ## Handoff report (excerpt)
 

@@ -6,14 +6,14 @@ Integrated: round 7 · product fc5b3d6 · lab c84d9b8
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | sol-read | [[r0|Run-2026-12-16-X86C-r0]] |
-| 2026-12-16 | r1 | FIX | sol-read | [[r1|Run-2026-12-16-X86C-r1]] |
-| 2026-12-16 | r2 | FIX | sol-read | [[r2|Run-2026-12-16-X86C-r2]] |
-| 2026-12-16 | r3 | FIX | sol-read | [[r3|Run-2026-12-16-X86C-r3]] |
-| 2026-12-16 | r4 | FIX | sol-read | [[r4|Run-2026-12-16-X86C-r4]] |
-| 2026-12-16 | r5 | KEEP | sol-read | [[r5|Run-2026-12-16-X86C-r5]] |
-| 2026-12-16 | r6 | FIX | sol-read | [[r6|Run-2026-12-16-X86C-r6]] |
-| 2026-12-16 | r7 | KEEP | sol-read | [[r7|Run-2026-12-16-X86C-r7]] |
+| 2026-12-16 | r0 | FIX | sol-read | [r0](Run-2026-12-16-X86C-r0) |
+| 2026-12-16 | r1 | FIX | sol-read | [r1](Run-2026-12-16-X86C-r1) |
+| 2026-12-16 | r2 | FIX | sol-read | [r2](Run-2026-12-16-X86C-r2) |
+| 2026-12-16 | r3 | FIX | sol-read | [r3](Run-2026-12-16-X86C-r3) |
+| 2026-12-16 | r4 | FIX | sol-read | [r4](Run-2026-12-16-X86C-r4) |
+| 2026-12-16 | r5 | KEEP | sol-read | [r5](Run-2026-12-16-X86C-r5) |
+| 2026-12-16 | r6 | FIX | sol-read | [r6](Run-2026-12-16-X86C-r6) |
+| 2026-12-16 | r7 | KEEP | sol-read | [r7](Run-2026-12-16-X86C-r7) |
 
 ## Handoff report (excerpt)
 

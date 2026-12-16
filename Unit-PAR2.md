@@ -6,8 +6,8 @@ Integrated: round 1 · product daddb5d · lab 2209167
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | FIX | sol-read | [[r0|Run-2026-12-15-PAR2-r0]] |
-| 2026-12-15 | r1 | KEEP | sol-read | [[r1|Run-2026-12-15-PAR2-r1]] |
+| 2026-12-15 | r0 | FIX | sol-read | [r0](Run-2026-12-15-PAR2-r0) |
+| 2026-12-15 | r1 | KEEP | sol-read | [r1](Run-2026-12-15-PAR2-r1) |
 
 ## Handoff report (excerpt)
 

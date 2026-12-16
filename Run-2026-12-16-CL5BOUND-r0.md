@@ -1,6 +1,6 @@
 # CL5BOUND · r0 · FIX
 
-Unit: [[CL5BOUND|Unit-CL5BOUND]] · Day: [[2026-12-16|Day-2026-12-16]]
+Unit: [CL5BOUND](Unit-CL5BOUND) · Day: [2026-12-16](Day-2026-12-16)
 
 | Field | Value |
 |---|---|
@@ -15,23 +15,23 @@ Unit: [[CL5BOUND|Unit-CL5BOUND]] · Day: [[2026-12-16|Day-2026-12-16]]
 - `L 156b368 Qualify live control and archive frozen task allocation`
 
 ## Files touched (map nodes)
-- [[P/.github/standpoint_smoke.py|Map-P-.github-standpoint_smoke.py]]
-- [[P/standpoint/cli.py|Map-P-standpoint-cli.py]]
-- [[P/standpoint/session.py|Map-P-standpoint-session.py]]
-- [[L/tests/support/observations.py|Map-L-tests-support-observations.py]]
-- [[L/tests/test_browser_fixture_units.py|Map-L-tests-test_browser_fixture_units.py]]
-- [[L/tests/test_cli.py|Map-L-tests-test_cli.py]]
-- [[L/tests/test_computer_use.py|Map-L-tests-test_computer_use.py]]
-- [[L/tests/test_dv2_b5.py|Map-L-tests-test_dv2_b5.py]]
-- [[L/tests/test_dynamic_sessions.py|Map-L-tests-test_dynamic_sessions.py]]
-- [[L/tests/test_generalise.py|Map-L-tests-test_generalise.py]]
-- [[L/tests/test_install_acceptance.py|Map-L-tests-test_install_acceptance.py]]
-- [[L/tests/test_owned_program_units.py|Map-L-tests-test_owned_program_units.py]]
-- [[L/tests/test_public_dev.py|Map-L-tests-test_public_dev.py]]
-- [[L/tests/test_session.py|Map-L-tests-test_session.py]]
-- [[L/tests/test_task_profiles.py|Map-L-tests-test_task_profiles.py]]
-- [[L/tools/lab.py|Map-L-tools-lab.py]]
-- [[L/tools/live.py|Map-L-tools-live.py]]
+- [P/.github/standpoint_smoke.py](Map-P-.github-standpoint_smoke.py)
+- [P/standpoint/cli.py](Map-P-standpoint-cli.py)
+- [P/standpoint/session.py](Map-P-standpoint-session.py)
+- [L/tests/support/observations.py](Map-L-tests-support-observations.py)
+- [L/tests/test_browser_fixture_units.py](Map-L-tests-test_browser_fixture_units.py)
+- [L/tests/test_cli.py](Map-L-tests-test_cli.py)
+- [L/tests/test_computer_use.py](Map-L-tests-test_computer_use.py)
+- [L/tests/test_dv2_b5.py](Map-L-tests-test_dv2_b5.py)
+- [L/tests/test_dynamic_sessions.py](Map-L-tests-test_dynamic_sessions.py)
+- [L/tests/test_generalise.py](Map-L-tests-test_generalise.py)
+- [L/tests/test_install_acceptance.py](Map-L-tests-test_install_acceptance.py)
+- [L/tests/test_owned_program_units.py](Map-L-tests-test_owned_program_units.py)
+- [L/tests/test_public_dev.py](Map-L-tests-test_public_dev.py)
+- [L/tests/test_session.py](Map-L-tests-test_session.py)
+- [L/tests/test_task_profiles.py](Map-L-tests-test_task_profiles.py)
+- [L/tools/lab.py](Map-L-tools-lab.py)
+- [L/tools/live.py](Map-L-tools-live.py)
 
 ## What the agent reported (final summary)
 

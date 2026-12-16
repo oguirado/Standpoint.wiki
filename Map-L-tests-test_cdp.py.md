@@ -4,11 +4,11 @@ Every recorded AI run that changed this file, oldest first.
 
 | Day | Unit | Round | Verdict | First commit | Run |
 |---|---|---|---|---|---|
-| 2026-12-15 | [[PERF11|Unit-PERF11]] | r0 | KEEP | `P cf64f03 Wake owned browser joins on CDP lifecycle progress` | [[log|Run-2026-12-15-PERF11-r0]] |
-| 2026-12-15 | [[PERF9|Unit-PERF9]] | r0 | FIX | `P 6263f67 Wake staged raster clicks on qualified hover paint` | [[log|Run-2026-12-15-PERF9-r0]] |
-| 2026-12-16 | [[AUDP9R|Unit-AUDP9R]] | r0 | KEEP | `P d1c5d77 Require full hover dwell before staged raster clicks` | [[log|Run-2026-12-16-AUDP9R-r0]] |
-| 2026-12-16 | [[CL5DATA|Unit-CL5DATA]] | r0 | FIX | `P 79ef543 Retire archived task fixtures from Product releases` | [[log|Run-2026-12-16-CL5DATA-r0]] |
-| 2026-12-16 | [[CL5DATA|Unit-CL5DATA]] | r1 | KEEP | `P b540d69 Require exact inventory for current releases` | [[log|Run-2026-12-16-CL5DATA-r1]] |
-| 2026-12-16 | [[ISS45|Unit-ISS45]] | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [[log|Run-2026-12-16-ISS45-r0]] |
-| 2026-12-16 | [[P9R|Unit-P9R]] | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [[log|Run-2026-12-16-P9R-r0]] |
-| 2026-12-16 | [[P9R|Unit-P9R]] | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [[log|Run-2026-12-16-P9R-r1]] |
+| 2026-12-15 | [PERF11](Unit-PERF11) | r0 | KEEP | `P cf64f03 Wake owned browser joins on CDP lifecycle progress` | [log](Run-2026-12-15-PERF11-r0) |
+| 2026-12-15 | [PERF9](Unit-PERF9) | r0 | FIX | `P 6263f67 Wake staged raster clicks on qualified hover paint` | [log](Run-2026-12-15-PERF9-r0) |
+| 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r0 | KEEP | `P d1c5d77 Require full hover dwell before staged raster clicks` | [log](Run-2026-12-16-AUDP9R-r0) |
+| 2026-12-16 | [CL5DATA](Unit-CL5DATA) | r0 | FIX | `P 79ef543 Retire archived task fixtures from Product releases` | [log](Run-2026-12-16-CL5DATA-r0) |
+| 2026-12-16 | [CL5DATA](Unit-CL5DATA) | r1 | KEEP | `P b540d69 Require exact inventory for current releases` | [log](Run-2026-12-16-CL5DATA-r1) |
+| 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
+| 2026-12-16 | [P9R](Unit-P9R) | r0 | FIX | `P bffff27 Require an unchanged hover baseline before early raster clic` | [log](Run-2026-12-16-P9R-r0) |
+| 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |

@@ -6,7 +6,7 @@ Integrated: round 0 · product 7745ec5 · lab a72c2f3
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-DMOA-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-DMOA-r0) |
 
 ## Handoff report (excerpt)
 

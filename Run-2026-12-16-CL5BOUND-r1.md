@@ -1,6 +1,6 @@
 # CL5BOUND · r1 · KEEP
 
-Unit: [[CL5BOUND|Unit-CL5BOUND]] · Day: [[2026-12-16|Day-2026-12-16]]
+Unit: [CL5BOUND](Unit-CL5BOUND) · Day: [2026-12-16](Day-2026-12-16)
 
 | Field | Value |
 |---|---|
@@ -14,8 +14,8 @@ Unit: [[CL5BOUND|Unit-CL5BOUND]] · Day: [[2026-12-16|Day-2026-12-16]]
 - `L d7a1fb1 Restore Lab checks after task retirement`
 
 ## Files touched (map nodes)
-- [[L/tests/test_install_acceptance.py|Map-L-tests-test_install_acceptance.py]]
-- [[L/tools/lab.py|Map-L-tools-lab.py]]
+- [L/tests/test_install_acceptance.py](Map-L-tests-test_install_acceptance.py)
+- [L/tools/lab.py](Map-L-tools-lab.py)
 
 ## What the agent reported (final summary)
 

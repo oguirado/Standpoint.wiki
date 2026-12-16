@@ -1,6 +1,6 @@
 # CSMOKE · r0 · KEEP
 
-Unit: [[CSMOKE|Unit-CSMOKE]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [CSMOKE](Unit-CSMOKE) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -15,9 +15,9 @@ Unit: [[CSMOKE|Unit-CSMOKE]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L 1129d3a Relocate extended installed smoke coverage to Lab`
 
 ## Files touched (map nodes)
-- [[P/.github/standpoint_smoke.py|Map-P-.github-standpoint_smoke.py]]
-- [[P/.github/workflows/standpoint.yml|Map-P-.github-workflows-standpoint.yml]]
-- [[L/tests/test_install_acceptance.py|Map-L-tests-test_install_acceptance.py]]
+- [P/.github/standpoint_smoke.py](Map-P-.github-standpoint_smoke.py)
+- [P/.github/workflows/standpoint.yml](Map-P-.github-workflows-standpoint.yml)
+- [L/tests/test_install_acceptance.py](Map-L-tests-test_install_acceptance.py)
 
 ## What the agent reported (final summary)
 

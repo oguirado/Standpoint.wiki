@@ -6,7 +6,7 @@ Integrated: round 0 · product 9a4fe24 · lab 50896e3
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-CTPL-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-CTPL-r0) |
 
 ## Handoff report (excerpt)
 

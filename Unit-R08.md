@@ -6,10 +6,10 @@ Integrated: round 3 · product 9f05d80 · lab 91f8189
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | NOCOMMIT | fable-api-tools | [[r0|Run-2026-12-16-R08-r0]] |
-| 2026-12-16 | r1 | NOCOMMIT | fable-api-tools | [[r1|Run-2026-12-16-R08-r1]] |
-| 2026-12-16 | r2 | FIX | sol-read | [[r2|Run-2026-12-16-R08-r2]] |
-| 2026-12-16 | r3 | KEEP | sol-read | [[r3|Run-2026-12-16-R08-r3]] |
+| 2026-12-16 | r0 | NOCOMMIT | fable-api-tools | [r0](Run-2026-12-16-R08-r0) |
+| 2026-12-16 | r1 | NOCOMMIT | fable-api-tools | [r1](Run-2026-12-16-R08-r1) |
+| 2026-12-16 | r2 | FIX | sol-read | [r2](Run-2026-12-16-R08-r2) |
+| 2026-12-16 | r3 | KEEP | sol-read | [r3](Run-2026-12-16-R08-r3) |
 
 ## Handoff report (excerpt)
 

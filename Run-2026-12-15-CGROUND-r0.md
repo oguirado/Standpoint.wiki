@@ -1,6 +1,6 @@
 # CGROUND · r0 · KEEP
 
-Unit: [[CGROUND|Unit-CGROUND]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [CGROUND](Unit-CGROUND) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -15,10 +15,10 @@ Unit: [[CGROUND|Unit-CGROUND]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L 0a366a0 Verify resident target publication parity`
 
 ## Files touched (map nodes)
-- [[P/src/authority.rs|Map-P-src-authority.rs]]
-- [[P/src/planner/ground.rs|Map-P-src-planner-ground.rs]]
-- [[P/src/planner/mod.rs|Map-P-src-planner-mod.rs]]
-- [[L/tests/rust-unit/src/authority.rs|Map-L-tests-rust-unit-src-authority.rs]]
+- [P/src/authority.rs](Map-P-src-authority.rs)
+- [P/src/planner/ground.rs](Map-P-src-planner-ground.rs)
+- [P/src/planner/mod.rs](Map-P-src-planner-mod.rs)
+- [L/tests/rust-unit/src/authority.rs](Map-L-tests-rust-unit-src-authority.rs)
 
 ## What the agent reported (final summary)
 

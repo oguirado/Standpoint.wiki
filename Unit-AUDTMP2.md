@@ -6,10 +6,10 @@ Integrated: round 3 · product 8e0a44b · lab e09fafb
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | NOCOMMIT | sol-read | [[r0|Run-2026-12-16-AUDTMP2-r0]] |
-| 2026-12-16 | r1 | FIX | sol-read | [[r1|Run-2026-12-16-AUDTMP2-r1]] |
-| 2026-12-16 | r2 | FIX | sol-read | [[r2|Run-2026-12-16-AUDTMP2-r2]] |
-| 2026-12-16 | r3 | KEEP | sol-read | [[r3|Run-2026-12-16-AUDTMP2-r3]] |
+| 2026-12-16 | r0 | NOCOMMIT | sol-read | [r0](Run-2026-12-16-AUDTMP2-r0) |
+| 2026-12-16 | r1 | FIX | sol-read | [r1](Run-2026-12-16-AUDTMP2-r1) |
+| 2026-12-16 | r2 | FIX | sol-read | [r2](Run-2026-12-16-AUDTMP2-r2) |
+| 2026-12-16 | r3 | KEEP | sol-read | [r3](Run-2026-12-16-AUDTMP2-r3) |
 
 ## Handoff report (excerpt)
 

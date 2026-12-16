@@ -4,4 +4,4 @@ Every recorded AI run that changed this file, oldest first.
 
 | Day | Unit | Round | Verdict | First commit | Run |
 |---|---|---|---|---|---|
-| 2026-12-16 | [[VMSIG1|Unit-VMSIG1]] | r0 | KEEP | `P 6d04e76 Accept retained frames in the serial VM observe override` | [[log|Run-2026-12-16-VMSIG1-r0]] |
+| 2026-12-16 | [VMSIG1](Unit-VMSIG1) | r0 | KEEP | `P 6d04e76 Accept retained frames in the serial VM observe override` | [log](Run-2026-12-16-VMSIG1-r0) |

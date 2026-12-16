@@ -6,11 +6,11 @@ Integrated: round 4 · product 38b0ac5 · lab 50c4015
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | FIX | sol-read | [[r0|Run-2026-12-16-R06-r0]] |
-| 2026-12-16 | r1 | NOCOMMIT | sol-read | [[r1|Run-2026-12-16-R06-r1]] |
-| 2026-12-16 | r2 | FIX | sol-read | [[r2|Run-2026-12-16-R06-r2]] |
-| 2026-12-16 | r3 | NOCOMMIT | astra-persistent | [[r3|Run-2026-12-16-R06-r3]] |
-| 2026-12-16 | r4 | KEEP | sol-read | [[r4|Run-2026-12-16-R06-r4]] |
+| 2026-12-16 | r0 | FIX | sol-read | [r0](Run-2026-12-16-R06-r0) |
+| 2026-12-16 | r1 | NOCOMMIT | sol-read | [r1](Run-2026-12-16-R06-r1) |
+| 2026-12-16 | r2 | FIX | sol-read | [r2](Run-2026-12-16-R06-r2) |
+| 2026-12-16 | r3 | NOCOMMIT | astra-persistent | [r3](Run-2026-12-16-R06-r3) |
+| 2026-12-16 | r4 | KEEP | sol-read | [r4](Run-2026-12-16-R06-r4) |
 
 ## Handoff report (excerpt)
 

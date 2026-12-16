@@ -6,12 +6,12 @@ Integrated: round 5 · product 7ff2072 · lab f689f17
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | NOCOMMIT | sol-read | [[r0|Run-2026-12-16-AUDR06-r0]] |
-| 2026-12-16 | r1 | NOCOMMIT | sol-read | [[r1|Run-2026-12-16-AUDR06-r1]] |
-| 2026-12-16 | r2 | NOCOMMIT | sol-read | [[r2|Run-2026-12-16-AUDR06-r2]] |
-| 2026-12-16 | r3 | NOCOMMIT | sol-read | [[r3|Run-2026-12-16-AUDR06-r3]] |
-| 2026-12-16 | r4 | FIX | glm | [[r4|Run-2026-12-16-AUDR06-r4]] |
-| 2026-12-16 | r5 | FIX | glm | [[r5|Run-2026-12-16-AUDR06-r5]] |
+| 2026-12-16 | r0 | NOCOMMIT | sol-read | [r0](Run-2026-12-16-AUDR06-r0) |
+| 2026-12-16 | r1 | NOCOMMIT | sol-read | [r1](Run-2026-12-16-AUDR06-r1) |
+| 2026-12-16 | r2 | NOCOMMIT | sol-read | [r2](Run-2026-12-16-AUDR06-r2) |
+| 2026-12-16 | r3 | NOCOMMIT | sol-read | [r3](Run-2026-12-16-AUDR06-r3) |
+| 2026-12-16 | r4 | FIX | glm | [r4](Run-2026-12-16-AUDR06-r4) |
+| 2026-12-16 | r5 | FIX | glm | [r5](Run-2026-12-16-AUDR06-r5) |
 
 ## Handoff report (excerpt)
 

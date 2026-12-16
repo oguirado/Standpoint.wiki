@@ -6,7 +6,7 @@ Integrated: round 0 · product 8e0a44b · lab 19ddeca
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | KEEP | astra-persistent | [[r0|Run-2026-12-16-AUDGR01-r0]] |
+| 2026-12-16 | r0 | KEEP | astra-persistent | [r0](Run-2026-12-16-AUDGR01-r0) |
 
 ## Handoff report (excerpt)
 

@@ -6,7 +6,7 @@ Integrated: round 0 · product b869a09 · lab 605aacc
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | astra-read | [[r0|Run-2026-12-15-CLK3-r0]] |
+| 2026-12-15 | r0 | KEEP | astra-read | [r0](Run-2026-12-15-CLK3-r0) |
 
 ## Handoff report (excerpt)
 

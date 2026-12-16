@@ -6,8 +6,8 @@ Integrated: round 1 · product 17d9c40 · lab c1449b8
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | FIX | sol-read | [[r0|Run-2026-12-15-CMAP-r0]] |
-| 2026-12-15 | r1 | KEEP | sol-read | [[r1|Run-2026-12-15-CMAP-r1]] |
+| 2026-12-15 | r0 | FIX | sol-read | [r0](Run-2026-12-15-CMAP-r0) |
+| 2026-12-15 | r1 | KEEP | sol-read | [r1](Run-2026-12-15-CMAP-r1) |
 
 ## Handoff report (excerpt)
 

@@ -4,24 +4,24 @@ Every recorded AI run that changed this file, oldest first.
 
 | Day | Unit | Round | Verdict | First commit | Run |
 |---|---|---|---|---|---|
-| 2026-12-15 | [[I12|Unit-I12]] | r0 | KEEP | `P 9a2dbdc Skip optional xmessage fixtures in Rust tests` | [[log|Run-2026-12-15-I12-r0]] |
-| 2026-12-15 | [[I19|Unit-I19]] | r0 | KEEP | `P a736253 Accept opaque context tokens for MCP session close` | [[log|Run-2026-12-15-I19-r0]] |
-| 2026-12-15 | [[PERF9|Unit-PERF9]] | r3 | KEEP | `L 4abd6ac Relocate PERF9 Browser hover tests to the Lab` | [[log|Run-2026-12-15-PERF9-r3]] |
-| 2026-12-16 | [[AUDGR08|Unit-AUDGR08]] | r0 | FIX | `L 11a5bad Qualify R08 accessibility regressions in Lab` | [[log|Run-2026-12-16-AUDGR08-r0]] |
-| 2026-12-16 | [[AUDGX86C|Unit-AUDGX86C]] | r0 | FIX | `P b17945a Keep repeat owned browser clicks on checked X11 motion` | [[log|Run-2026-12-16-AUDGX86C-r0]] |
-| 2026-12-16 | [[AUDGX86C|Unit-AUDGX86C]] | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [[log|Run-2026-12-16-AUDGX86C-r1]] |
-| 2026-12-16 | [[AUDP9R|Unit-AUDP9R]] | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [[log|Run-2026-12-16-AUDP9R-r2]] |
-| 2026-12-16 | [[ISS29|Unit-ISS29]] | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [[log|Run-2026-12-16-ISS29-r0]] |
-| 2026-12-16 | [[ISS29|Unit-ISS29]] | r1 | KEEP | `L 15ff337 Sort the ISS29 Rust case in the Lab roster` | [[log|Run-2026-12-16-ISS29-r1]] |
-| 2026-12-16 | [[ISS45|Unit-ISS45]] | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [[log|Run-2026-12-16-ISS45-r0]] |
-| 2026-12-16 | [[ISS45|Unit-ISS45]] | r1 | KEEP | `L 3642452 Sort the ISS45 Rust cases into the roster` | [[log|Run-2026-12-16-ISS45-r1]] |
-| 2026-12-16 | [[ISS46|Unit-ISS46]] | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [[log|Run-2026-12-16-ISS46-r1]] |
-| 2026-12-16 | [[RUN3|Unit-RUN3]] | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [[log|Run-2026-12-16-RUN3-r0]] |
-| 2026-12-16 | [[VMSIG1|Unit-VMSIG1]] | r0 | KEEP | `P 6d04e76 Accept retained frames in the serial VM observe override` | [[log|Run-2026-12-16-VMSIG1-r0]] |
-| 2026-12-16 | [[WHL1|Unit-WHL1]] | r0 | KEEP | `P a7dc95f Sync wheel source inventory with tracked files` | [[log|Run-2026-12-16-WHL1-r0]] |
-| 2026-12-16 | [[X86C|Unit-X86C]] | r0 | FIX | `P 70d95c6 Verify the browser smoke click before typing` | [[log|Run-2026-12-16-X86C-r0]] |
-| 2026-12-16 | [[X86C|Unit-X86C]] | r1 | FIX | `P 3b12c5a Restore browser smoke scope and include run protocol inputs` | [[log|Run-2026-12-16-X86C-r1]] |
-| 2026-12-16 | [[X86C|Unit-X86C]] | r2 | FIX | `P 039a42f Preserve native faults in browser click diagnostics` | [[log|Run-2026-12-16-X86C-r2]] |
-| 2026-12-16 | [[X86C|Unit-X86C]] | r3 | FIX | `P 89ebec5 Include the run journal in the release source inventory` | [[log|Run-2026-12-16-X86C-r3]] |
-| 2026-12-16 | [[X86C|Unit-X86C]] | r4 | FIX | `P 56008ee Preserve browser click fault provenance` | [[log|Run-2026-12-16-X86C-r4]] |
-| 2026-12-16 | [[X86C|Unit-X86C]] | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [[log|Run-2026-12-16-X86C-r5]] |
+| 2026-12-15 | [I12](Unit-I12) | r0 | KEEP | `P 9a2dbdc Skip optional xmessage fixtures in Rust tests` | [log](Run-2026-12-15-I12-r0) |
+| 2026-12-15 | [I19](Unit-I19) | r0 | KEEP | `P a736253 Accept opaque context tokens for MCP session close` | [log](Run-2026-12-15-I19-r0) |
+| 2026-12-15 | [PERF9](Unit-PERF9) | r3 | KEEP | `L 4abd6ac Relocate PERF9 Browser hover tests to the Lab` | [log](Run-2026-12-15-PERF9-r3) |
+| 2026-12-16 | [AUDGR08](Unit-AUDGR08) | r0 | FIX | `L 11a5bad Qualify R08 accessibility regressions in Lab` | [log](Run-2026-12-16-AUDGR08-r0) |
+| 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r0 | FIX | `P b17945a Keep repeat owned browser clicks on checked X11 motion` | [log](Run-2026-12-16-AUDGX86C-r0) |
+| 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [log](Run-2026-12-16-AUDGX86C-r1) |
+| 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [log](Run-2026-12-16-AUDP9R-r2) |
+| 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
+| 2026-12-16 | [ISS29](Unit-ISS29) | r1 | KEEP | `L 15ff337 Sort the ISS29 Rust case in the Lab roster` | [log](Run-2026-12-16-ISS29-r1) |
+| 2026-12-16 | [ISS45](Unit-ISS45) | r0 | FIX | `P 1ada80e Prove redirected tab navigation by loader` | [log](Run-2026-12-16-ISS45-r0) |
+| 2026-12-16 | [ISS45](Unit-ISS45) | r1 | KEEP | `L 3642452 Sort the ISS45 Rust cases into the roster` | [log](Run-2026-12-16-ISS45-r1) |
+| 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
+| 2026-12-16 | [RUN3](Unit-RUN3) | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [log](Run-2026-12-16-RUN3-r0) |
+| 2026-12-16 | [VMSIG1](Unit-VMSIG1) | r0 | KEEP | `P 6d04e76 Accept retained frames in the serial VM observe override` | [log](Run-2026-12-16-VMSIG1-r0) |
+| 2026-12-16 | [WHL1](Unit-WHL1) | r0 | KEEP | `P a7dc95f Sync wheel source inventory with tracked files` | [log](Run-2026-12-16-WHL1-r0) |
+| 2026-12-16 | [X86C](Unit-X86C) | r0 | FIX | `P 70d95c6 Verify the browser smoke click before typing` | [log](Run-2026-12-16-X86C-r0) |
+| 2026-12-16 | [X86C](Unit-X86C) | r1 | FIX | `P 3b12c5a Restore browser smoke scope and include run protocol inputs` | [log](Run-2026-12-16-X86C-r1) |
+| 2026-12-16 | [X86C](Unit-X86C) | r2 | FIX | `P 039a42f Preserve native faults in browser click diagnostics` | [log](Run-2026-12-16-X86C-r2) |
+| 2026-12-16 | [X86C](Unit-X86C) | r3 | FIX | `P 89ebec5 Include the run journal in the release source inventory` | [log](Run-2026-12-16-X86C-r3) |
+| 2026-12-16 | [X86C](Unit-X86C) | r4 | FIX | `P 56008ee Preserve browser click fault provenance` | [log](Run-2026-12-16-X86C-r4) |
+| 2026-12-16 | [X86C](Unit-X86C) | r5 | KEEP | `P f4ffc3b Use verified X11 motion for cold browser hover` | [log](Run-2026-12-16-X86C-r5) |

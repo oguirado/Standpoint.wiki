@@ -1,6 +1,6 @@
 # CRELOC · r0 · FIX
 
-Unit: [[CRELOC|Unit-CRELOC]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [CRELOC](Unit-CRELOC) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -14,9 +14,9 @@ Unit: [[CRELOC|Unit-CRELOC]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L 3a8eb10 Require executed identities for relocation qualification`
 
 ## Files touched (map nodes)
-- [[L/tests/test_relocation.py|Map-L-tests-test_relocation.py]]
-- [[L/tools/lab.py|Map-L-tools-lab.py]]
-- [[L/tools/live.py|Map-L-tools-live.py]]
+- [L/tests/test_relocation.py](Map-L-tests-test_relocation.py)
+- [L/tools/lab.py](Map-L-tools-lab.py)
+- [L/tools/live.py](Map-L-tools-live.py)
 
 ## What the agent reported (final summary)
 

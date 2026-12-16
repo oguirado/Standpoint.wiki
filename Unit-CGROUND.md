@@ -6,7 +6,7 @@ Integrated: round 0 · product fea66ff · lab 3045b24
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | KEEP | sol-read | [[r0|Run-2026-12-15-CGROUND-r0]] |
+| 2026-12-15 | r0 | KEEP | sol-read | [r0](Run-2026-12-15-CGROUND-r0) |
 
 ## Handoff report (excerpt)
 

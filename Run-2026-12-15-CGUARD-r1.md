@@ -1,6 +1,6 @@
 # CGUARD · r1 · KEEP
 
-Unit: [[CGUARD|Unit-CGUARD]] · Day: [[2026-12-15|Day-2026-12-15]]
+Unit: [CGUARD](Unit-CGUARD) · Day: [2026-12-15](Day-2026-12-15)
 
 | Field | Value |
 |---|---|
@@ -14,7 +14,7 @@ Unit: [[CGUARD|Unit-CGUARD]] · Day: [[2026-12-15|Day-2026-12-15]]
 - `L ee9ddec Tighten installed issue guard oracles`
 
 ## Files touched (map nodes)
-- [[L/tests/test_issue_guards.py|Map-L-tests-test_issue_guards.py]]
+- [L/tests/test_issue_guards.py](Map-L-tests-test_issue_guards.py)
 
 ## What the agent reported (final summary)
 

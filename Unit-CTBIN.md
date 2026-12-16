@@ -6,8 +6,8 @@ Integrated: round 1 · product 8f9f6a2 · lab 0a21f2d
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-15 | r0 | FIX | sol-read | [[r0|Run-2026-12-15-CTBIN-r0]] |
-| 2026-12-15 | r1 | KEEP | sol-read | [[r1|Run-2026-12-15-CTBIN-r1]] |
+| 2026-12-15 | r0 | FIX | sol-read | [r0](Run-2026-12-15-CTBIN-r0) |
+| 2026-12-15 | r1 | KEEP | sol-read | [r1](Run-2026-12-15-CTBIN-r1) |
 
 ## Handoff report (excerpt)
 

@@ -6,9 +6,9 @@ Integrated: round 2 · product ad4330b · lab c1d0032
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | KEEP | sol-read | [[r0|Run-2026-12-16-AUDP9R-r0]] |
-| 2026-12-16 | r1 | FIX | sol-read | [[r1|Run-2026-12-16-AUDP9R-r1]] |
-| 2026-12-16 | r2 | KEEP | sol-read | [[r2|Run-2026-12-16-AUDP9R-r2]] |
+| 2026-12-16 | r0 | KEEP | sol-read | [r0](Run-2026-12-16-AUDP9R-r0) |
+| 2026-12-16 | r1 | FIX | sol-read | [r1](Run-2026-12-16-AUDP9R-r1) |
+| 2026-12-16 | r2 | KEEP | sol-read | [r2](Run-2026-12-16-AUDP9R-r2) |
 
 ## Handoff report (excerpt)
 

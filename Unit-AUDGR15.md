@@ -6,9 +6,9 @@ Integrated: round 2 · product f2f366a · lab 723e1a0
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
-| 2026-12-16 | r0 | NOCOMMIT | sol-read | [[r0|Run-2026-12-16-AUDGR15-r0]] |
-| 2026-12-16 | r1 | FIX | glm | [[r1|Run-2026-12-16-AUDGR15-r1]] |
-| 2026-12-16 | r2 | KEEP | glm | [[r2|Run-2026-12-16-AUDGR15-r2]] |
+| 2026-12-16 | r0 | NOCOMMIT | sol-read | [r0](Run-2026-12-16-AUDGR15-r0) |
+| 2026-12-16 | r1 | FIX | glm | [r1](Run-2026-12-16-AUDGR15-r1) |
+| 2026-12-16 | r2 | KEEP | glm | [r2](Run-2026-12-16-AUDGR15-r2) |
 
 ## Handoff report (excerpt)
 
