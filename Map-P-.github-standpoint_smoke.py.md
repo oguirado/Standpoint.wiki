@@ -20,3 +20,5 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [X86C](Unit-X86C) | r0 | FIX | `P 70d95c6 Verify the browser smoke click before typing` | [log](Run-2026-12-16-X86C-r0) |
 | 2026-12-16 | [X86C](Unit-X86C) | r1 | FIX | `P 3b12c5a Restore browser smoke scope and include run protocol inputs` | [log](Run-2026-12-16-X86C-r1) |
 | 2026-12-16 | [X86C](Unit-X86C) | r3 | FIX | `P 89ebec5 Include the run journal in the release source inventory` | [log](Run-2026-12-16-X86C-r3) |
+| 2026-12-16 | [X86G](Unit-X86G) | r0 | FIX | `P 2052c13 Prove cold browser hover without waiting for motion ACK` | [log](Run-2026-12-16-X86G-r0) |
+| 2026-12-16 | [X86G](Unit-X86G) | r1 | IN-FLIGHT | `P 89df824 Wait for renderer frames before owned browser hover` | [log](Run-2026-12-16-X86G-r1) |

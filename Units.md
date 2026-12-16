@@ -64,15 +64,17 @@
 | [GAME1](Unit-GAME1) | GAME1 — SDL/OpenGL games cannot be opened (WINDOW_UNPROVED) and /usr/games wrapper scripts are refused (unaudited_wrappe | integrated |
 | [GAMES1](Unit-GAMES1) | GAMES1 — authorize /usr/games as a program root (games such as GNOME Mines) | integrated |
 | [GATE3](Unit-GATE3) | GATE3 — tool-map drift after MW1: declare `select_window` in the canonical contract | integrated |
+| [GTA](Unit-GTA) | GTA — Authority and custody: bounded display acquisition, retired reasons, receiver faults, watch lifetime, display cust | in flight |
 | [GTC1](Unit-GTC1) | GTC1 — CDP lifecycle: modals, detach, copy faults, editable projection, focus emulation, frame pins, dialogs | integrated |
-| [GTC2](Unit-GTC2) | GTC2 — CDP fault propagation, tab births, batch replies, wake hints, dispatch admission, hover cleanup | in flight |
+| [GTC2](Unit-GTC2) | GTC2 — CDP fault propagation, tab births, batch replies, wake hints, dispatch admission, hover cleanup | integrated |
 | [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
 | [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | integrated |
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
 | [HG2](Unit-HG2) | HG2 — gedit type past ~90 columns must not fence the session | integrated |
-| [HG3](Unit-HG3) | HG3 — release per-connection journals and closed sessions | in flight |
+| [HG3](Unit-HG3) | HG3 — release per-connection journals and closed sessions | integrated |
 | [HG4](Unit-HG4) | HG4 — graphical Lab smoke must pass its own SEC1 secret gate | integrated |
 | [HG5](Unit-HG5) | HG5 — prepared-VM `_observe` override must accept the retained frame | integrated |
+| [HG6](Unit-HG6) | HG6 — distinct reasons and honest capabilities (low findings) | in flight |
 | [HYG](Unit-HYG) | HYG — Bound closed run retention and filter program names | integrated |
 | [I1](Unit-I1) | I1 — prior_close_lease is kept across every control_epoch advance and cleared on resume | integrated |
 | [I12](Unit-I12) | I12 — Rust tests that need /usr/bin/xmessage skip only that part, unless STANDPOINT_REQUIRE_ENV_TESTS is set | integrated |
@@ -139,7 +141,8 @@
 | [R09](Unit-R09) | R09 — MCP ingress and cancellation | integrated |
 | [R10](Unit-R10) | R10 — passive raster scheduling, hover integration and the raster comparator seam | integrated |
 | [R11](Unit-R11) | R11 — private fresh grounding, successor credit and the native `match` locator | integrated |
-| [R12](Unit-R12) | R12 — native step executor, receipts, overlapped-scheduler seam and Product shadow hooks | in flight |
+| [R12](Unit-R12) | R12 — native step executor, receipts, overlapped-scheduler seam and Product shadow hooks | integrated |
+| [R13](Unit-R13) | R13 — authenticated run IPC and digest-bound receipt body | in flight |
 | [R15](Unit-R15) | R15 — resident serial adapter and exit custody (against the R05 StepExecutor trait) | integrated |
 | [REL10](Unit-REL10) | REL10 — version 0.0.10 and CHANGELOG (perf wave and audit-issue wave) | integrated |
 | [REL11](Unit-REL11) | REL11 — version 0.0.11 and CHANGELOG (the second perf wave, PERF4–PERF7) | integrated |

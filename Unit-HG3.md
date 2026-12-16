@@ -2,7 +2,7 @@
 
 **HG3 — release per-connection journals and closed sessions**
 
-Integrated: not yet
+Integrated: round 5 · product 5ad54d1 · lab 90cd41e
 
 | Day | Round | Verdict | Writer | Run page |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Integrated: not yet
 | 2026-12-16 | r2 | FIX | sol-read | [r2](Run-2026-12-16-HG3-r2) |
 | 2026-12-16 | r3 | NOCOMMIT | sol-read | [r3](Run-2026-12-16-HG3-r3) |
 | 2026-12-16 | r4 | KEEP | sol-read | [r4](Run-2026-12-16-HG3-r4) |
+| 2026-12-16 | r5 | KEEP | sol-read | [r5](Run-2026-12-16-HG3-r5) |
 
 ## Handoff report (excerpt)
 
