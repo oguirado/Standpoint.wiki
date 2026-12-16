@@ -136,6 +136,7 @@
 | [REL13](Unit-REL13) | REL13 — version 0.0.13 and CHANGELOG (VIS1, VIS2, GAME1, OCR2 and the units integrated since 0.0.12) | integrated |
 | [REL14](Unit-REL14) | REL14 — version 0.0.14 and CHANGELOG (TIM3 x86 release fix, INST2 and the units integrated since 0.0.13) | integrated |
 | [REL15](Unit-REL15) | REL15 — version 0.0.15 and CHANGELOG (X86C, P9R, TMP1/TMP2 and standpoint_run groundwork) | integrated |
+| [REL16](Unit-REL16) | REL16 — version 0.0.16 and CHANGELOG (units integrated since 0.0.15) | in flight |
 | [REL5](Unit-REL5) | REL5 — version 0.0.5, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL6](Unit-REL6) | REL6 — version 0.0.6, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL7](Unit-REL7) | REL7 — version 0.0.7, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
@@ -153,6 +154,7 @@
 | [TMP1](Unit-TMP1) | TMP1 — session_open fails with LAUNCH_FAILED whenever TMPDIR is not <tmp-path> | integrated |
 | [TMP2](Unit-TMP2) | TMP2 — Chrome launch fails (`socket_path_too_long`) when TMPDIR is a long private path, as clean harnesses use | integrated |
 | [TTL](Unit-TTL) | TTL — Freeze observation expiry and accept nested close context | integrated |
+| [USERNS1](Unit-USERNS1) | USERNS1 — accept a trusted TMPDIR inside an unprivileged user namespace | in flight |
 | [VIS1](Unit-VIS1) | VIS1 — receiver-free raster clicks skip the repeated settlement AT-SPI reads (1.42 s of a 2.1 s Mines click) | integrated |
 | [VIS2](Unit-VIS2) | VIS2 — pure-vision click on a canvas app returns UNPROVED although the effect happened (GNOME Mines 10/10) | integrated |
 | [VMSIG1](Unit-VMSIG1) | VMSIG1 — regression tests for override signature drift (prepared VM `_settlement`, serial VM `_observe`) | integrated |
@@ -160,5 +162,5 @@
 | [WAIT](Unit-WAIT) | WAIT — Keep short waits, capacity and uncertain outcomes recoverable | integrated |
 | [WHL1](Unit-WHL1) | WHL1 — wheel build source inventory out of sync with the tree (release build broken at integration HEAD) | integrated |
 | [X86C](Unit-X86C) | X86C — x86_64 hosted smoke: browser click returns INPUT_UNCERTAIN with page_clicks 0 (regression 0.0.13 → 0.0.14) | integrated |
-| [X86D](Unit-X86D) | X86D — make the cold-hover pointer sample robust on slow hosted x86 runners (intermittent STALE_FRAME) | in flight |
+| [X86D](Unit-X86D) | X86D — make the cold-hover pointer sample robust on slow hosted x86 runners (intermittent STALE_FRAME) | integrated |
 | [XPY1](Unit-XPY1) | XPY1 — the x86_64 prebuilt route accepts a verified distro-patched CPython 3.12 instead of falling back to a source buil | integrated |

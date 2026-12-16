@@ -23,3 +23,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [REL15](Unit-REL15) | r0 | FIX | `P 6665a04 Prepare Standpoint 0.0.15 release notes` | [log](Run-2026-12-16-REL15-r0) |
 | 2026-12-16 | [REL15](Unit-REL15) | r1 | FIX | `P 4bae566 Restore Standpoint 0.0.15 wheel inventory parity` | [log](Run-2026-12-16-REL15-r1) |
 | 2026-12-16 | [REL15](Unit-REL15) | r2 | KEEP | `P 8350ab8 Document R10 in Standpoint 0.0.15 release notes` | [log](Run-2026-12-16-REL15-r2) |
+| 2026-12-16 | [REL16](Unit-REL16) | r0 | IN-FLIGHT | `P 0dfca4f Prepare Standpoint 0.0.16 release` | [log](Run-2026-12-16-REL16-r0) |

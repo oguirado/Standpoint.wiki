@@ -16,3 +16,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-15 | [REL8](Unit-REL8) | r0 | FIX | `P 79b66d3 Prepare Standpoint 0.0.8 release` | [log](Run-2026-12-15-REL8-r0) |
 | 2026-12-15 | [REL9](Unit-REL9) | r0 | KEEP | `P e488320 Release Standpoint 0.0.9` | [log](Run-2026-12-15-REL9-r0) |
 | 2026-12-16 | [REL15](Unit-REL15) | r0 | FIX | `P 6665a04 Prepare Standpoint 0.0.15 release notes` | [log](Run-2026-12-16-REL15-r0) |
+| 2026-12-16 | [REL16](Unit-REL16) | r0 | IN-FLIGHT | `P 0dfca4f Prepare Standpoint 0.0.16 release` | [log](Run-2026-12-16-REL16-r0) |
