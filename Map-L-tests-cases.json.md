@@ -12,6 +12,8 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [AUDGX86C](Unit-AUDGX86C) | r1 | KEEP | `P 1916697 Preserve geometry refusal on binding hover` | [log](Run-2026-12-16-AUDGX86C-r1) |
 | 2026-12-16 | [AUDP9R](Unit-AUDP9R) | r2 | KEEP | `L d4859ae Register AUDP9R hover regressions in the Lab roster` | [log](Run-2026-12-16-AUDP9R-r2) |
 | 2026-12-16 | [GTC1](Unit-GTC1) | r0 | FIX | `P 17b3e19 Finish acknowledged dialogs on matching retirement` | [log](Run-2026-12-16-GTC1-r0) |
+| 2026-12-16 | [GTC1](Unit-GTC1) | r1 | KEEP | `L 3d98a30 Register the GTC1 modal regression in the Rust census` | [log](Run-2026-12-16-GTC1-r1) |
+| 2026-12-16 | [GTC2](Unit-GTC2) | r0 | IN-FLIGHT | `P 9bfa0c7 Check Run pre-hover custody and retire expired hover objects` | [log](Run-2026-12-16-GTC2-r0) |
 | 2026-12-16 | [GTE](Unit-GTE) | r0 | FIX | `P 2766159 Preserve environment custody through startup and teardown` | [log](Run-2026-12-16-GTE-r0) |
 | 2026-12-16 | [GTX](Unit-GTX) | r0 | KEEP | `P 05020c5 Require live transient links for modal selection` | [log](Run-2026-12-16-GTX-r0) |
 | 2026-12-16 | [HG1](Unit-HG1) | r0 | FIX | `P 9a1fc6b Reap serial VM launchers when the control owner exits` | [log](Run-2026-12-16-HG1-r0) |
@@ -21,6 +23,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [HG3](Unit-HG3) | r0 | FIX | `P b4e8878 Bound transport replay storage and retire closed sessions` | [log](Run-2026-12-16-HG3-r0) |
 | 2026-12-16 | [HG3](Unit-HG3) | r1 | FIX | `P b6ff231 Preserve transport replay and observation evidence` | [log](Run-2026-12-16-HG3-r1) |
 | 2026-12-16 | [HG3](Unit-HG3) | r2 | FIX | `P b2527bb Preserve HG3 observation and close replay` | [log](Run-2026-12-16-HG3-r2) |
+| 2026-12-16 | [HG3](Unit-HG3) | r4 | KEEP | `L 0d54689 Cover HG3 journal cleanup on MCP EOF` | [log](Run-2026-12-16-HG3-r4) |
 | 2026-12-16 | [HG4](Unit-HG4) | r0 | KEEP | `L 3057433 Scope SEC1 exclusions to endpoint creation keys` | [log](Run-2026-12-16-HG4-r0) |
 | 2026-12-16 | [HG5](Unit-HG5) | r0 | KEEP | `P 5bf5ea0 Accept retained frames in prepared VM observation` | [log](Run-2026-12-16-HG5-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
@@ -29,8 +32,9 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [ISS45](Unit-ISS45) | r1 | KEEP | `L 3642452 Sort the ISS45 Rust cases into the roster` | [log](Run-2026-12-16-ISS45-r1) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
-| 2026-12-16 | [PF1](Unit-PF1) | r1 | IN-FLIGHT | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
+| 2026-12-16 | [PF1](Unit-PF1) | r1 | FIX | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
 | 2026-12-16 | [R12](Unit-R12) | r0 | FIX | `P bc4305a Execute native GUI runs through a durable serial scheduler` | [log](Run-2026-12-16-R12-r0) |
+| 2026-12-16 | [R12](Unit-R12) | r1 | IN-FLIGHT | `P 38f009e Preserve read cancellations and CDP hover motion in run rece` | [log](Run-2026-12-16-R12-r1) |
 | 2026-12-16 | [RUN3](Unit-RUN3) | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [log](Run-2026-12-16-RUN3-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |
 | 2026-12-16 | [USERNS1](Unit-USERNS1) | r1 | FIX | `P 652086c Validate overflow UID mapping for trusted directory ancestry` | [log](Run-2026-12-16-USERNS1-r1) |

@@ -54,7 +54,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [LERR1](Unit-LERR1) | r2 | FIX | `P 05ec60c Preserve launch diagnostics during stderr redaction` | [log](Run-2026-12-16-LERR1-r2) |
 | 2026-12-16 | [LERR1](Unit-LERR1) | r3 | KEEP | `P 6c96ad7 Restore launch stderr credential redaction` | [log](Run-2026-12-16-LERR1-r3) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
-| 2026-12-16 | [PF1](Unit-PF1) | r1 | IN-FLIGHT | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
+| 2026-12-16 | [PF1](Unit-PF1) | r1 | FIX | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r0 | FIX | `P fb35ebe Trust namespace IPC ancestors and surface resident failures` | [log](Run-2026-12-16-USERNS2-r0) |
 | 2026-12-16 | [USERNS2](Unit-USERNS2) | r1 | KEEP | `P f5448f2 Align namespace ancestry and redact resident logs` | [log](Run-2026-12-16-USERNS2-r1) |

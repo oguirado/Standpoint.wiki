@@ -64,7 +64,8 @@
 | [GAME1](Unit-GAME1) | GAME1 — SDL/OpenGL games cannot be opened (WINDOW_UNPROVED) and /usr/games wrapper scripts are refused (unaudited_wrappe | integrated |
 | [GAMES1](Unit-GAMES1) | GAMES1 — authorize /usr/games as a program root (games such as GNOME Mines) | integrated |
 | [GATE3](Unit-GATE3) | GATE3 — tool-map drift after MW1: declare `select_window` in the canonical contract | integrated |
-| [GTC1](Unit-GTC1) | GTC1 — CDP lifecycle: modals, detach, copy faults, editable projection, focus emulation, frame pins, dialogs | in flight |
+| [GTC1](Unit-GTC1) | GTC1 — CDP lifecycle: modals, detach, copy faults, editable projection, focus emulation, frame pins, dialogs | integrated |
+| [GTC2](Unit-GTC2) | GTC2 — CDP fault propagation, tab births, batch replies, wake hints, dispatch admission, hover cleanup | in flight |
 | [GTE](Unit-GTE) | GTE — Environment cleanup: early Chrome exit, secrets proxies, log reads, census, secrets evidence, registry, serial gro | integrated |
 | [GTX](Unit-GTX) | GTX — X11 capture errors, private Xauthority, bounded raw proof, geometry after capture, modal chain | integrated |
 | [HG1](Unit-HG1) | HG1 — reclaim VM custody after the MCP owner dies (VMM and PTY must not outlive it) | integrated |
@@ -126,7 +127,7 @@
 | [PERF7](Unit-PERF7) | PERF7 — Wake IPC on readiness and verify RGB during transfer | integrated |
 | [PERF8](Unit-PERF8) | PERF8 — visual-mark OCR: label only the retained marks, in ONE Tesseract process per observation (#41; ~5 s per call mea | integrated |
 | [PERF9](Unit-PERF9) | > Path legend: `P/` = your product worktree (the repository you are working in). `L/` = your lab worktree, the sibling ` | integrated |
-| [PF1](Unit-PF1) | PF1 — native Program readback instead of Python busctl (Mines 1.5 s per readback) | in flight |
+| [PF1](Unit-PF1) | PF1 — native Program readback instead of Python busctl (Mines 1.5 s per readback) | integrated |
 | [R01](Unit-R01) | R01 — standpoint_run closed plan and receipt contract (schema + Rust types, no execution) | integrated |
 | [R02](Unit-R02) | R02 — timing lineage and attribution for standpoint_run (Lab) | integrated |
 | [R03](Unit-R03) | R03 — offered trials and independent scoreboard (Lab) | integrated |
@@ -147,7 +148,7 @@
 | [REL14](Unit-REL14) | REL14 — version 0.0.14 and CHANGELOG (TIM3 x86 release fix, INST2 and the units integrated since 0.0.13) | integrated |
 | [REL15](Unit-REL15) | REL15 — version 0.0.15 and CHANGELOG (X86C, P9R, TMP1/TMP2 and standpoint_run groundwork) | integrated |
 | [REL16](Unit-REL16) | REL16 — version 0.0.16 and CHANGELOG (units integrated since 0.0.15) | integrated |
-| [REL17](Unit-REL17) | REL17 — version 0.0.17 and CHANGELOG (units integrated since 0.0.16) | in flight |
+| [REL17](Unit-REL17) | REL17 — version 0.0.17 and CHANGELOG (units integrated since 0.0.16) | integrated |
 | [REL5](Unit-REL5) | REL5 — version 0.0.5, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL6](Unit-REL6) | REL6 — version 0.0.6, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
 | [REL7](Unit-REL7) | REL7 — version 0.0.7, CHANGELOG with the audit fixes, and an honest support matrix | integrated |
@@ -177,4 +178,5 @@
 | [X86D](Unit-X86D) | X86D — make the cold-hover pointer sample robust on slow hosted x86 runners (intermittent STALE_FRAME) | integrated |
 | [X86E](Unit-X86E) | X86E — cold-hover pointer probe never observes motion on hosted x86_64 (deterministic after X86D) | integrated |
 | [X86F](Unit-X86F) | X86F — restore the hosted-proven silent-hover recovery (X86E r2 regressed it on hosted x86_64) | in flight |
+| [X86G](Unit-X86G) | X86G — hosted x86_64 browser click: CDP `mouseMoved` ACK timeout on the pre-hover fallback (intermittent) | in flight |
 | [XPY1](Unit-XPY1) | XPY1 — the x86_64 prebuilt route accepts a verified distro-patched CPython 3.12 instead of falling back to a source buil | integrated |

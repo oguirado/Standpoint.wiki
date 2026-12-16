@@ -46,7 +46,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [P9R](Unit-P9R) | r1 | KEEP | `P f86f987 Compare raw X11 pixels for staged hover release` | [log](Run-2026-12-16-P9R-r1) |
 | 2026-12-16 | [PERF14](Unit-PERF14) | r0 | KEEP | `P eba8ad2 Wake contended authority locks on release` | [log](Run-2026-12-16-PERF14-r0) |
 | 2026-12-16 | [PF1](Unit-PF1) | r0 | FIX | `P f6f16a5 Use native AT-SPI for Program readback` | [log](Run-2026-12-16-PF1-r0) |
-| 2026-12-16 | [PF1](Unit-PF1) | r1 | IN-FLIGHT | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
+| 2026-12-16 | [PF1](Unit-PF1) | r1 | FIX | `P 1595ccc Preserve large Program readbacks on the resident observation` | [log](Run-2026-12-16-PF1-r1) |
 | 2026-12-16 | [R10](Unit-R10) | r0 | FIX | `P 86b938b Wake raster settlement on paint and maturity with guarded ho` | [log](Run-2026-12-16-R10-r0) |
 | 2026-12-16 | [R10](Unit-R10) | r1 | KEEP | `P 5db2dd6 Start hover dwell after ungrab and check room before motion` | [log](Run-2026-12-16-R10-r1) |
 | 2026-12-16 | [R11](Unit-R11) | r0 | FIX | `P b1f74f7 Ground private run targets and reuse committed captures` | [log](Run-2026-12-16-R11-r0) |
