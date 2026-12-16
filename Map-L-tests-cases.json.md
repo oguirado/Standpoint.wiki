@@ -17,6 +17,7 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [ISS45](Unit-ISS45) | r1 | KEEP | `L 3642452 Sort the ISS45 Rust cases into the roster` | [log](Run-2026-12-16-ISS45-r1) |
 | 2026-12-16 | [ISS46](Unit-ISS46) | r1 | KEEP | `P 4e4585b Fix ISS46 Program dispatch timing attribution` | [log](Run-2026-12-16-ISS46-r1) |
 | 2026-12-16 | [RUN3](Unit-RUN3) | r0 | KEEP | `L caab0a9 Roster every discoverable Lab Python case` | [log](Run-2026-12-16-RUN3-r0) |
+| 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |
 | 2026-12-16 | [VMSIG1](Unit-VMSIG1) | r0 | KEEP | `P 6d04e76 Accept retained frames in the serial VM observe override` | [log](Run-2026-12-16-VMSIG1-r0) |
 | 2026-12-16 | [WHL1](Unit-WHL1) | r0 | KEEP | `P a7dc95f Sync wheel source inventory with tracked files` | [log](Run-2026-12-16-WHL1-r0) |
 | 2026-12-16 | [X86C](Unit-X86C) | r0 | FIX | `P 70d95c6 Verify the browser smoke click before typing` | [log](Run-2026-12-16-X86C-r0) |

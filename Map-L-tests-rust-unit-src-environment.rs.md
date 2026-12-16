@@ -10,3 +10,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CPEER](Unit-CPEER) | r0 | KEEP | `P 87069cc Document why Linux peer credentials require nix` | [log](Run-2026-12-16-CPEER-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [RUN2](Unit-RUN2) | r0 | FIX | `P b04770a Honor strict PATH checks for xmessage fixtures` | [log](Run-2026-12-16-RUN2-r0) |
+| 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |

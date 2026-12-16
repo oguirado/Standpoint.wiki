@@ -18,3 +18,4 @@ Every recorded AI run that changed this file, oldest first.
 | 2026-12-16 | [CL5USE](Unit-CL5USE) | r0 | FIX | `P e8e8b06 Retire configured task perception and goal loops` | [log](Run-2026-12-16-CL5USE-r0) |
 | 2026-12-16 | [ISS29](Unit-ISS29) | r0 | FIX | `P 4f81a9f Report verified owned-browser close phases` | [log](Run-2026-12-16-ISS29-r0) |
 | 2026-12-16 | [TMP2](Unit-TMP2) | r1 | KEEP | `P 1572e15 Preserve Chrome temporary directory diagnostics over MCP` | [log](Run-2026-12-16-TMP2-r1) |
+| 2026-12-16 | [USERNS1](Unit-USERNS1) | r0 | FIX | `P 7da4378 Accept trusted TMPDIR when namespace root is unmapped` | [log](Run-2026-12-16-USERNS1-r0) |
